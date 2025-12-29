@@ -1,0 +1,82 @@
+Using cache found in /home/sttai/.cache/torch/hub/facebookresearch_xcit_main
+/home/sttai/miniconda3/envs/py38/lib/python3.8/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/home/sttai/miniconda3/envs/py38/lib/python3.8/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+| distributed init (rank 0): env://
+git:
+  sha: 7c446df5b9f45747937fb0d72314eb9f7b66930a, status: has uncommited changes, branch: main
+
+arch: resnet50
+batch_size_per_gpu: 64
+clip_grad: 3.0
+data_path: /home/sttai/data_2025/p1_data/mini/
+dist_url: env://
+drop_path_rate: 0.1
+epochs: 200
+freeze_last_layer: 1
+global_crops_scale: (0.4, 1.0)
+gpu: 0
+local_crops_number: 8
+local_crops_scale: (0.05, 0.4)
+local_rank: 0
+lr: 0.00025
+min_lr: 1e-06
+momentum_teacher: 0.996
+norm_last_layer: True
+num_workers: 10
+optimizer: adamw
+out_dim: 65536
+output_dir: ./output_dino_09181520
+patch_size: 16
+rank: 0
+saveckp_freq: 20
+seed: 0
+teacher_temp: 0.04
+use_bn_in_head: False
+use_fp16: True
+warmup_epochs: 10
+warmup_teacher_temp: 0.04
+warmup_teacher_temp_epochs: 0
+weight_decay: 0.04
+weight_decay_end: 0.4
+world_size: 1
+Data loaded: there are 38400 images.
+Using cache found in /home/sttai/.cache/torch/hub/facebookresearch_xcit_main
+/home/sttai/miniconda3/envs/py38/lib/python3.8/site-packages/torch/nn/utils/weight_norm.py:134: FutureWarning: `torch.nn.utils.weight_norm` is deprecated in favor of `torch.nn.utils.parametrizations.weight_norm`.
+  WeightNorm.apply(module, name, dim)
+Student and Teacher are built: they are both resnet50 network.
+main_dino.py:235: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  fp16_scaler = torch.cuda.amp.GradScaler()
+Loss, optimizer and schedulers ready.
+Starting DINO training !
+main_dino.py:317: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(fp16_scaler is not None):
+Epoch: [0/200]  [  0/600]  eta: 1:43:12  loss: 10.444401 (10.444401)  lr: 0.000000 (0.000000)  wd: 0.040000 (0.040000)  time: 10.320836  data: 2.328881  max mem: 14877
+Epoch: [0/200]  [ 10/600]  eta: 0:14:43  loss: 10.772682 (10.748094)  lr: 0.000000 (0.000000)  wd: 0.040000 (0.040000)  time: 1.497062  data: 0.211863  max mem: 14877
+Epoch: [0/200]  [ 20/600]  eta: 0:10:10  loss: 10.976509 (10.915658)  lr: 0.000000 (0.000000)  wd: 0.040000 (0.040000)  time: 0.588617  data: 0.000163  max mem: 14877
+Epoch: [0/200]  [ 30/600]  eta: 0:08:50  loss: 11.166980 (11.011126)  lr: 0.000000 (0.000000)  wd: 0.040000 (0.040000)  time: 0.620103  data: 0.000184  max mem: 14877
+W0918 15:54:37.004870 139803399291840 torch/distributed/elastic/agent/server/api.py:688] Received Signals.SIGTERM death signal, shutting down workers
+W0918 15:54:37.006454 139803399291840 torch/distributed/elastic/multiprocessing/api.py:858] Sending process 1919479 closing signal SIGTERM
+Traceback (most recent call last):
+  File "/home/sttai/miniconda3/envs/py38/bin/torchrun", line 8, in <module>
+    sys.exit(main())
+  File "/home/sttai/miniconda3/envs/py38/lib/python3.8/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 348, in wrapper
+    return f(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/py38/lib/python3.8/site-packages/torch/distributed/run.py", line 901, in main
+    run(args)
+  File "/home/sttai/miniconda3/envs/py38/lib/python3.8/site-packages/torch/distributed/run.py", line 892, in run
+    elastic_launch(
+  File "/home/sttai/miniconda3/envs/py38/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 133, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/home/sttai/miniconda3/envs/py38/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 255, in launch_agent
+    result = agent.run()
+  File "/home/sttai/miniconda3/envs/py38/lib/python3.8/site-packages/torch/distributed/elastic/metrics/api.py", line 124, in wrapper
+    result = f(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/py38/lib/python3.8/site-packages/torch/distributed/elastic/agent/server/api.py", line 680, in run
+    result = self._invoke_run(role)
+  File "/home/sttai/miniconda3/envs/py38/lib/python3.8/site-packages/torch/distributed/elastic/agent/server/api.py", line 835, in _invoke_run
+    time.sleep(monitor_interval)
+  File "/home/sttai/miniconda3/envs/py38/lib/python3.8/site-packages/torch/distributed/elastic/multiprocessing/api.py", line 79, in _terminate_process_handler
+    raise SignalException(f"Process {os.getpid()} got signal: {sigval}", sigval=sigval)
+torch.distributed.elastic.multiprocessing.api.SignalException: Process 1919409 got signal: 15

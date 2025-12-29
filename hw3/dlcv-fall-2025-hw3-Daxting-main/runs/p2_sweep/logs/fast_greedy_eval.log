@@ -1,0 +1,3 @@
+PTBTokenizer tokenized 123146 tokens at 703022.02 tokens per second.
+PTBTokenizer tokenized 23563 tokens at 235140.09 tokens per second.
+CIDEr: 0.7934741355798648 | CLIPScore: 0.6911517209932208

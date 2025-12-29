@@ -1,0 +1,25 @@
+Total golden: 1000
+Total predictions: 1000
+Correct predictions: 554
+Accuracy: 55.40%
+Wrong examples (446):
+  Index: 0 | Image: COCO_val2014_000000515904
+  Question: Is there a baseball bat in the image?
+  Golden: no | Prediction: yes
+  ---
+  Index: 5 | Image: COCO_val2014_000000299074
+  Question: Is there a cell phone in the image?
+  Golden: yes | Prediction: no
+  ---
+  Index: 6 | Image: COCO_val2014_000000123570
+  Question: Is there a handbag in the image?
+  Golden: no | Prediction: yes
+  ---
+  Index: 8 | Image: COCO_val2014_000000318550
+  Question: Is there a hot dog in the image?
+  Golden: no | Prediction: yes
+  ---
+  Index: 10 | Image: COCO_val2014_000000297078
+  Question: Is there a skis in the image?
+  Golden: yes | Prediction: no
+  ---

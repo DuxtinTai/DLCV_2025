@@ -1,0 +1,3 @@
+[INFO] Running configuration 'beam2_retry10'
+       max_new_tokens=70, beam=2, batch=10, retry_fraction=0.10
+[WARN] Inference for beam2_retry10 failed or hit timeout (limit 40m).

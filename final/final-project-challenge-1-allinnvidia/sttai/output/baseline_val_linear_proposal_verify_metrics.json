@@ -1,0 +1,50 @@
+{
+  "overall_accuracy": 0.39384615384615385,
+  "per_task_accuracy": {
+    "left_right": 0.7125506072874493,
+    "count": 0.31007751937984496,
+    "distance": 0.17123287671232876,
+    "mcq": 0.1171875
+  },
+  "accept_rate": 0.14072847682119205,
+  "corrected_rate": 0.859271523178808,
+  "per_task_check": {
+    "left_right": {
+      "accept": 8.0,
+      "corrected": 220.0,
+      "unknown": 19.0,
+      "accept_rate": 0.03508771929824561,
+      "corrected_rate": 0.9649122807017544
+    },
+    "count": {
+      "accept": 39.0,
+      "corrected": 63.0,
+      "unknown": 27.0,
+      "accept_rate": 0.38235294117647056,
+      "corrected_rate": 0.6176470588235294
+    },
+    "distance": {
+      "accept": 35.0,
+      "corrected": 111.0,
+      "unknown": 0.0,
+      "accept_rate": 0.23972602739726026,
+      "corrected_rate": 0.7602739726027398
+    },
+    "mcq": {
+      "accept": 3.0,
+      "corrected": 125.0,
+      "unknown": 0.0,
+      "accept_rate": 0.0234375,
+      "corrected_rate": 0.9765625
+    }
+  },
+  "config": {
+    "mode": "debate+cot+verify",
+    "max_new_tokens": 32,
+    "depth_mode": "linear",
+    "percentile_low": 1.0,
+    "percentile_high": 99.0,
+    "force_routing": true,
+    "use_proposal_verify": true
+  }
+}

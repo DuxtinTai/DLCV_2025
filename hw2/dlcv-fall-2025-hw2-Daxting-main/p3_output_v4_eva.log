@@ -1,0 +1,51 @@
+
+===================================== start evaluation =====================================
+Using device: cuda
+/home/sttai/miniconda3/envs/py38sam/lib/python3.8/site-packages/huggingface_hub/file_download.py:945: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+/home/sttai/miniconda3/envs/py38sam/lib/python3.8/site-packages/transformers/modeling_utils.py:463: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  return torch.load(checkpoint_file, map_location="cpu")
+
+[0] 0
+
+[1] 1
+
+[2] 2
+
+[3] 3
+
+[4] 4
+
+[5] 5
+
+[6] 6
+
+[7] 7
+
+[8] 8
+
+[9] 9
+
+[10] 10
+
+[11] 11
+
+[12] 12
+
+[13] 13
+
+[14] 14
+
+[15] 15
+
+[16] 16
+
+[17] 17
+
+[18] 18
+
+[19] 19
+Mean Score (IoU*CLIP) [Top-10]: 0.4426
+Final Mean Score IoU: 0.4426
+====================================== end evaluation =====================================
+

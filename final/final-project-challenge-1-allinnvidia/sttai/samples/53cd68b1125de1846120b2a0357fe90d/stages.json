@@ -1,0 +1,12 @@
+{
+  "proposal": {
+    "proposal_answer": "left",
+    "proposal_used_regions": "[0,1]",
+    "proposal_evidence": "dx=-792.8px"
+  },
+  "verify_proposal": {
+    "prompt": "TASK_TYPE=left_right\nQ=Does the pallet <mask> appear on the left or right side of the pallet <mask>?\n\nREGIONS:\nR0: bbox=(585,280,729,402), c=(659.3,342.1), area=10823, z=0.796\nR1: bbox=(1349,668,1549,873), c=(1452.0,768.8), area=27627, z=0.573\n\nHINTS=none\nPROPOSAL:\nPROPOSAL_ANSWER=left\nPROPOSAL_USED_REGIONS=[0,1]\nPROPOSAL_EVIDENCE=dx=-792.8px\nCOT=1\n\nOUTPUT:\nReturn exactly 3 lines:\nANSWER=<value>\nUSED_REGIONS=[i,j,...]\nCHECK=accept|corrected\nNo extra lines. No blank lines.\nDo not add spaces around the =.\nDo not quote values.\nIf COT=1 only, you may add exactly 1 extra line:\nNOTES=<short, <=120 chars>\n\nANSWER_FORMAT:\nleft_right: left|right\ncount: integer\nmcq: integer index (0-based)\ndistance: decimal with 2 digits\n\nIMAGES=RGB,DEPTH",
+    "raw_output": "ANSWER:left\nUSED_REGIONS=[0,1]\nCHECK=corrected",
+    "payload": null
+  }
+}

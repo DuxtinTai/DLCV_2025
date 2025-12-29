@@ -1,0 +1,36 @@
+{
+  "grounding": {
+    "prompt": "TASK_TYPE=left_right\nQ=Looking from this perspective, is the pallet <mask> to the left of the pallet <mask>?\n\nREGIONS:\nR0: bbox=(1468,271,1656,454), c=(1558.4,351.3), area=23823, z=0.490\nR1: bbox=(806,542,1020,807), c=(914.7,676.0), area=47969, z=0.133\n\nHINTS=none\n\nOUTPUT:\nReturn exactly 1 line:\nUSED_REGIONS=[i,j,...]\nNo extra lines. No blank lines.\nDo not add spaces around the =.\nDo not quote values.\n\nIMAGES=RGB,DEPTH",
+    "raw_output": "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!",
+    "payload": null
+  },
+  "debate": {
+    "proposer": {
+      "prompt": "TASK_TYPE=left_right\nQ=Looking from this perspective, is the pallet <mask> to the left of the pallet <mask>?\n\nREGIONS:\nR0: bbox=(1468,271,1656,454), c=(1558.4,351.3), area=23823, z=0.490\nR1: bbox=(806,542,1020,807), c=(914.7,676.0), area=47969, z=0.133\n\nHINTS=none\n\nOUTPUT:\nReturn exactly 2 lines:\nANSWER=<value>\nUSED_REGIONS=[i,j,...]\nNo extra lines. No blank lines.\nDo not add spaces around the =.\nDo not quote values.\n\nANSWER_FORMAT:\nleft_right: left|right\ncount: integer\nmcq: integer index (0-based)\ndistance: decimal with 2 digits\n\nIMAGES=RGB,DEPTH",
+      "raw_output": "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+    },
+    "critic": {
+      "prompt": "TASK_TYPE=left_right\nQ=Looking from this perspective, is the pallet <mask> to the left of the pallet <mask>?\n\nREGIONS:\nR0: bbox=(1468,271,1656,454), c=(1558.4,351.3), area=23823, z=0.490\nR1: bbox=(806,542,1020,807), c=(914.7,676.0), area=47969, z=0.133\n\nHINTS=PROPOSER: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\n\nOUTPUT:\nReturn exactly 1 line:\nISSUES=<none|short sentence>\nNo extra lines. No blank lines.\nDo not add spaces around the =.\nDo not quote values.\n\nIMAGES=RGB,DEPTH",
+      "raw_output": "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+    },
+    "refiner": {
+      "prompt": "TASK_TYPE=left_right\nQ=Looking from this perspective, is the pallet <mask> to the left of the pallet <mask>?\n\nREGIONS:\nR0: bbox=(1468,271,1656,454), c=(1558.4,351.3), area=23823, z=0.490\nR1: bbox=(806,542,1020,807), c=(914.7,676.0), area=47969, z=0.133\n\nHINTS=PROPOSER: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!; CRITIC: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\n\nOUTPUT:\nReturn exactly 1 line:\nUSED_REGIONS=[i,j,...]\nNo extra lines. No blank lines.\nDo not add spaces around the =.\nDo not quote values.\n\nIMAGES=RGB,DEPTH",
+      "raw_output": "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+    }
+  },
+  "solve": {
+    "prompt": "TASK_TYPE=left_right\nQ=Looking from this perspective, is the pallet <mask> to the left of the pallet <mask>?\n\nREGIONS:\nR0: bbox=(1468,271,1656,454), c=(1558.4,351.3), area=23823, z=0.490\nR1: bbox=(806,542,1020,807), c=(914.7,676.0), area=47969, z=0.133\n\nHINTS=none\nMODE=debate+cot+verify\nCOT=1\n\nOUTPUT:\nReturn exactly 2 lines:\nANSWER=<value>\nUSED_REGIONS=[i,j,...]\nNo extra lines. No blank lines.\nDo not add spaces around the =.\nDo not quote values.\nIf COT=1 only, you may add exactly 1 extra line:\nNOTES=<short, <=120 chars>\n\nANSWER_FORMAT:\nleft_right: left|right\ncount: integer\nmcq: integer index (0-based)\ndistance: decimal with 2 digits\n\nIMAGES=RGB,DEPTH",
+    "raw_output": "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!",
+    "payload": null
+  },
+  "verify": {
+    "prompt": "TASK_TYPE=left_right\nQ=Looking from this perspective, is the pallet <mask> to the left of the pallet <mask>?\n\nREGIONS:\nR0: bbox=(1468,271,1656,454), c=(1558.4,351.3), area=23823, z=0.490\nR1: bbox=(806,542,1020,807), c=(914.7,676.0), area=47969, z=0.133\n\nHINTS=none\nPRIOR:\n!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\n\nOUTPUT:\nOnly fix formatting/range issues; do not add new reasoning.\nReturn exactly 2 lines:\nANSWER=<value>\nUSED_REGIONS=[i,j,...]\nNo extra lines. No blank lines.\nDo not add spaces around the =.\nDo not quote values.\nNOTES line is forbidden.\n\nANSWER_FORMAT:\nleft_right: left|right\ncount: integer\nmcq: integer index (0-based)\ndistance: decimal with 2 digits\n\nIMAGES=RGB,DEPTH",
+    "raw_output": "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!",
+    "payload": null
+  },
+  "repair": {
+    "prompt": "TASK_TYPE=left_right\nQ=Looking from this perspective, is the pallet <mask> to the left of the pallet <mask>?\n\nREGIONS:\nR0: bbox=(1468,271,1656,454), c=(1558.4,351.3), area=23823, z=0.490\nR1: bbox=(806,542,1020,807), c=(914.7,676.0), area=47969, z=0.133\n\nHINTS=none\nFAILED:\n!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\n\nOUTPUT:\nOnly fix formatting/range issues; do not add new reasoning.\nReturn exactly 2 lines:\nANSWER=<value>\nUSED_REGIONS=[i,j,...]\nNo extra lines. No blank lines.\nDo not add spaces around the =.\nDo not quote values.\nNOTES line is forbidden.\n\nANSWER_FORMAT:\nleft_right: left|right\ncount: integer\nmcq: integer index (0-based)\ndistance: decimal with 2 digits\n\nIMAGES=RGB,DEPTH",
+    "raw_output": "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!",
+    "payload": null
+  }
+}

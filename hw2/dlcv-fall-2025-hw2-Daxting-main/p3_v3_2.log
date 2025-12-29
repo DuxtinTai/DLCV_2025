@@ -1,0 +1,171 @@
+LatentDiffusion: Running in eps-prediction mode
+DiffusionWrapper has 859.52 M params.
+making attention of type 'vanilla' with 512 in_channels
+Working with z of shape (1, 4, 32, 32) = 4096 dimensions.
+making attention of type 'vanilla' with 512 in_channels
+[Info] Loaded SD base.
+[Epoch 1] train loss: 0.086707 | lr: 5.000000e-03
+[Save] ./p3_ckpt/p3_v3_2_ckpt.pth (best so far: 0.086707)
+[Epoch 2] train loss: 0.086363 | lr: 4.995560e-03
+[Save] ./p3_ckpt/p3_v3_2_ckpt.pth (best so far: 0.086363)
+[Epoch 3] train loss: 0.086364 | lr: 4.982258e-03
+[Epoch 4] train loss: 0.087193 | lr: 4.960146e-03
+[Epoch 5] train loss: 0.086414 | lr: 4.929312e-03
+[Epoch 6] train loss: 0.086516 | lr: 4.889877e-03
+[Epoch 7] train loss: 0.087012 | lr: 4.841997e-03
+[Epoch 8] train loss: 0.087345 | lr: 4.785861e-03
+[Epoch 9] train loss: 0.086520 | lr: 4.721690e-03
+[Epoch 10] train loss: 0.086231 | lr: 4.649738e-03
+[Save] ./p3_ckpt/p3_v3_2_ckpt.pth (best so far: 0.086231)
+[Epoch 11] train loss: 0.086237 | lr: 4.570288e-03
+[Epoch 12] train loss: 0.086872 | lr: 4.483655e-03
+[Epoch 13] train loss: 0.087243 | lr: 4.390179e-03
+[Epoch 14] train loss: 0.086641 | lr: 4.290231e-03
+[Epoch 15] train loss: 0.087213 | lr: 4.184204e-03
+[Epoch 16] train loss: 0.086632 | lr: 4.072517e-03
+[Epoch 17] train loss: 0.086300 | lr: 3.955610e-03
+[Epoch 18] train loss: 0.087024 | lr: 3.833946e-03
+[Epoch 19] train loss: 0.086502 | lr: 3.708003e-03
+[Epoch 20] train loss: 0.087640 | lr: 3.578280e-03
+[Epoch 21] train loss: 0.086117 | lr: 3.445288e-03
+[Save] ./p3_ckpt/p3_v3_2_ckpt.pth (best so far: 0.086117)
+[Epoch 22] train loss: 0.086842 | lr: 3.309552e-03
+[Epoch 23] train loss: 0.086738 | lr: 3.171608e-03
+[Epoch 24] train loss: 0.086503 | lr: 3.032000e-03
+[Epoch 25] train loss: 0.086738 | lr: 2.891279e-03
+[Epoch 26] train loss: 0.086187 | lr: 2.750000e-03
+[Epoch 27] train loss: 0.086510 | lr: 2.608721e-03
+[Epoch 28] train loss: 0.086957 | lr: 2.468000e-03
+[Epoch 29] train loss: 0.086307 | lr: 2.328392e-03
+[Epoch 30] train loss: 0.086341 | lr: 2.190448e-03
+[Epoch 31] train loss: 0.087373 | lr: 2.054712e-03
+[Epoch 32] train loss: 0.086834 | lr: 1.921720e-03
+[Epoch 33] train loss: 0.086674 | lr: 1.791997e-03
+[Epoch 34] train loss: 0.086995 | lr: 1.666054e-03
+[Epoch 35] train loss: 0.086865 | lr: 1.544390e-03
+[Epoch 36] train loss: 0.086650 | lr: 1.427483e-03
+[Epoch 37] train loss: 0.086770 | lr: 1.315796e-03
+[Epoch 38] train loss: 0.086525 | lr: 1.209769e-03
+[Epoch 39] train loss: 0.087099 | lr: 1.109821e-03
+[Epoch 40] train loss: 0.086774 | lr: 1.016345e-03
+[Epoch 41] train loss: 0.087213 | lr: 9.297118e-04
+[Epoch 42] train loss: 0.086620 | lr: 8.502622e-04
+[Epoch 43] train loss: 0.086625 | lr: 7.783100e-04
+[Epoch 44] train loss: 0.086649 | lr: 7.141391e-04
+[Epoch 45] train loss: 0.087488 | lr: 6.580029e-04
+[Epoch 46] train loss: 0.086350 | lr: 6.101228e-04
+[Epoch 47] train loss: 0.086602 | lr: 5.706879e-04
+[Epoch 48] train loss: 0.087085 | lr: 5.398537e-04
+[Epoch 49] train loss: 0.086805 | lr: 5.177419e-04
+[Epoch 50] train loss: 0.086542 | lr: 5.044399e-04
+[Done] saved to ./p3_ckpt/p3_v3_2_ckpt.pth
+[INFO] GPU1 Free VRAM: 24188 MB
+[INFO] GPU1 VRAM �����A�Ұʵ{��...
+LatentDiffusion: Running in eps-prediction mode
+DiffusionWrapper has 859.52 M params.
+making attention of type 'vanilla' with 512 in_channels
+Working with z of shape (1, 4, 32, 32) = 4096 dimensions.
+making attention of type 'vanilla' with 512 in_channels
+[Info] Loaded SD base.
+[Info] Loaded control head: ./p3_ckpt/p3_v3_ckpt.pth
+[Done] 0.png
+[Done] 1.png
+[Done] 2.png
+[Done] 3.png
+[Done] 4.png
+[Done] 5.png
+[Done] 6.png
+[Done] 7.png
+[Done] 8.png
+[Done] 9.png
+[Done] 10.png
+[Done] 11.png
+[Done] 12.png
+[Done] 13.png
+[Done] 14.png
+[Done] 15.png
+[Done] 16.png
+[Done] 17.png
+[Done] 18.png
+[Done] 19.png
+LatentDiffusion: Running in eps-prediction mode
+DiffusionWrapper has 859.52 M params.
+making attention of type 'vanilla' with 512 in_channels
+Working with z of shape (1, 4, 32, 32) = 4096 dimensions.
+making attention of type 'vanilla' with 512 in_channels
+[Info] Loaded SD base.
+[Info] Loaded control head: ./p3_ckpt/p3_v3_2_ckpt.pth
+[Done] 0.png
+[Done] 1.png
+[Done] 2.png
+[Done] 3.png
+[Done] 4.png
+[Done] 5.png
+[Done] 6.png
+[Done] 7.png
+[Done] 8.png
+[Done] 9.png
+[Done] 10.png
+[Done] 11.png
+[Done] 12.png
+[Done] 13.png
+[Done] 14.png
+[Done] 15.png
+[Done] 16.png
+[Done] 17.png
+[Done] 18.png
+[Done] 19.png
+LatentDiffusion: Running in eps-prediction mode
+DiffusionWrapper has 859.52 M params.
+making attention of type 'vanilla' with 512 in_channels
+Working with z of shape (1, 4, 32, 32) = 4096 dimensions.
+making attention of type 'vanilla' with 512 in_channels
+[Info] Loaded SD base.
+[Info] Loaded ControlNet ./p3_ckpt/p3_cosine_ckpt.pth
+[Done] 0.png
+[Done] 1.png
+[Done] 2.png
+[Done] 3.png
+[Done] 4.png
+[Done] 5.png
+[Done] 6.png
+[Done] 7.png
+[Done] 8.png
+[Done] 9.png
+[Done] 10.png
+[Done] 11.png
+[Done] 12.png
+[Done] 13.png
+[Done] 14.png
+[Done] 15.png
+[Done] 16.png
+[Done] 17.png
+[Done] 18.png
+[Done] 19.png
+LatentDiffusion: Running in eps-prediction mode
+DiffusionWrapper has 859.52 M params.
+making attention of type 'vanilla' with 512 in_channels
+Working with z of shape (1, 4, 32, 32) = 4096 dimensions.
+making attention of type 'vanilla' with 512 in_channels
+[Info] Loaded SD base.
+[Info] Loaded ControlNet ./p3_ckpt/p3_ckpt.pth
+[Done] 0.png
+[Done] 1.png
+[Done] 2.png
+[Done] 3.png
+[Done] 4.png
+[Done] 5.png
+[Done] 6.png
+[Done] 7.png
+[Done] 8.png
+[Done] 9.png
+[Done] 10.png
+[Done] 11.png
+[Done] 12.png
+[Done] 13.png
+[Done] 14.png
+[Done] 15.png
+[Done] 16.png
+[Done] 17.png
+[Done] 18.png
+[Done] 19.png

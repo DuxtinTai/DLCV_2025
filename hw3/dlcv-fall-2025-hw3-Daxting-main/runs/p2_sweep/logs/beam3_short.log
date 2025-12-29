@@ -1,0 +1,3 @@
+[INFO] Running configuration 'beam3_short'
+       max_new_tokens=64, beam=3, batch=8, retry_fraction=0.00
+[WARN] Inference for beam3_short failed or hit timeout (limit 40m).

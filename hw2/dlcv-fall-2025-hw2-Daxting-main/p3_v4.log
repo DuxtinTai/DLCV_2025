@@ -1,0 +1,37 @@
+LatentDiffusion: Running in eps-prediction mode
+DiffusionWrapper has 859.52 M params.
+making attention of type 'vanilla' with 512 in_channels
+Working with z of shape (1, 4, 32, 32) = 4096 dimensions.
+making attention of type 'vanilla' with 512 in_channels
+[Info] Loaded SD base.
+[Epoch 001] train loss: 0.086587 | lr: 2.000000e-04 | control_scale:0.550
+[Save] ./p3_ckpt/p3_v4_ckpt.pth (best so far: 0.086587)
+[Epoch 002] train loss: 0.086983 | lr: 3.000000e-04 | control_scale:0.600
+[Epoch 003] train loss: 0.085655 | lr: 4.000000e-04 | control_scale:0.650
+[Save] ./p3_ckpt/p3_v4_ckpt.pth (best so far: 0.085655)
+[Epoch 004] train loss: 0.086544 | lr: 5.000000e-04 | control_scale:0.700
+[Epoch 005] train loss: 0.086762 | lr: 5.000000e-04 | control_scale:0.750
+[Epoch 006] train loss: 0.086304 | lr: 4.998633e-04 | control_scale:0.800
+[Epoch 007] train loss: 0.086939 | lr: 4.994534e-04 | control_scale:0.850
+[Epoch 008] train loss: 0.086854 | lr: 4.987707e-04 | control_scale:0.900
+[Epoch 009] train loss: 0.086624 | lr: 4.978160e-04 | control_scale:0.950
+[Epoch 010] train loss: 0.086561 | lr: 4.965903e-04 | control_scale:1.000
+[Epoch 011] train loss: 0.086311 | lr: 4.950950e-04 | control_scale:1.000
+[Epoch 012] train loss: 0.086930 | lr: 4.933316e-04 | control_scale:1.000
+[Epoch 013] train loss: 0.087408 | lr: 4.913022e-04 | control_scale:1.000
+[Epoch 014] train loss: 0.086643 | lr: 4.890089e-04 | control_scale:1.000
+[Epoch 015] train loss: 0.086903 | lr: 4.864543e-04 | control_scale:1.000
+[Epoch 016] train loss: 0.086704 | lr: 4.836411e-04 | control_scale:1.000
+[Epoch 017] train loss: 0.086543 | lr: 4.805724e-04 | control_scale:1.000
+[Epoch 018] train loss: 0.086636 | lr: 4.772516e-04 | control_scale:1.000
+[Epoch 019] train loss: 0.086844 | lr: 4.736823e-04 | control_scale:1.000
+[Epoch 020] train loss: 0.086161 | lr: 4.698684e-04 | control_scale:1.000
+[Epoch 021] train loss: 0.086536 | lr: 4.658141e-04 | control_scale:1.000
+Traceback (most recent call last):
+  File "src/p3_finetune_v4.py", line 288, in <module>
+    main()
+  File "src/p3_finetune_v4.py", line 274, in main
+    tr = train_one_epoch(sd, ctrl, dl, opt, device, alphas_cum,
+  File "src/p3_finetune_v4.py", line 206, in train_one_epoch
+    loss_sum += loss.item() * B; n += B
+KeyboardInterrupt

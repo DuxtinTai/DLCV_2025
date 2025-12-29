@@ -1,0 +1,14 @@
+{
+  "sample_id": "53cd68b1125de1846120b2a0357fe90d",
+  "task_type": "left_right",
+  "depth_stats": {
+    "mode": "linear",
+    "p1": null,
+    "p99": null
+  },
+  "max_new_tokens": 32,
+  "parse_status": "regex_ok",
+  "extracted_from": "regex",
+  "is_correct": true,
+  "fail_reason": ""
+}

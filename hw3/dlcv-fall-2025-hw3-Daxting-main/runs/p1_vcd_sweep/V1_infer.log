@@ -1,0 +1,5 @@
+[INFO] Launching hw3_1 inference with device=cuda, include_raw=off, vcd=on
+[Info] VCD enabled (alpha=0.58, beta=0.05, noise_step=160)
+[Info] Loading LLaVA weights from: llava-v1.5-7b on cuda
+Loading LLaVA from base model...
+[Info] Loading annotations: hw3_data/p1_data/val.json

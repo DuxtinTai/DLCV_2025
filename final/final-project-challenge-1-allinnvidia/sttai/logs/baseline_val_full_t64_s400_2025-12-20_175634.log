@@ -1,0 +1,23 @@
+nohup: ignoring input
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:03<00:14,  3.71s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:07<00:11,  3.90s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:11<00:07,  3.98s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:15<00:03,  3.98s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:15<00:03,  3.96s/it]
+Traceback (most recent call last):
+  File "/home/sttai/DLCV_FINAL/run_baseline.py", line 14, in <module>
+    main()
+  File "/home/sttai/DLCV_FINAL/src/codex_pipeline/run_baseline.py", line 376, in main
+    runner = QwenBaseline(config)
+  File "/home/sttai/DLCV_FINAL/src/codex_pipeline/model_runner.py", line 59, in __init__
+    self.model = Qwen2_5_VLForConditionalGeneration.from_pretrained(
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/transformers/modeling_utils.py", line 277, in _wrapper
+    return func(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/transformers/modeling_utils.py", line 5048, in from_pretrained
+    ) = cls._load_pretrained_model(
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/transformers/modeling_utils.py", line 5468, in _load_pretrained_model
+    _error_msgs, disk_offload_index = load_shard_file(args)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/transformers/modeling_utils.py", line 843, in load_shard_file
+    disk_offload_index = _load_state_dict_into_meta_model(
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 115, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/transformers/modeling_utils.py", line 748, in _load_state_dict_into_meta_model
+    param = param[...]
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.02 GiB. GPU 

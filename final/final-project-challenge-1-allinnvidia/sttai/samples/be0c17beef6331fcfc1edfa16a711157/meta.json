@@ -1,0 +1,14 @@
+{
+  "sample_id": "be0c17beef6331fcfc1edfa16a711157",
+  "task_type": "count",
+  "depth_stats": {
+    "mode": "linear",
+    "p1": null,
+    "p99": null
+  },
+  "max_new_tokens": 32,
+  "parse_status": "regex_fail",
+  "extracted_from": "fallback",
+  "is_correct": false,
+  "fail_reason": "parse"
+}

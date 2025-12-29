@@ -1,0 +1,71 @@
+Using device: cuda
+✅ Loaded pretrained weights from /home/sttai/data_2025/p1_data/official_dino_model.pth
+🔓 Fine-tuning full model
+linear_probe_all.py:69: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(args.ckpt, map_location="cpu")
+Epoch 1/100 | Train Loss: 3.9365 | Train Acc: 0.1860 | Val Loss: 3.4726 | Val Acc: 0.3744
+💾 New best model saved at epoch 1, Val Acc = 0.3744
+Epoch 2/100 | Train Loss: 3.1174 | Train Acc: 0.4523 | Val Loss: 2.5581 | Val Acc: 0.5099
+💾 New best model saved at epoch 2, Val Acc = 0.5099
+Epoch 3/100 | Train Loss: 2.2667 | Train Acc: 0.5935 | Val Loss: 1.9216 | Val Acc: 0.6108
+💾 New best model saved at epoch 3, Val Acc = 0.6108
+Epoch 4/100 | Train Loss: 1.5594 | Train Acc: 0.6998 | Val Loss: 1.4141 | Val Acc: 0.6650
+💾 New best model saved at epoch 4, Val Acc = 0.6650
+Epoch 5/100 | Train Loss: 1.0503 | Train Acc: 0.7892 | Val Loss: 1.1623 | Val Acc: 0.7069
+💾 New best model saved at epoch 5, Val Acc = 0.7069
+Epoch 6/100 | Train Loss: 0.7136 | Train Acc: 0.8681 | Val Loss: 1.0070 | Val Acc: 0.7438
+💾 New best model saved at epoch 6, Val Acc = 0.7438
+Epoch 7/100 | Train Loss: 0.4973 | Train Acc: 0.9107 | Val Loss: 0.9370 | Val Acc: 0.7586
+💾 New best model saved at epoch 7, Val Acc = 0.7586
+Epoch 8/100 | Train Loss: 0.3324 | Train Acc: 0.9489 | Val Loss: 0.8942 | Val Acc: 0.7611
+💾 New best model saved at epoch 8, Val Acc = 0.7611
+Epoch 9/100 | Train Loss: 0.2313 | Train Acc: 0.9653 | Val Loss: 0.8565 | Val Acc: 0.7685
+💾 New best model saved at epoch 9, Val Acc = 0.7685
+Epoch 10/100 | Train Loss: 0.1588 | Train Acc: 0.9810 | Val Loss: 0.8409 | Val Acc: 0.7660
+Epoch 11/100 | Train Loss: 0.1130 | Train Acc: 0.9881 | Val Loss: 0.8164 | Val Acc: 0.7660
+Epoch 12/100 | Train Loss: 0.0859 | Train Acc: 0.9906 | Val Loss: 0.8292 | Val Acc: 0.7660
+Epoch 13/100 | Train Loss: 0.0622 | Train Acc: 0.9924 | Val Loss: 0.8257 | Val Acc: 0.7635
+Epoch 14/100 | Train Loss: 0.0519 | Train Acc: 0.9937 | Val Loss: 0.8308 | Val Acc: 0.7562
+Epoch 15/100 | Train Loss: 0.0437 | Train Acc: 0.9947 | Val Loss: 0.8178 | Val Acc: 0.7660
+Epoch 16/100 | Train Loss: 0.0360 | Train Acc: 0.9944 | Val Loss: 0.8262 | Val Acc: 0.7709
+💾 New best model saved at epoch 16, Val Acc = 0.7709
+Epoch 17/100 | Train Loss: 0.0254 | Train Acc: 0.9960 | Val Loss: 0.8484 | Val Acc: 0.7537
+Epoch 18/100 | Train Loss: 0.0256 | Train Acc: 0.9952 | Val Loss: 0.8276 | Val Acc: 0.7611
+Epoch 19/100 | Train Loss: 0.0231 | Train Acc: 0.9942 | Val Loss: 0.8142 | Val Acc: 0.7734
+💾 New best model saved at epoch 19, Val Acc = 0.7734
+Epoch 20/100 | Train Loss: 0.0220 | Train Acc: 0.9954 | Val Loss: 0.8341 | Val Acc: 0.7537
+Epoch 21/100 | Train Loss: 0.0190 | Train Acc: 0.9954 | Val Loss: 0.8245 | Val Acc: 0.7586
+Epoch 22/100 | Train Loss: 0.0182 | Train Acc: 0.9949 | Val Loss: 0.8367 | Val Acc: 0.7734
+Epoch 23/100 | Train Loss: 0.0173 | Train Acc: 0.9957 | Val Loss: 0.8369 | Val Acc: 0.7685
+Epoch 24/100 | Train Loss: 0.0207 | Train Acc: 0.9942 | Val Loss: 0.8471 | Val Acc: 0.7660
+Epoch 25/100 | Train Loss: 0.0174 | Train Acc: 0.9942 | Val Loss: 0.8407 | Val Acc: 0.7734
+Epoch 26/100 | Train Loss: 0.0147 | Train Acc: 0.9952 | Val Loss: 0.8459 | Val Acc: 0.7635
+Epoch 27/100 | Train Loss: 0.0141 | Train Acc: 0.9947 | Val Loss: 0.8461 | Val Acc: 0.7611
+Epoch 28/100 | Train Loss: 0.0136 | Train Acc: 0.9952 | Val Loss: 0.8611 | Val Acc: 0.7611
+Epoch 29/100 | Train Loss: 0.0121 | Train Acc: 0.9947 | Val Loss: 0.8604 | Val Acc: 0.7488
+Epoch 30/100 | Train Loss: 0.0125 | Train Acc: 0.9942 | Val Loss: 0.8756 | Val Acc: 0.7586
+Epoch 31/100 | Train Loss: 0.0121 | Train Acc: 0.9957 | Val Loss: 0.8606 | Val Acc: 0.7611
+Epoch 32/100 | Train Loss: 0.0116 | Train Acc: 0.9944 | Val Loss: 0.8598 | Val Acc: 0.7562
+Epoch 33/100 | Train Loss: 0.0117 | Train Acc: 0.9952 | Val Loss: 0.8733 | Val Acc: 0.7660
+Epoch 34/100 | Train Loss: 0.0104 | Train Acc: 0.9954 | Val Loss: 0.8791 | Val Acc: 0.7635
+Epoch 35/100 | Train Loss: 0.0106 | Train Acc: 0.9954 | Val Loss: 0.8797 | Val Acc: 0.7685
+Epoch 36/100 | Train Loss: 0.0099 | Train Acc: 0.9947 | Val Loss: 0.8630 | Val Acc: 0.7660
+Epoch 37/100 | Train Loss: 0.0103 | Train Acc: 0.9952 | Val Loss: 0.8509 | Val Acc: 0.7685
+Epoch 38/100 | Train Loss: 0.0100 | Train Acc: 0.9960 | Val Loss: 0.8772 | Val Acc: 0.7660
+Epoch 39/100 | Train Loss: 0.0096 | Train Acc: 0.9952 | Val Loss: 0.8705 | Val Acc: 0.7635
+Epoch 40/100 | Train Loss: 0.0099 | Train Acc: 0.9949 | Val Loss: 0.8537 | Val Acc: 0.7660
+Epoch 41/100 | Train Loss: 0.0095 | Train Acc: 0.9954 | Val Loss: 0.8769 | Val Acc: 0.7808
+💾 New best model saved at epoch 41, Val Acc = 0.7808
+Epoch 42/100 | Train Loss: 0.0110 | Train Acc: 0.9949 | Val Loss: 0.9174 | Val Acc: 0.7562
+Epoch 43/100 | Train Loss: 0.0112 | Train Acc: 0.9947 | Val Loss: 0.9556 | Val Acc: 0.7414
+Epoch 44/100 | Train Loss: 0.0148 | Train Acc: 0.9944 | Val Loss: 0.9040 | Val Acc: 0.7562
+[Warning] Broken image: /home/sttai/data_2025/p1_data/office/train/23_56.jpg, replaced with black image
+[Warning] Broken image: /home/sttai/data_2025/p1_data/office/train/43_10.jpg, replaced with black image
+[Warning] Broken image: /home/sttai/data_2025/p1_data/office/train/9_76.jpg, replaced with black image
+[Warning] Broken image: /home/sttai/data_2025/p1_data/office/train/60_33.jpg, replaced with black image
+Traceback (most recent call last):
+  File "linear_probe_all.py", line 174, in <module>
+    main(args)
+  File "linear_probe_all.py", line 116, in main
+    running_loss += loss.item()
+KeyboardInterrupt

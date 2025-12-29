@@ -1,0 +1,33 @@
+TASK_TYPE=distance
+Q=Among the pallets <mask> <mask> <mask> <mask> <mask> <mask>, how far is the rightmost pallet from the shelf <mask>?
+
+REGIONS:
+R0: bbox=(888,848,1141,1078), c=(1014.2,974.1), area=50244, z=0.212, iqr=0.027
+R1: bbox=(863,286,993,414), c=(929.1,350.9), area=13042, z=0.694, iqr=0.027
+R2: bbox=(987,261,1108,405), c=(1048.8,332.6), area=15709, z=0.702, iqr=0.024
+R3: bbox=(577,526,734,642), c=(653.4,583.3), area=13145, z=0.486, iqr=0.031
+R4: bbox=(1106,855,1347,1078), c=(1213.3,973.7), area=38297, z=0.271, iqr=0.027
+R5: bbox=(742,279,869,427), c=(807.0,360.4), area=12861, z=0.678, iqr=0.020
+R6: bbox=(0,73,369,403), c=(165.2,225.6), area=92843, z=0.690, iqr=0.043
+
+HINTS=none
+FAILED:
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+OUTPUT:
+Only fix formatting/range issues; do not add new reasoning.
+Return exactly 2 lines:
+ANSWER=<value>
+USED_REGIONS=[i,j,...]
+No extra lines. No blank lines.
+Do not add spaces around the =.
+Do not quote values.
+NOTES line is forbidden.
+
+ANSWER_FORMAT:
+left_right: left|right
+count: integer
+mcq: integer index (0-based)
+distance: decimal with 2 digits
+
+IMAGES=RGB,DEPTH

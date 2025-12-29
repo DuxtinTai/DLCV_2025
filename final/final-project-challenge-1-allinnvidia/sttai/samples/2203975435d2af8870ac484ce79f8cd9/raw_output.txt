@@ -1,0 +1,2 @@
+ANSWER=left_right:right
+USED_REGIONS=[0,1]

@@ -1,0 +1,28 @@
+{
+  "num_total": 630,
+  "num_scored": 20,
+  "num_missing_pred": 610,
+  "num_missing_gt": 0,
+  "per_task_accuracy": {
+    "left_right": 0.5714285714285714,
+    "mcq": 0.0,
+    "count": 0.0,
+    "distance": 0.0
+  },
+  "overall_accuracy": 0.2,
+  "distance_acc10": 0.0,
+  "distance_error_stats": {
+    "correct_mean": null,
+    "correct_median": null,
+    "incorrect_mean": 8.266666666666667,
+    "incorrect_median": 8.66
+  },
+  "strict_task_match": true,
+  "config": {
+    "split": "val",
+    "pred_jsonl": "output/b_smoke.jsonl",
+    "distance_metric": "acc10",
+    "distance_tol_rel": 0.1,
+    "distance_tol_abs": 0.0
+  }
+}

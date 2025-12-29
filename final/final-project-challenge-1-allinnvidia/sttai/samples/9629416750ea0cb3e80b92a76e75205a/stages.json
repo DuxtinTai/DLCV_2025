@@ -1,0 +1,36 @@
+{
+  "grounding": {
+    "prompt": "TASK_TYPE=distance\nQ=Give me the distance from the pallet <mask> to the pallet <mask>.\n\nREGIONS:\nR0: bbox=(869,271,984,354), c=(931.0,316.5), area=6638, z=0.694, iqr=0.020\nR1: bbox=(775,863,970,1068), c=(877.6,965.2), area=29383, z=0.290, iqr=0.035\n\nHINTS=none\n\nOUTPUT:\nReturn exactly 1 line:\nUSED_REGIONS=[i,j,...]\nPrefer exactly 2 indices when possible.\nNo extra lines. No blank lines.\nDo not add spaces around the =.\nDo not quote values.\n\nIMAGES=RGB,DEPTH",
+    "raw_output": "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!",
+    "payload": null
+  },
+  "debate": {
+    "proposer": {
+      "prompt": "TASK_TYPE=distance\nQ=Give me the distance from the pallet <mask> to the pallet <mask>.\n\nREGIONS:\nR0: bbox=(869,271,984,354), c=(931.0,316.5), area=6638, z=0.694, iqr=0.020\nR1: bbox=(775,863,970,1068), c=(877.6,965.2), area=29383, z=0.290, iqr=0.035\n\nHINTS=none\n\nOUTPUT:\nReturn exactly 2 lines:\nANSWER=<value>\nUSED_REGIONS=[i,j,...]\nNo extra lines. No blank lines.\nDo not add spaces around the =.\nDo not quote values.\n\nANSWER_FORMAT:\nleft_right: left|right\ncount: integer\nmcq: integer index (0-based)\ndistance: decimal with 2 digits\n\nIMAGES=RGB,DEPTH",
+      "raw_output": "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+    },
+    "critic": {
+      "prompt": "TASK_TYPE=distance\nQ=Give me the distance from the pallet <mask> to the pallet <mask>.\n\nREGIONS:\nR0: bbox=(869,271,984,354), c=(931.0,316.5), area=6638, z=0.694, iqr=0.020\nR1: bbox=(775,863,970,1068), c=(877.6,965.2), area=29383, z=0.290, iqr=0.035\n\nHINTS=PROPOSER: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\n\nOUTPUT:\nReturn exactly 1 line:\nISSUES=<none|short sentence>\nNo extra lines. No blank lines.\nDo not add spaces around the =.\nDo not quote values.\n\nIMAGES=RGB,DEPTH",
+      "raw_output": "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+    },
+    "refiner": {
+      "prompt": "TASK_TYPE=distance\nQ=Give me the distance from the pallet <mask> to the pallet <mask>.\n\nREGIONS:\nR0: bbox=(869,271,984,354), c=(931.0,316.5), area=6638, z=0.694, iqr=0.020\nR1: bbox=(775,863,970,1068), c=(877.6,965.2), area=29383, z=0.290, iqr=0.035\n\nHINTS=PROPOSER: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!; CRITIC: !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\n\nOUTPUT:\nReturn exactly 1 line:\nUSED_REGIONS=[i,j,...]\nNo extra lines. No blank lines.\nDo not add spaces around the =.\nDo not quote values.\n\nIMAGES=RGB,DEPTH",
+      "raw_output": "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
+    }
+  },
+  "solve": {
+    "prompt": "TASK_TYPE=distance\nQ=Give me the distance from the pallet <mask> to the pallet <mask>.\n\nREGIONS:\nR0: bbox=(869,271,984,354), c=(931.0,316.5), area=6638, z=0.694, iqr=0.020\nR1: bbox=(775,863,970,1068), c=(877.6,965.2), area=29383, z=0.290, iqr=0.035\n\nHINTS=none\nMODE=debate+cot+verify\nCOT=1\n\nOUTPUT:\nReturn exactly 2 lines:\nANSWER=<value>\nUSED_REGIONS=[i,j,...]\nUSED_REGIONS should contain exactly 2 indices when possible.\nNo extra lines. No blank lines.\nDo not add spaces around the =.\nDo not quote values.\nIf COT=1 only, you may add exactly 1 extra line:\nNOTES=<short, <=120 chars>\n\nANSWER_FORMAT:\nleft_right: left|right\ncount: integer\nmcq: integer index (0-based)\ndistance: decimal with 2 digits\n\nIMAGES=RGB,DEPTH",
+    "raw_output": "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!",
+    "payload": null
+  },
+  "verify": {
+    "prompt": "TASK_TYPE=distance\nQ=Give me the distance from the pallet <mask> to the pallet <mask>.\n\nREGIONS:\nR0: bbox=(869,271,984,354), c=(931.0,316.5), area=6638, z=0.694, iqr=0.020\nR1: bbox=(775,863,970,1068), c=(877.6,965.2), area=29383, z=0.290, iqr=0.035\n\nHINTS=none\nPRIOR:\n!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\n\nOUTPUT:\nOnly fix formatting/range issues; do not add new reasoning.\nReturn exactly 2 lines:\nANSWER=<value>\nUSED_REGIONS=[i,j,...]\nNo extra lines. No blank lines.\nDo not add spaces around the =.\nDo not quote values.\nNOTES line is forbidden.\n\nANSWER_FORMAT:\nleft_right: left|right\ncount: integer\nmcq: integer index (0-based)\ndistance: decimal with 2 digits\n\nIMAGES=RGB,DEPTH",
+    "raw_output": "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!",
+    "payload": null
+  },
+  "repair": {
+    "prompt": "TASK_TYPE=distance\nQ=Give me the distance from the pallet <mask> to the pallet <mask>.\n\nREGIONS:\nR0: bbox=(869,271,984,354), c=(931.0,316.5), area=6638, z=0.694, iqr=0.020\nR1: bbox=(775,863,970,1068), c=(877.6,965.2), area=29383, z=0.290, iqr=0.035\n\nHINTS=none\nFAILED:\n!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!\n\nOUTPUT:\nOnly fix formatting/range issues; do not add new reasoning.\nReturn exactly 2 lines:\nANSWER=<value>\nUSED_REGIONS=[i,j,...]\nNo extra lines. No blank lines.\nDo not add spaces around the =.\nDo not quote values.\nNOTES line is forbidden.\n\nANSWER_FORMAT:\nleft_right: left|right\ncount: integer\nmcq: integer index (0-based)\ndistance: decimal with 2 digits\n\nIMAGES=RGB,DEPTH",
+    "raw_output": "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!",
+    "payload": null
+  }
+}

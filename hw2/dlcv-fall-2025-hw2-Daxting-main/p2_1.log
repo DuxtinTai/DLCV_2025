@@ -1,0 +1,29 @@
+[INFO] Loaded model from ./hw2_data/face/UNet.pt
+[INFO] Found 10 noise files in ./hw2_data/face/noise/
+[SAVE] ./p2_output/00.png
+[SAVE] ./p2_output/01.png
+[SAVE] ./p2_output/02.png
+[SAVE] ./p2_output/03.png
+[SAVE] ./p2_output/04.png
+[SAVE] ./p2_output/05.png
+[SAVE] ./p2_output/06.png
+[SAVE] ./p2_output/07.png
+[SAVE] ./p2_output/08.png
+[SAVE] ./p2_output/09.png
+
+[Evaluation Results]
+00.png: MSE=1.0366, PSNR=47.97
+01.png: MSE=1.5979, PSNR=46.10
+02.png: MSE=1.4694, PSNR=46.46
+03.png: MSE=2.1053, PSNR=44.90
+04.png: MSE=1.3797, PSNR=46.73
+05.png: MSE=3.9506, PSNR=42.16
+06.png: MSE=2.6313, PSNR=43.93
+07.png: MSE=3.2424, PSNR=43.02
+08.png: MSE=1.4345, PSNR=46.56
+09.png: MSE=1.4090, PSNR=46.64
+
+Average MSE: 2.0257
+Average PSNR: 45.45
+
+✅ Great! Your MSE is below 20. (Passing threshold)

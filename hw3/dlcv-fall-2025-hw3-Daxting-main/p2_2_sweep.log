@@ -1,0 +1,22 @@
+[INFO] Dispatched 'fast_greedy' (PID 2755306).
+[INFO] Dispatched 'retry15_beam3' (PID 2755307).
+[INFO] Dispatched 'beam2_retry10' (PID 2755310).
+[INFO] Running configuration 'fast_greedy'
+       max_new_tokens=64, beam=1, batch=12, retry_fraction=0.00
+[INFO] Running configuration 'retry15_beam3'
+       max_new_tokens=64, beam=1, batch=12, retry_fraction=0.15
+[INFO] Running configuration 'beam2_retry10'
+       max_new_tokens=70, beam=2, batch=10, retry_fraction=0.10
+[INFO] fast_greedy scored CIDEr=0.7934741355798648, CLIPScore=0.6911517209932208.
+[INFO] Dispatched 'beam3_short' (PID 2762881).
+[INFO] Running configuration 'beam3_short'
+       max_new_tokens=64, beam=3, batch=8, retry_fraction=0.00
+[WARN] Inference for beam2_retry10 failed or hit timeout (limit 40m).
+[WARN] Inference for retry15_beam3 failed or hit timeout (limit 40m).
+[WARN] Inference for beam3_short failed or hit timeout (limit 40m).
+[INFO] Sweep finished. Summary saved to runs/p2_sweep/summary.tsv
+name           CIDEr               CLIPScore           status   pred_json
+fast_greedy    0.7934741355798648  0.6911517209932208  under    runs/p2_sweep/fast_greedy.json
+beam2_retry10  -                   -                   timeout  runs/p2_sweep/beam2_retry10.json
+retry15_beam3  -                   -                   timeout  runs/p2_sweep/retry15_beam3.json
+beam3_short    -                   -                   timeout  runs/p2_sweep/beam3_short.json

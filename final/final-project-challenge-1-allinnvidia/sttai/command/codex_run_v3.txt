@@ -1,0 +1,15 @@
+# codex_run_v3.txt — One-shot instruction to paste into Codex
+
+Read files in order:
+1) codex_context_v3.md
+2) codex_spec_v3.md
+3) codex_tasks_v3.md
+4) prompt_v3.md
+
+Hard rules:
+- Follow strategy combinations and execution order exactly as defined in codex_spec_v3.md.
+- Do NOT invent new pipeline stages or strategy combinations.
+- Do NOT cache preprocessed images.
+- If anything is ambiguous, produce a report and ask for a decision (do not guess).
+
+Now implement ONLY Phase-0 tasks (T1–T4) from codex_tasks_v3.md.

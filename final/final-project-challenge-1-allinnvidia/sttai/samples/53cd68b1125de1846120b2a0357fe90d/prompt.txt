@@ -1,0 +1,32 @@
+TASK_TYPE=left_right
+Q=Does the pallet <mask> appear on the left or right side of the pallet <mask>?
+
+REGIONS:
+R0: bbox=(585,280,729,402), c=(659.3,342.1), area=10823, z=0.796
+R1: bbox=(1349,668,1549,873), c=(1452.0,768.8), area=27627, z=0.573
+
+HINTS=none
+PROPOSAL:
+PROPOSAL_ANSWER=left
+PROPOSAL_USED_REGIONS=[0,1]
+PROPOSAL_EVIDENCE=dx=-792.8px
+COT=1
+
+OUTPUT:
+Return exactly 3 lines:
+ANSWER=<value>
+USED_REGIONS=[i,j,...]
+CHECK=accept|corrected
+No extra lines. No blank lines.
+Do not add spaces around the =.
+Do not quote values.
+If COT=1 only, you may add exactly 1 extra line:
+NOTES=<short, <=120 chars>
+
+ANSWER_FORMAT:
+left_right: left|right
+count: integer
+mcq: integer index (0-based)
+distance: decimal with 2 digits
+
+IMAGES=RGB,DEPTH

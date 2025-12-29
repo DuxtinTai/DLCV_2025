@@ -1,0 +1,14 @@
+{
+  "sample_id": "fe8056e6929456b3d0e7676c0b642c6a",
+  "task_type": "distance",
+  "depth_stats": {
+    "mode": "linear",
+    "p1": null,
+    "p99": null
+  },
+  "max_new_tokens": 32,
+  "parse_status": "regex_fail",
+  "extracted_from": "fallback",
+  "is_correct": false,
+  "fail_reason": "parse"
+}

@@ -1,0 +1,21 @@
+[INFO] combined_ddpm.pth saved successfully
+[INFO] Loaded combined model from ./combined_ddpm.pth
+[INFO] Generating MNIST-M samples...
+[Mode 1] digit 0 done (50 images).
+[Mode 1] digit 2 done (50 images).
+[Mode 1] digit 4 done (50 images).
+[Mode 1] digit 6 done (50 images).
+[Mode 1] digit 8 done (50 images).
+[INFO] Sampling finished. Images saved in ./p1_output/mnistm.
+[INFO] Generating SVHN samples...
+[Mode 2] digit 1 done (50 images).
+[Mode 2] digit 3 done (50 images).
+[Mode 2] digit 5 done (50 images).
+[Mode 2] digit 7 done (50 images).
+[Mode 2] digit 9 done (50 images).
+[INFO] Sampling finished. Images saved in ./p1_output/svhn.
+[INFO] All done! Results in ./p1_output/mnistm and ./p1_output/svhn.
+Model loaded from Classifier.pth
+MNIST-M acc = 0.9960 (correct/total = 249/250)
+SVHN acc = 0.9960 (correct/total = 249/250)
+acc = 0.9960

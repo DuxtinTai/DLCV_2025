@@ -1,0 +1,1059 @@
+LatentDiffusion: Running in eps-prediction mode
+DiffusionWrapper has 859.52 M params.
+making attention of type 'vanilla' with 512 in_channels
+Working with z of shape (1, 4, 32, 32) = 4096 dimensions.
+making attention of type 'vanilla' with 512 in_channels
+[Info] Loaded SD base.
+[Epoch 001] train loss: 0.088750 | lr: 6.995165e-04 | control_scale:0.550
+[Save(best)] ./p3_ckpt/p3_v5_ckpt.pth (best so far: 0.088750)
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_001.pth
+[Preview] saved ./p3_ckpt/epoch_001_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_001_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_001_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_001_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_001_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_001_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_001_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_001_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_001_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_001_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_001_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_001_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_001_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_001_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_001_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_001_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_001_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_001_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_001_preview/18.png
+[Epoch 002] train loss: 0.088753 | lr: 6.980681e-04 | control_scale:0.600
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_002.pth
+[Preview] saved ./p3_ckpt/epoch_002_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_002_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_002_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_002_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_002_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_002_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_002_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_002_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_002_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_002_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_002_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_002_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_002_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_002_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_002_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_002_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_002_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_002_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_002_preview/18.png
+[Epoch 003] train loss: 0.087980 | lr: 6.956604e-04 | control_scale:0.650
+[Save(best)] ./p3_ckpt/p3_v5_ckpt.pth (best so far: 0.087980)
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_003.pth
+[Preview] saved ./p3_ckpt/epoch_003_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_003_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_003_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_003_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_003_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_003_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_003_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_003_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_003_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_003_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_003_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_003_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_003_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_003_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_003_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_003_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_003_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_003_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_003_preview/18.png
+[Epoch 004] train loss: 0.089058 | lr: 6.923029e-04 | control_scale:0.700
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_004.pth
+[Preview] saved ./p3_ckpt/epoch_004_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_004_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_004_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_004_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_004_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_004_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_004_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_004_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_004_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_004_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_004_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_004_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_004_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_004_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_004_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_004_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_004_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_004_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_004_preview/18.png
+[Epoch 005] train loss: 0.089149 | lr: 6.880088e-04 | control_scale:0.750
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_005.pth
+[Preview] saved ./p3_ckpt/epoch_005_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_005_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_005_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_005_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_005_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_005_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_005_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_005_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_005_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_005_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_005_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_005_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_005_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_005_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_005_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_005_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_005_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_005_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_005_preview/18.png
+[Epoch 006] train loss: 0.089139 | lr: 6.827952e-04 | control_scale:0.800
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_006.pth
+[Preview] saved ./p3_ckpt/epoch_006_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_006_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_006_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_006_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_006_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_006_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_006_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_006_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_006_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_006_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_006_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_006_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_006_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_006_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_006_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_006_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_006_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_006_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_006_preview/18.png
+[Epoch 007] train loss: 0.089374 | lr: 6.766826e-04 | control_scale:0.850
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_007.pth
+[Preview] saved ./p3_ckpt/epoch_007_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_007_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_007_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_007_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_007_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_007_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_007_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_007_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_007_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_007_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_007_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_007_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_007_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_007_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_007_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_007_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_007_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_007_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_007_preview/18.png
+[Epoch 008] train loss: 0.088753 | lr: 6.696951e-04 | control_scale:0.900
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_008.pth
+[Preview] saved ./p3_ckpt/epoch_008_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_008_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_008_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_008_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_008_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_008_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_008_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_008_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_008_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_008_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_008_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_008_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_008_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_008_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_008_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_008_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_008_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_008_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_008_preview/18.png
+[Epoch 009] train loss: 0.088963 | lr: 6.618603e-04 | control_scale:0.950
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_009.pth
+[Preview] saved ./p3_ckpt/epoch_009_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_009_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_009_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_009_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_009_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_009_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_009_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_009_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_009_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_009_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_009_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_009_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_009_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_009_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_009_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_009_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_009_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_009_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_009_preview/18.png
+[Epoch 010] train loss: 0.089324 | lr: 6.532092e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_010.pth
+[Preview] saved ./p3_ckpt/epoch_010_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_010_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_010_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_010_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_010_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_010_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_010_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_010_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_010_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_010_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_010_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_010_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_010_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_010_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_010_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_010_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_010_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_010_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_010_preview/18.png
+[Epoch 011] train loss: 0.088529 | lr: 6.437757e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_011.pth
+[Preview] saved ./p3_ckpt/epoch_011_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_011_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_011_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_011_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_011_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_011_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_011_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_011_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_011_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_011_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_011_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_011_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_011_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_011_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_011_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_011_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_011_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_011_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_011_preview/18.png
+[Epoch 012] train loss: 0.089091 | lr: 6.335973e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_012.pth
+[Preview] saved ./p3_ckpt/epoch_012_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_012_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_012_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_012_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_012_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_012_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_012_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_012_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_012_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_012_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_012_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_012_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_012_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_012_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_012_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_012_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_012_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_012_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_012_preview/18.png
+[Epoch 013] train loss: 0.089670 | lr: 6.227140e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_013.pth
+[Preview] saved ./p3_ckpt/epoch_013_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_013_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_013_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_013_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_013_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_013_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_013_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_013_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_013_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_013_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_013_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_013_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_013_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_013_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_013_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_013_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_013_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_013_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_013_preview/18.png
+[Epoch 014] train loss: 0.088730 | lr: 6.111689e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_014.pth
+[Preview] saved ./p3_ckpt/epoch_014_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_014_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_014_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_014_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_014_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_014_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_014_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_014_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_014_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_014_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_014_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_014_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_014_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_014_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_014_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_014_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_014_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_014_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_014_preview/18.png
+[Epoch 015] train loss: 0.089239 | lr: 5.990074e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_015.pth
+[Preview] saved ./p3_ckpt/epoch_015_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_015_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_015_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_015_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_015_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_015_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_015_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_015_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_015_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_015_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_015_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_015_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_015_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_015_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_015_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_015_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_015_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_015_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_015_preview/18.png
+[Epoch 016] train loss: 0.088711 | lr: 5.862776e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_016.pth
+[Preview] saved ./p3_ckpt/epoch_016_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_016_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_016_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_016_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_016_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_016_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_016_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_016_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_016_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_016_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_016_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_016_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_016_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_016_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_016_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_016_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_016_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_016_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_016_preview/18.png
+[Epoch 017] train loss: 0.088624 | lr: 5.730297e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_017.pth
+[Preview] saved ./p3_ckpt/epoch_017_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_017_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_017_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_017_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_017_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_017_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_017_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_017_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_017_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_017_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_017_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_017_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_017_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_017_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_017_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_017_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_017_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_017_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_017_preview/18.png
+[Epoch 018] train loss: 0.088668 | lr: 5.593159e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_018.pth
+[Preview] saved ./p3_ckpt/epoch_018_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_018_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_018_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_018_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_018_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_018_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_018_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_018_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_018_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_018_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_018_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_018_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_018_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_018_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_018_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_018_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_018_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_018_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_018_preview/18.png
+[Epoch 019] train loss: 0.089305 | lr: 5.451905e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_019.pth
+[Preview] saved ./p3_ckpt/epoch_019_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_019_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_019_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_019_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_019_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_019_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_019_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_019_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_019_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_019_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_019_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_019_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_019_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_019_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_019_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_019_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_019_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_019_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_019_preview/18.png
+[Epoch 020] train loss: 0.088865 | lr: 5.307092e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_020.pth
+[Preview] saved ./p3_ckpt/epoch_020_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_020_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_020_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_020_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_020_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_020_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_020_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_020_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_020_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_020_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_020_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_020_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_020_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_020_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_020_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_020_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_020_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_020_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_020_preview/18.png
+[Epoch 021] train loss: 0.088693 | lr: 5.159290e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_021.pth
+[Preview] saved ./p3_ckpt/epoch_021_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_021_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_021_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_021_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_021_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_021_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_021_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_021_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_021_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_021_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_021_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_021_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_021_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_021_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_021_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_021_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_021_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_021_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_021_preview/18.png
+[Epoch 022] train loss: 0.089395 | lr: 5.009084e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_022.pth
+[Preview] saved ./p3_ckpt/epoch_022_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_022_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_022_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_022_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_022_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_022_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_022_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_022_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_022_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_022_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_022_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_022_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_022_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_022_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_022_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_022_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_022_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_022_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_022_preview/18.png
+[Epoch 023] train loss: 0.088970 | lr: 4.857066e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_023.pth
+[Preview] saved ./p3_ckpt/epoch_023_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_023_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_023_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_023_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_023_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_023_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_023_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_023_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_023_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_023_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_023_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_023_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_023_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_023_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_023_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_023_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_023_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_023_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_023_preview/18.png
+[Epoch 024] train loss: 0.088498 | lr: 4.703837e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_024.pth
+[Preview] saved ./p3_ckpt/epoch_024_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_024_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_024_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_024_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_024_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_024_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_024_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_024_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_024_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_024_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_024_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_024_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_024_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_024_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_024_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_024_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_024_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_024_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_024_preview/18.png
+[Epoch 025] train loss: 0.089009 | lr: 4.550000e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_025.pth
+[Preview] saved ./p3_ckpt/epoch_025_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_025_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_025_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_025_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_025_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_025_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_025_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_025_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_025_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_025_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_025_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_025_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_025_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_025_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_025_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_025_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_025_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_025_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_025_preview/18.png
+[Epoch 026] train loss: 0.088338 | lr: 4.396163e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_026.pth
+[Preview] saved ./p3_ckpt/epoch_026_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_026_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_026_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_026_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_026_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_026_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_026_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_026_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_026_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_026_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_026_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_026_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_026_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_026_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_026_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_026_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_026_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_026_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_026_preview/18.png
+[Epoch 027] train loss: 0.088697 | lr: 4.242934e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_027.pth
+[Preview] saved ./p3_ckpt/epoch_027_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_027_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_027_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_027_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_027_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_027_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_027_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_027_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_027_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_027_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_027_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_027_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_027_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_027_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_027_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_027_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_027_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_027_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_027_preview/18.png
+[Epoch 028] train loss: 0.088712 | lr: 4.090916e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_028.pth
+[Preview] saved ./p3_ckpt/epoch_028_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_028_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_028_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_028_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_028_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_028_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_028_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_028_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_028_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_028_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_028_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_028_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_028_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_028_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_028_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_028_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_028_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_028_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_028_preview/18.png
+[Epoch 029] train loss: 0.089423 | lr: 3.940710e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_029.pth
+[Preview] saved ./p3_ckpt/epoch_029_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_029_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_029_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_029_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_029_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_029_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_029_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_029_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_029_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_029_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_029_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_029_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_029_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_029_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_029_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_029_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_029_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_029_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_029_preview/18.png
+[Epoch 030] train loss: 0.089655 | lr: 3.792908e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_030.pth
+[Preview] saved ./p3_ckpt/epoch_030_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_030_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_030_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_030_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_030_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_030_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_030_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_030_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_030_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_030_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_030_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_030_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_030_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_030_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_030_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_030_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_030_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_030_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_030_preview/18.png
+[Epoch 031] train loss: 0.088903 | lr: 3.648095e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_031.pth
+[Preview] saved ./p3_ckpt/epoch_031_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_031_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_031_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_031_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_031_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_031_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_031_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_031_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_031_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_031_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_031_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_031_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_031_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_031_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_031_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_031_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_031_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_031_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_031_preview/18.png
+[Epoch 032] train loss: 0.089205 | lr: 3.506841e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_032.pth
+[Preview] saved ./p3_ckpt/epoch_032_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_032_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_032_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_032_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_032_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_032_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_032_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_032_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_032_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_032_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_032_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_032_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_032_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_032_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_032_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_032_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_032_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_032_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_032_preview/18.png
+[Epoch 033] train loss: 0.088839 | lr: 3.369703e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_033.pth
+[Preview] saved ./p3_ckpt/epoch_033_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_033_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_033_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_033_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_033_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_033_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_033_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_033_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_033_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_033_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_033_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_033_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_033_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_033_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_033_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_033_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_033_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_033_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_033_preview/18.png
+[Epoch 034] train loss: 0.088864 | lr: 3.237224e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_034.pth
+[Preview] saved ./p3_ckpt/epoch_034_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_034_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_034_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_034_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_034_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_034_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_034_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_034_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_034_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_034_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_034_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_034_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_034_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_034_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_034_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_034_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_034_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_034_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_034_preview/18.png
+[Epoch 035] train loss: 0.088935 | lr: 3.109926e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_035.pth
+[Preview] saved ./p3_ckpt/epoch_035_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_035_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_035_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_035_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_035_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_035_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_035_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_035_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_035_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_035_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_035_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_035_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_035_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_035_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_035_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_035_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_035_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_035_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_035_preview/18.png
+[Epoch 036] train loss: 0.088673 | lr: 2.988311e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_036.pth
+[Preview] saved ./p3_ckpt/epoch_036_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_036_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_036_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_036_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_036_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_036_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_036_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_036_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_036_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_036_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_036_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_036_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_036_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_036_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_036_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_036_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_036_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_036_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_036_preview/18.png
+[Epoch 037] train loss: 0.088773 | lr: 2.872860e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_037.pth
+[Preview] saved ./p3_ckpt/epoch_037_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_037_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_037_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_037_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_037_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_037_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_037_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_037_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_037_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_037_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_037_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_037_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_037_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_037_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_037_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_037_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_037_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_037_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_037_preview/18.png
+[Epoch 038] train loss: 0.089508 | lr: 2.764027e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_038.pth
+[Preview] saved ./p3_ckpt/epoch_038_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_038_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_038_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_038_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_038_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_038_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_038_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_038_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_038_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_038_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_038_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_038_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_038_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_038_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_038_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_038_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_038_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_038_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_038_preview/18.png
+[Epoch 039] train loss: 0.089566 | lr: 2.662243e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_039.pth
+[Preview] saved ./p3_ckpt/epoch_039_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_039_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_039_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_039_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_039_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_039_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_039_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_039_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_039_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_039_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_039_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_039_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_039_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_039_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_039_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_039_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_039_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_039_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_039_preview/18.png
+[Epoch 040] train loss: 0.089359 | lr: 2.567908e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_040.pth
+[Preview] saved ./p3_ckpt/epoch_040_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_040_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_040_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_040_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_040_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_040_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_040_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_040_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_040_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_040_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_040_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_040_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_040_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_040_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_040_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_040_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_040_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_040_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_040_preview/18.png
+[Epoch 041] train loss: 0.088431 | lr: 2.481397e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_041.pth
+[Preview] saved ./p3_ckpt/epoch_041_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_041_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_041_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_041_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_041_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_041_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_041_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_041_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_041_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_041_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_041_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_041_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_041_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_041_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_041_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_041_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_041_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_041_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_041_preview/18.png
+[Epoch 042] train loss: 0.088421 | lr: 2.403049e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_042.pth
+[Preview] saved ./p3_ckpt/epoch_042_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_042_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_042_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_042_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_042_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_042_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_042_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_042_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_042_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_042_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_042_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_042_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_042_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_042_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_042_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_042_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_042_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_042_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_042_preview/18.png
+[Epoch 043] train loss: 0.089317 | lr: 2.333174e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_043.pth
+[Preview] saved ./p3_ckpt/epoch_043_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_043_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_043_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_043_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_043_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_043_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_043_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_043_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_043_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_043_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_043_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_043_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_043_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_043_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_043_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_043_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_043_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_043_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_043_preview/18.png
+[Epoch 044] train loss: 0.089053 | lr: 2.272048e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_044.pth
+[Preview] saved ./p3_ckpt/epoch_044_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_044_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_044_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_044_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_044_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_044_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_044_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_044_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_044_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_044_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_044_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_044_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_044_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_044_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_044_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_044_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_044_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_044_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_044_preview/18.png
+[Epoch 045] train loss: 0.088832 | lr: 2.219912e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_045.pth
+[Preview] saved ./p3_ckpt/epoch_045_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_045_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_045_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_045_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_045_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_045_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_045_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_045_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_045_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_045_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_045_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_045_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_045_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_045_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_045_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_045_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_045_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_045_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_045_preview/18.png
+[Epoch 046] train loss: 0.088840 | lr: 2.176971e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_046.pth
+[Preview] saved ./p3_ckpt/epoch_046_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_046_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_046_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_046_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_046_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_046_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_046_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_046_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_046_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_046_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_046_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_046_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_046_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_046_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_046_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_046_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_046_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_046_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_046_preview/18.png
+[Epoch 047] train loss: 0.088964 | lr: 2.143396e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_047.pth
+[Preview] saved ./p3_ckpt/epoch_047_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_047_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_047_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_047_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_047_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_047_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_047_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_047_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_047_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_047_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_047_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_047_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_047_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_047_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_047_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_047_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_047_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_047_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_047_preview/18.png
+[Epoch 048] train loss: 0.088838 | lr: 2.119319e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_048.pth
+[Preview] saved ./p3_ckpt/epoch_048_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_048_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_048_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_048_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_048_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_048_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_048_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_048_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_048_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_048_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_048_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_048_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_048_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_048_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_048_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_048_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_048_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_048_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_048_preview/18.png
+[Epoch 049] train loss: 0.089077 | lr: 2.104835e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_049.pth
+[Preview] saved ./p3_ckpt/epoch_049_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_049_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_049_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_049_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_049_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_049_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_049_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_049_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_049_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_049_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_049_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_049_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_049_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_049_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_049_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_049_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_049_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_049_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_049_preview/18.png
+[Epoch 050] train loss: 0.089185 | lr: 7.000000e-04 | control_scale:1.000
+[Save] ./p3_ckpt/p3_v5_ckpt_epoch_050.pth
+[Preview] saved ./p3_ckpt/epoch_050_preview/0.png
+[Preview] saved ./p3_ckpt/epoch_050_preview/1.png
+[Preview] saved ./p3_ckpt/epoch_050_preview/2.png
+[Preview] saved ./p3_ckpt/epoch_050_preview/3.png
+[Preview] saved ./p3_ckpt/epoch_050_preview/4.png
+[Preview] saved ./p3_ckpt/epoch_050_preview/5.png
+[Preview] saved ./p3_ckpt/epoch_050_preview/6.png
+[Preview] saved ./p3_ckpt/epoch_050_preview/7.png
+[Preview] saved ./p3_ckpt/epoch_050_preview/8.png
+[Preview] saved ./p3_ckpt/epoch_050_preview/9.png
+[Preview] saved ./p3_ckpt/epoch_050_preview/10.png
+[Preview] saved ./p3_ckpt/epoch_050_preview/11.png
+[Preview] saved ./p3_ckpt/epoch_050_preview/12.png
+[Preview] saved ./p3_ckpt/epoch_050_preview/13.png
+[Preview] saved ./p3_ckpt/epoch_050_preview/14.png
+[Preview] saved ./p3_ckpt/epoch_050_preview/15.png
+[Preview] saved ./p3_ckpt/epoch_050_preview/16.png
+[Preview] saved ./p3_ckpt/epoch_050_preview/17.png
+[Preview] saved ./p3_ckpt/epoch_050_preview/18.png
+[Done] saved to ./p3_ckpt/p3_v5_ckpt.pth

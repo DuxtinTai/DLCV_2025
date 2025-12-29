@@ -1,0 +1,22 @@
+# DLCV Final Project Dataset Notes
+
+## Location
+- Primary dataset (shared): /home/chiehchihlin/dlcv_2025fall/final-project-challenge-1-lab421/DLCV_Final1
+- Shortcut inside this workspace: /home/sttai/DLCV_FINAL/dataset/DLCV_Final1 (symlink)
+
+## Structure Overview
+- train/ (depths + freshly restored RGB images), val/, test/, train_sample/, utils/
+- train.json (217,805 QA entries), val.json (630), test.json (1,312)
+- train_sample contains a small fully unpacked subset (RGB+depth) for quick sanity checks.
+
+## Current Status
+- ✅ Validation/test splits: both RGB and depth PNGs present plus backup tarballs; ready to use immediately.
+- ✅ Depth maps for training: 34,001 PNGs in train/depths plus depths.tar.gz archive; accessible.
+- ✅ Training RGBs: train/images now contains 34,001 PNGs (1:1 with depths/train.json entries). Archive has been re-downloaded and extracted successfully.
+- ✅ Annotation JSONs: all present with normalized answers and RLE masks.
+- ⚠️ Large size: expanded training RGBs add ~97 GB (train/images alone). Keep data in shared location to avoid duplication.
+
+## Next Steps / Reminders
+- Keep `images.tar.gz` safe as a backup if space allows; otherwise coordinate before deleting.
+- When syncing to another machine, remember to copy the expanded RGBs or the tarball plus extraction notes.
+- Use train_sample for quick experiments when the full 34k pairs are unnecessary.

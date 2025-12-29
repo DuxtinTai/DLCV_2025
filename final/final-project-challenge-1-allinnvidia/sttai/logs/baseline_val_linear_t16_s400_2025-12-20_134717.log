@@ -1,0 +1,59 @@
+nohup: ignoring input
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:03<00:13,  3.45s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:07<00:11,  3.69s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:11<00:08,  4.08s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:15<00:03,  3.98s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:15<00:00,  2.64s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:15<00:00,  3.19s/it]
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Traceback (most recent call last):
+  File "/home/sttai/DLCV_FINAL/run_baseline.py", line 14, in <module>
+    main()
+  File "/home/sttai/DLCV_FINAL/src/codex_pipeline/run_baseline.py", line 287, in main
+    raw_output = runner.run(user_prompt, rgb, depth_image)
+  File "/home/sttai/DLCV_FINAL/src/codex_pipeline/model_runner.py", line 116, in run
+    outputs = self.model.generate(**inputs, **gen_kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 115, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/transformers/generation/utils.py", line 2564, in generate
+    result = decoding_method(
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/transformers/generation/utils.py", line 2784, in _sample
+    outputs = self(**model_inputs, return_dict=True)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/transformers/utils/generic.py", line 918, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 1476, in forward
+    outputs = self.model(
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 1257, in forward
+    image_embeds = self.get_image_features(pixel_values, image_grid_thw)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 1170, in get_image_features
+    image_embeds = self.visual(pixel_values, grid_thw=image_grid_thw)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 453, in forward
+    hidden_states = blk(
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/transformers/modeling_layers.py", line 94, in __call__
+    return super().__call__(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 281, in forward
+    hidden_states = hidden_states + self.attn(
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 209, in forward
+    query_states, key_states = apply_rotary_pos_emb_vision(query_states, key_states, cos, sin)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 137, in apply_rotary_pos_emb_vision
+    q_embed = (q * cos) + (rotate_half(q) * sin)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 127, in rotate_half
+    return torch.cat((-x2, x1), dim=-1)
+KeyboardInterrupt

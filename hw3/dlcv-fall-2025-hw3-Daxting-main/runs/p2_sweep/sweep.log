@@ -1,0 +1,6 @@
+[INFO] Sweep finished. Summary saved to runs/p2_sweep/summary.tsv
+name           CIDEr               CLIPScore           status   pred_json
+fast_greedy    0.7934741355798648  0.6911517209932208  under    runs/p2_sweep/fast_greedy.json
+beam2_retry10  -                   -                   timeout  runs/p2_sweep/beam2_retry10.json
+retry15_beam3  -                   -                   timeout  runs/p2_sweep/retry15_beam3.json
+beam3_short    -                   -                   timeout  runs/p2_sweep/beam3_short.json

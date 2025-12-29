@@ -1,0 +1,28 @@
+TASK_TYPE=left_right
+Q=From this viewpoint, does the pallet <mask> appear on the right-hand side of the pallet <mask>?
+
+REGIONS:
+R0: bbox=(872,140,1011,310), c=(943.0,225.1), area=18700, z=0.757
+R1: bbox=(1150,123,1318,255), c=(1241.2,188.4), area=15275, z=0.816
+
+HINTS=none
+FAILED:
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+OUTPUT:
+Only fix formatting/range issues; do not add new reasoning.
+Return exactly 2 lines:
+ANSWER=<value>
+USED_REGIONS=[i,j,...]
+No extra lines. No blank lines.
+Do not add spaces around the =.
+Do not quote values.
+NOTES line is forbidden.
+
+ANSWER_FORMAT:
+left_right: left|right
+count: integer
+mcq: integer index (0-based)
+distance: decimal with 2 digits
+
+IMAGES=RGB,DEPTH

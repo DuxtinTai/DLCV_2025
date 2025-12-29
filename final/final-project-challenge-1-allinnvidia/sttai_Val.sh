@@ -1,0 +1,1 @@
+bash scripts/run_experiments.sh baseline_full_linear_proposal_verify

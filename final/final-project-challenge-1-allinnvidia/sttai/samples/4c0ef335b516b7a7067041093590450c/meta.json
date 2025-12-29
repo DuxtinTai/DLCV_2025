@@ -1,0 +1,14 @@
+{
+  "sample_id": "4c0ef335b516b7a7067041093590450c",
+  "task_type": "mcq",
+  "depth_stats": {
+    "mode": "linear",
+    "p1": null,
+    "p99": null
+  },
+  "max_new_tokens": 32,
+  "parse_status": "regex_ok",
+  "extracted_from": "regex",
+  "is_correct": false,
+  "fail_reason": ""
+}

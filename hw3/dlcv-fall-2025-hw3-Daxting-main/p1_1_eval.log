@@ -1,0 +1,25 @@
+Total golden: 1000
+Total predictions: 1000
+Correct predictions: 323
+Accuracy: 32.30%
+Wrong examples (677):
+  Index: 1 | Image: COCO_val2014_000000485564
+  Question: Is there a car in the image?
+  Golden: yes | Prediction: no
+  ---
+  Index: 2 | Image: COCO_val2014_000000265719
+  Question: Is there a spoon in the image?
+  Golden: yes | Prediction: no
+  ---
+  Index: 3 | Image: COCO_val2014_000000038645
+  Question: Is there a chair in the image?
+  Golden: yes | Prediction: no
+  ---
+  Index: 4 | Image: COCO_val2014_000000313162
+  Question: Is there a dining table in the image?
+  Golden: yes | Prediction: no
+  ---
+  Index: 5 | Image: COCO_val2014_000000299074
+  Question: Is there a cell phone in the image?
+  Golden: yes | Prediction: no
+  ---

@@ -1,0 +1,183 @@
+===== Run 1 =====
+/home/sttai/miniconda3/envs/hw3_p1/lib/python3.10/site-packages/huggingface_hub/file_download.py:942: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+[Info] VCD enabled (alpha=0.5, beta=0.1, noise_step=200)
+[Info] Loading LLaVA weights from: llava-v1.5-7b on cuda
+Loading LLaVA from base model...
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:06<00:06,  6.79s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:09<00:00,  4.21s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:09<00:00,  4.60s/it]
+[Info] Loading annotations: hw3_data/p1_data/val.json
+[Info] Processed 50/1000 samples
+[Info] Processed 100/1000 samples
+[Info] Processed 150/1000 samples
+[Info] Processed 200/1000 samples
+[Info] Processed 250/1000 samples
+[Info] Processed 300/1000 samples
+[Info] Processed 350/1000 samples
+[Info] Processed 400/1000 samples
+[Info] Processed 450/1000 samples
+[Info] Processed 500/1000 samples
+[Info] Processed 550/1000 samples
+[Info] Processed 600/1000 samples
+[Info] Processed 650/1000 samples
+[Info] Processed 700/1000 samples
+[Info] Processed 750/1000 samples
+[Info] Processed 800/1000 samples
+[Info] Processed 850/1000 samples
+[Info] Processed 900/1000 samples
+[Info] Processed 950/1000 samples
+[Info] Processed 1000/1000 samples
+[Done] Saved predictions to: p1_repeat_runs/pred_run1.json (1000 items)
+Total golden: 1000
+Total predictions: 1000
+Correct predictions: 675
+Accuracy: 67.50%
+Wrong examples (325):
+[Run 1] Inference time: 154s
+===== Run 2 =====
+/home/sttai/miniconda3/envs/hw3_p1/lib/python3.10/site-packages/huggingface_hub/file_download.py:942: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+[Info] VCD enabled (alpha=0.5, beta=0.1, noise_step=200)
+[Info] Loading LLaVA weights from: llava-v1.5-7b on cuda
+Loading LLaVA from base model...
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:06<00:06,  6.90s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:09<00:00,  4.29s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:09<00:00,  4.68s/it]
+[Info] Loading annotations: hw3_data/p1_data/val.json
+[Info] Processed 50/1000 samples
+[Info] Processed 100/1000 samples
+[Info] Processed 150/1000 samples
+[Info] Processed 200/1000 samples
+[Info] Processed 250/1000 samples
+[Info] Processed 300/1000 samples
+[Info] Processed 350/1000 samples
+[Info] Processed 400/1000 samples
+[Info] Processed 450/1000 samples
+[Info] Processed 500/1000 samples
+[Info] Processed 550/1000 samples
+[Info] Processed 600/1000 samples
+[Info] Processed 650/1000 samples
+[Info] Processed 700/1000 samples
+[Info] Processed 750/1000 samples
+[Info] Processed 800/1000 samples
+[Info] Processed 850/1000 samples
+[Info] Processed 900/1000 samples
+[Info] Processed 950/1000 samples
+[Info] Processed 1000/1000 samples
+[Done] Saved predictions to: p1_repeat_runs/pred_run2.json (1000 items)
+Total golden: 1000
+Total predictions: 1000
+Correct predictions: 677
+Accuracy: 67.70%
+Wrong examples (323):
+[Run 2] Inference time: 161s
+===== Run 3 =====
+/home/sttai/miniconda3/envs/hw3_p1/lib/python3.10/site-packages/huggingface_hub/file_download.py:942: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+[Info] VCD enabled (alpha=0.5, beta=0.1, noise_step=200)
+[Info] Loading LLaVA weights from: llava-v1.5-7b on cuda
+Loading LLaVA from base model...
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:06<00:06,  6.76s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:09<00:00,  4.23s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:09<00:00,  4.61s/it]
+[Info] Loading annotations: hw3_data/p1_data/val.json
+[Info] Processed 50/1000 samples
+[Info] Processed 100/1000 samples
+[Info] Processed 150/1000 samples
+[Info] Processed 200/1000 samples
+[Info] Processed 250/1000 samples
+[Info] Processed 300/1000 samples
+[Info] Processed 350/1000 samples
+[Info] Processed 400/1000 samples
+[Info] Processed 450/1000 samples
+[Info] Processed 500/1000 samples
+[Info] Processed 550/1000 samples
+[Info] Processed 600/1000 samples
+[Info] Processed 650/1000 samples
+[Info] Processed 700/1000 samples
+[Info] Processed 750/1000 samples
+[Info] Processed 800/1000 samples
+[Info] Processed 850/1000 samples
+[Info] Processed 900/1000 samples
+[Info] Processed 950/1000 samples
+[Info] Processed 1000/1000 samples
+[Done] Saved predictions to: p1_repeat_runs/pred_run3.json (1000 items)
+Total golden: 1000
+Total predictions: 1000
+Correct predictions: 669
+Accuracy: 66.90%
+Wrong examples (331):
+[Run 3] Inference time: 164s
+===== Run 4 =====
+/home/sttai/miniconda3/envs/hw3_p1/lib/python3.10/site-packages/huggingface_hub/file_download.py:942: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+[Info] VCD enabled (alpha=0.5, beta=0.1, noise_step=200)
+[Info] Loading LLaVA weights from: llava-v1.5-7b on cuda
+Loading LLaVA from base model...
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:06<00:06,  6.83s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:09<00:00,  4.24s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:09<00:00,  4.63s/it]
+[Info] Loading annotations: hw3_data/p1_data/val.json
+[Info] Processed 50/1000 samples
+[Info] Processed 100/1000 samples
+[Info] Processed 150/1000 samples
+[Info] Processed 200/1000 samples
+[Info] Processed 250/1000 samples
+[Info] Processed 300/1000 samples
+[Info] Processed 350/1000 samples
+[Info] Processed 400/1000 samples
+[Info] Processed 450/1000 samples
+[Info] Processed 500/1000 samples
+[Info] Processed 550/1000 samples
+[Info] Processed 600/1000 samples
+[Info] Processed 650/1000 samples
+[Info] Processed 700/1000 samples
+[Info] Processed 750/1000 samples
+[Info] Processed 800/1000 samples
+[Info] Processed 850/1000 samples
+[Info] Processed 900/1000 samples
+[Info] Processed 950/1000 samples
+[Info] Processed 1000/1000 samples
+[Done] Saved predictions to: p1_repeat_runs/pred_run4.json (1000 items)
+Total golden: 1000
+Total predictions: 1000
+Correct predictions: 675
+Accuracy: 67.50%
+Wrong examples (325):
+[Run 4] Inference time: 159s
+===== Run 5 =====
+/home/sttai/miniconda3/envs/hw3_p1/lib/python3.10/site-packages/huggingface_hub/file_download.py:942: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+[Info] VCD enabled (alpha=0.5, beta=0.1, noise_step=200)
+[Info] Loading LLaVA weights from: llava-v1.5-7b on cuda
+Loading LLaVA from base model...
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:06<00:06,  6.99s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:09<00:00,  4.34s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:09<00:00,  4.74s/it]
+[Info] Loading annotations: hw3_data/p1_data/val.json
+[Info] Processed 50/1000 samples
+[Info] Processed 100/1000 samples
+[Info] Processed 150/1000 samples
+[Info] Processed 200/1000 samples
+[Info] Processed 250/1000 samples
+[Info] Processed 300/1000 samples
+[Info] Processed 350/1000 samples
+[Info] Processed 400/1000 samples
+[Info] Processed 450/1000 samples
+[Info] Processed 500/1000 samples
+[Info] Processed 550/1000 samples
+[Info] Processed 600/1000 samples
+[Info] Processed 650/1000 samples
+[Info] Processed 700/1000 samples
+[Info] Processed 750/1000 samples
+[Info] Processed 800/1000 samples
+[Info] Processed 850/1000 samples
+[Info] Processed 900/1000 samples
+[Info] Processed 950/1000 samples
+[Info] Processed 1000/1000 samples
+[Done] Saved predictions to: p1_repeat_runs/pred_run5.json (1000 items)
+Total golden: 1000
+Total predictions: 1000
+Correct predictions: 677
+Accuracy: 67.70%
+Wrong examples (323):
+[Run 5] Inference time: 160s
+===== Summary =====
+Run 1: 67.5000% (time: 154s)
+Run 2: 67.7000% (time: 161s)
+Run 3: 66.9000% (time: 164s)
+Run 4: 67.5000% (time: 159s)
+Run 5: 67.7000% (time: 160s)
+Average accuracy over 5 runs: 67.4600%
+Average inference time: 159.60s

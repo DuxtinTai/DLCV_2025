@@ -1,0 +1,7 @@
+{
+  "normalized_answer": "left",
+  "task_type": "left_right",
+  "raw_json": null,
+  "parse_status": "regex_fail",
+  "extracted_from": "fallback"
+}

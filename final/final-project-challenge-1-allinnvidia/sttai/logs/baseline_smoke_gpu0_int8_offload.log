@@ -1,0 +1,92 @@
+Running: /home/sttai/miniconda3/envs/final/bin/python run_baseline.py --root dataset/DLCV_Final1 --split val --depth_mode linear --max_new_tokens 32 --output output/b_smoke.jsonl --metrics output/b_smoke_metrics.json --force_routing --max_samples 20 --debug_dir samples --debug_save_k 3
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:01<00:06,  1.62s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:03<00:04,  1.59s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:04<00:03,  1.57s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:09<00:02,  2.88s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:09<00:00,  1.92s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:09<00:00,  1.97s/it]
+Some parameters are on the meta device because they were offloaded to the cpu.
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+The following generation flags are not valid and may be ignored: ['temperature']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Traceback (most recent call last):
+  File "/home/sttai/DLCV_FINAL/run_baseline.py", line 14, in <module>
+    main()
+  File "/home/sttai/DLCV_FINAL/src/codex_pipeline/run_baseline.py", line 553, in main
+    if skipper.handle(sample, "grounding", exc):
+  File "/home/sttai/DLCV_FINAL/src/codex_pipeline/run_baseline.py", line 65, in handle
+    raise exc
+  File "/home/sttai/DLCV_FINAL/src/codex_pipeline/run_baseline.py", line 551, in main
+    grounding_raw = runner.run(grounding_prompt, rgb, depth_image)
+  File "/home/sttai/DLCV_FINAL/src/codex_pipeline/model_runner.py", line 120, in run
+    outputs = self.model.generate(**inputs, **gen_kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 115, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/transformers/generation/utils.py", line 2564, in generate
+    result = decoding_method(
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/transformers/generation/utils.py", line 2784, in _sample
+    outputs = self(**model_inputs, return_dict=True)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/accelerate/hooks.py", line 175, in new_forward
+    output = module._old_forward(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/transformers/utils/generic.py", line 918, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 1476, in forward
+    outputs = self.model(
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 1305, in forward
+    outputs = self.language_model(
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 891, in forward
+    layer_outputs = decoder_layer(
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/transformers/modeling_layers.py", line 94, in __call__
+    return super().__call__(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/accelerate/hooks.py", line 175, in new_forward
+    output = module._old_forward(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/transformers/utils/deprecation.py", line 172, in wrapped_func
+    return func(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 757, in forward
+    hidden_states = self.mlp(hidden_states)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/accelerate/hooks.py", line 175, in new_forward
+    output = module._old_forward(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py", line 541, in forward
+    down_proj = self.down_proj(self.act_fn(self.gate_proj(x)) * self.up_proj(x))
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/accelerate/hooks.py", line 175, in new_forward
+    output = module._old_forward(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/bitsandbytes/nn/modules.py", line 1094, in forward
+    out = bnb.matmul(x, self.weight, bias=self.bias, state=self.state)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/bitsandbytes/autograd/_functions.py", line 366, in matmul
+    return MatMul8bitLt.apply(A, B, out, bias, state)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/torch/autograd/function.py", line 598, in apply
+    return super().apply(*args, **kwargs)  # type: ignore[misc]
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/bitsandbytes/autograd/_functions.py", line 156, in forward
+    output, subA = torch.ops.bitsandbytes.int8_mixed_scaled_mm(
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/torch/_ops.py", line 854, in __call__
+    return self_._op(*args, **(kwargs or {}))
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/bitsandbytes/backends/default/ops.py", line 91, in _
+    output = torch.ops.bitsandbytes.int8_scaled_mm.default(CA, CB, SCA, SCB, bias=bias, dtype=A.dtype)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/torch/_ops.py", line 594, in __call__
+    return self_._op(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/bitsandbytes/backends/default/ops.py", line 109, in _
+    out_i32 = torch.ops.bitsandbytes.int8_linear_matmul.default(A, B)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/torch/_ops.py", line 594, in __call__
+    return self_._op(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/bitsandbytes/backends/cuda/ops.py", line 16, in _
+    out = torch.empty((*A.shape[:-1], B.shape[0]), device=A.device, dtype=torch.int32)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 412.00 MiB. GPU 

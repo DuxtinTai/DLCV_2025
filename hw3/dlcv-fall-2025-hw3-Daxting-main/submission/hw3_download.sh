@@ -1,0 +1,1 @@
+gdown "https://drive.google.com/uc?id=1HCiYWc-K_2dksHnfPbPR8Sq4tUJjocqs" -O ./cache/vit_base_patch16_224/pytorch_model.bin

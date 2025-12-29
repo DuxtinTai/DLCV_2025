@@ -1,0 +1,174 @@
+import argparse
+import torch
+import torch.nn as nn
+import torch.optim as optim
+from torchvision import models, transforms
+from torch.utils.data import Dataset, DataLoader
+import pandas as pd
+from PIL import Image
+import os
+
+# ===== Dataset 定義 =====
+class OfficeHomeDataset(Dataset):
+    def __init__(self, csv_file, img_dir, transform=None):
+        self.data = pd.read_csv(csv_file)
+        self.img_dir = img_dir
+        self.transform = transform
+
+    def __len__(self):
+        return len(self.data)
+
+    def __getitem__(self, idx):
+        filename = self.data.iloc[idx, 1]   # 第二欄是 filename
+        label = int(self.data.iloc[idx, 2]) # 第三欄是 label
+        img_path = os.path.join(self.img_dir, filename)
+        try:
+            image = Image.open(img_path).convert("RGB")
+        except:
+            print(f"[Warning] Broken image: {img_path}, replaced with black image")
+            image = Image.new("RGB", (224, 224), (0, 0, 0))
+        if self.transform:
+            image = self.transform(image)
+        return image, label
+
+# ===== 主程式 =====
+def main(args):
+    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+    print(f"Using device: {device}")
+
+    transform = transforms.Compose([
+        transforms.Resize(256),
+        transforms.CenterCrop(224),
+        transforms.ToTensor(),
+        transforms.Normalize((0.485, 0.456, 0.406),
+                             (0.229, 0.224, 0.225)),
+    ])
+
+    # --- 載入 Office-Home dataset
+    train_dataset = OfficeHomeDataset(
+        csv_file=os.path.join(args.data_root, "train.csv"),
+        img_dir=os.path.join(args.data_root, "train"),
+        transform=transform
+    )
+    val_dataset = OfficeHomeDataset(
+        csv_file=os.path.join(args.data_root, "val.csv"),
+        img_dir=os.path.join(args.data_root, "val"),
+        transform=transform
+    )
+    train_loader = DataLoader(train_dataset, batch_size=args.batch_size,
+                              shuffle=True, num_workers=args.num_workers, pin_memory=True)
+    val_loader = DataLoader(val_dataset, batch_size=args.batch_size,
+                            shuffle=False, num_workers=args.num_workers, pin_memory=True)
+
+    # --- 建 backbone
+    backbone = models.resnet50()
+    backbone.fc = nn.Identity()
+
+    # --- 如果不是 A，則載入 checkpoint
+    if not args.no_pretrain:
+        ckpt = torch.load(args.ckpt, map_location="cpu")
+        if "student" in ckpt:
+            state_dict = ckpt["student"]
+        elif "model" in ckpt:
+            state_dict = ckpt["model"]
+        else:
+            state_dict = ckpt
+        backbone.load_state_dict(state_dict, strict=False)
+        print("✅ Loaded pretrained weights from", args.ckpt)
+    else:
+        print("⚠️ Training from scratch (Setting A)")
+
+    # --- 接 linear classifier
+    model = nn.Sequential(
+        backbone,
+        nn.Linear(2048, 65)
+    ).to(device)
+
+    # --- 決定是否 fine-tune backbone
+    if not args.finetune:
+        for param in backbone.parameters():
+            param.requires_grad = False
+        optimizer = optim.Adam(model[-1].parameters(), lr=args.lr)
+        print("🔒 Backbone frozen (linear probe)")
+    else:
+        optimizer = optim.Adam(model.parameters(), lr=args.lr)
+        print("🔓 Fine-tuning full model")
+
+    criterion = nn.CrossEntropyLoss()
+
+    best_val_acc = 0.0
+    best_path = f"{args.save_prefix}_best.pth"
+    last_path = f"{args.save_prefix}_last.pth"
+
+    # ===== 訓練迴圈 =====
+    for epoch in range(args.epochs):
+        model.train()
+        running_loss, correct, total = 0.0, 0, 0
+        for images, labels in train_loader:
+            images, labels = images.to(device, non_blocking=True), labels.to(device, non_blocking=True)
+
+            optimizer.zero_grad()
+            outputs = model(images)
+            loss = criterion(outputs, labels)
+            loss.backward()
+            optimizer.step()
+
+            running_loss += loss.item()
+            _, preds = outputs.max(1)
+            total += labels.size(0)
+            correct += (preds == labels).sum().item()
+
+        train_loss = running_loss / len(train_loader)
+        train_acc = correct / total
+
+        # --- Validation
+        model.eval()
+        val_loss, val_correct, val_total = 0.0, 0, 0
+        with torch.no_grad():
+            for images, labels in val_loader:
+                images, labels = images.to(device, non_blocking=True), labels.to(device, non_blocking=True)
+                outputs = model(images)
+                loss = criterion(outputs, labels)
+                val_loss += loss.item()
+                _, preds = outputs.max(1)
+                val_total += labels.size(0)
+                val_correct += (preds == labels).sum().item()
+
+        val_loss /= len(val_loader)
+        val_acc = val_correct / val_total
+
+        print(f"Epoch {epoch+1}/{args.epochs} | "
+              f"Train Loss: {train_loss:.4f} | Train Acc: {train_acc:.4f} | "
+              f"Val Loss: {val_loss:.4f} | Val Acc: {val_acc:.4f}")
+
+        # 存最佳模型
+        if val_acc > best_val_acc:
+            best_val_acc = val_acc
+            torch.save(model.state_dict(), best_path)
+            print(f"💾 New best model saved at epoch {epoch+1}, Val Acc = {best_val_acc:.4f}")
+
+    # 存最後一份
+    torch.save(model.state_dict(), last_path)
+    print(f"Training finished ✅ | Best Val Acc: {best_val_acc:.4f}")
+    print(f"Models saved: {best_path}, {last_path}")
+
+# ===== 執行參數 =====
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--ckpt", type=str, default="checkpoint.pth",
+                        help="path to checkpoint (ignored if --no_pretrain)")
+    parser.add_argument("--no_pretrain", action="store_true",
+                        help="train from scratch (Setting A)")
+    parser.add_argument("--finetune", action="store_true",
+                        help="whether to fine-tune backbone")
+    parser.add_argument("--data_root", type=str,
+                        default="/home/sttai/data_2025/p1_data/office",
+                        help="root folder of Office-Home")
+    parser.add_argument("--batch_size", type=int, default=64)
+    parser.add_argument("--epochs", type=int, default=50)
+    parser.add_argument("--lr", type=float, default=1e-3)
+    parser.add_argument("--num_workers", type=int, default=4)
+    parser.add_argument("--save_prefix", type=str, default="model",
+                        help="prefix for saving checkpoints")
+    args = parser.parse_args()
+    main(args)

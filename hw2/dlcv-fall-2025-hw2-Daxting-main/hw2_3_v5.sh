@@ -1,0 +1,14 @@
+CUDA_VISIBLE_DEVICES=0 python3 -u src/p3_finetune_v5.py \
+  --train_json ./hw2_data/fill50k/training/prompt.json \
+  --img_dir    ./hw2_data/fill50k/training/ \
+  --teacher_pth ./stable-diffusion/sd-v1-4.ckpt \
+  --epochs 50 --batch_size 32 --lr 7e-4 \
+  --control_scale 1.0 --control_reg 5e-5 \
+  --mid 128 --aug --amp --use_restart --restart_T0 50 \
+  --warmup_epochs 5 --scale_warmup_epochs 10 \
+  --save_path ./p3_ckpt/p3_v5_ckpt.pth \
+  --preview_json ./hw2_data/fill50k/testing/prompt.json \
+  --preview_every 1 --preview_samples 19 \
+  --preview_steps 28 --preview_scale 7 --preview_control_scale 1.0 \
+  --preview_H 512 --preview_W 512 \
+  --seed 3407

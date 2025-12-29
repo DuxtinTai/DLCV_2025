@@ -1,0 +1,28 @@
+TASK_TYPE=distance
+Q=Give me the distance from the pallet <mask> to the pallet <mask>.
+
+REGIONS:
+R0: bbox=(869,271,984,354), c=(931.0,316.5), area=6638, z=0.694, iqr=0.020
+R1: bbox=(775,863,970,1068), c=(877.6,965.2), area=29383, z=0.290, iqr=0.035
+
+HINTS=none
+FAILED:
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+OUTPUT:
+Only fix formatting/range issues; do not add new reasoning.
+Return exactly 2 lines:
+ANSWER=<value>
+USED_REGIONS=[i,j,...]
+No extra lines. No blank lines.
+Do not add spaces around the =.
+Do not quote values.
+NOTES line is forbidden.
+
+ANSWER_FORMAT:
+left_right: left|right
+count: integer
+mcq: integer index (0-based)
+distance: decimal with 2 digits
+
+IMAGES=RGB,DEPTH

@@ -1,0 +1,52 @@
+[Info] SD checkpoint disabled.
+LatentDiffusion: Running in eps-prediction mode
+DiffusionWrapper has 859.52 M params.
+making attention of type 'vanilla' with 512 in_channels
+Working with z of shape (1, 4, 32, 32) = 4096 dimensions.
+making attention of type 'vanilla' with 512 in_channels
+[Info] Loaded SD base.
+[Epoch 1] train loss: 0.048168 | lr: 1.200000e-04
+[Save] ./p3_ckpt/p3_cosine_ckpt.pth (best so far: 0.048168)
+[Epoch 2] train loss: 0.044077 | lr: 1.173571e-04
+[Save] ./p3_ckpt/p3_cosine_ckpt.pth (best so far: 0.044077)
+[Epoch 3] train loss: 0.043597 | lr: 1.096869e-04
+[Save] ./p3_ckpt/p3_cosine_ckpt.pth (best so far: 0.043597)
+[Epoch 4] train loss: 0.044239 | lr: 9.774040e-05
+[Epoch 5] train loss: 0.043574 | lr: 8.268692e-05
+[Save] ./p3_ckpt/p3_cosine_ckpt.pth (best so far: 0.043574)
+[Epoch 6] train loss: 0.043555 | lr: 6.600000e-05
+[Save] ./p3_ckpt/p3_cosine_ckpt.pth (best so far: 0.043555)
+[Epoch 7] train loss: 0.043701 | lr: 4.931308e-05
+[Epoch 8] train loss: 0.043873 | lr: 3.425960e-05
+[Epoch 9] train loss: 0.043273 | lr: 2.231308e-05
+[Save] ./p3_ckpt/p3_cosine_ckpt.pth (best so far: 0.043273)
+[Epoch 10] train loss: 0.043716 | lr: 1.464295e-05
+[Done] saved to ./p3_ckpt/p3_cosine_ckpt.pth
+hw2_3.sh: line 12: 407: command not found
+LatentDiffusion: Running in eps-prediction mode
+DiffusionWrapper has 859.52 M params.
+making attention of type 'vanilla' with 512 in_channels
+Working with z of shape (1, 4, 32, 32) = 4096 dimensions.
+making attention of type 'vanilla' with 512 in_channels
+[Info] Loaded SD base.
+[Info] Loaded ControlNet ./p3_ckpt/p3_cosine_ckpt.pth
+[Done] 0.png
+[Done] 1.png
+[Done] 2.png
+[Done] 3.png
+[Done] 4.png
+[Done] 5.png
+[Done] 6.png
+[Done] 7.png
+[Done] 8.png
+[Done] 9.png
+[Done] 10.png
+[Done] 11.png
+[Done] 12.png
+[Done] 13.png
+[Done] 14.png
+[Done] 15.png
+[Done] 16.png
+[Done] 17.png
+[Done] 18.png
+[Done] 19.png

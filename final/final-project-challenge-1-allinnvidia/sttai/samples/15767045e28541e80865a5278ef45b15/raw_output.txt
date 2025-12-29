@@ -1,0 +1,3 @@
+ANSWER=7
+USED_REGIONS=[0,1,2,3,4,5,6]
+CHECK=accept

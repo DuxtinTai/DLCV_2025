@@ -1,0 +1,31 @@
+{
+  "grounding": {
+    "prompt": "TASK_TYPE=left_right\nQ=Is the pallet <mask> placed to the right of the pallet <mask> when looking from this angle?\n\nREGIONS:\nR0: bbox=(1074,888,1292,1078), c=(1186.7,991.0), area=25745, z=0.259\nR1: bbox=(775,232,901,359), c=(842.5,286.6), area=9208, z=0.706\n\nHINTS=none\n\nOUTPUT:\nReturn exactly 1 line:\nUSED_REGIONS=[i,j,...]\nNo extra lines. No blank lines.\nDo not add spaces around the =.\nDo not quote values.\n\nIMAGES=RGB,DEPTH",
+    "raw_output": "USED_REGIONS=[0,1]",
+    "payload": null
+  },
+  "debate": {
+    "proposer": {
+      "prompt": "TASK_TYPE=left_right\nQ=Is the pallet <mask> placed to the right of the pallet <mask> when looking from this angle?\n\nREGIONS:\nR0: bbox=(1074,888,1292,1078), c=(1186.7,991.0), area=25745, z=0.259\nR1: bbox=(775,232,901,359), c=(842.5,286.6), area=9208, z=0.706\n\nHINTS=USED_REGIONS=[0,1]\n\nOUTPUT:\nReturn exactly 2 lines:\nANSWER=<value>\nUSED_REGIONS=[i,j,...]\nNo extra lines. No blank lines.\nDo not add spaces around the =.\nDo not quote values.\n\nANSWER_FORMAT:\nleft_right: left|right\ncount: integer\nmcq: integer index (0-based)\ndistance: decimal with 2 digits\n\nIMAGES=RGB,DEPTH",
+      "raw_output": "ANSWER:left\nUSED_REGIONS=[0,1]"
+    },
+    "critic": {
+      "prompt": "TASK_TYPE=left_right\nQ=Is the pallet <mask> placed to the right of the pallet <mask> when looking from this angle?\n\nREGIONS:\nR0: bbox=(1074,888,1292,1078), c=(1186.7,991.0), area=25745, z=0.259\nR1: bbox=(775,232,901,359), c=(842.5,286.6), area=9208, z=0.706\n\nHINTS=PROPOSER: ANSWER:left USED_REGIONS=[0,1]\n\nOUTPUT:\nReturn exactly 1 line:\nISSUES=<none|short sentence>\nNo extra lines. No blank lines.\nDo not add spaces around the =.\nDo not quote values.\n\nIMAGES=RGB,DEPTH",
+      "raw_output": "ISSUES=<none>"
+    },
+    "refiner": {
+      "prompt": "TASK_TYPE=left_right\nQ=Is the pallet <mask> placed to the right of the pallet <mask> when looking from this angle?\n\nREGIONS:\nR0: bbox=(1074,888,1292,1078), c=(1186.7,991.0), area=25745, z=0.259\nR1: bbox=(775,232,901,359), c=(842.5,286.6), area=9208, z=0.706\n\nHINTS=PROPOSER: ANSWER:left USED_REGIONS=[0,1]; CRITIC: ISSUES=<none>\n\nOUTPUT:\nReturn exactly 1 line:\nUSED_REGIONS=[i,j,...]\nNo extra lines. No blank lines.\nDo not add spaces around the =.\nDo not quote values.\n\nIMAGES=RGB,DEPTH",
+      "raw_output": "USED_REGIONS=[0,1]"
+    }
+  },
+  "solve": {
+    "prompt": "TASK_TYPE=left_right\nQ=Is the pallet <mask> placed to the right of the pallet <mask> when looking from this angle?\n\nREGIONS:\nR0: bbox=(1074,888,1292,1078), c=(1186.7,991.0), area=25745, z=0.259\nR1: bbox=(775,232,901,359), c=(842.5,286.6), area=9208, z=0.706\n\nHINTS=USED_REGIONS=[0,1]\nMODE=debate+cot+verify\nCOT=1\n\nOUTPUT:\nReturn exactly 2 lines:\nANSWER=<value>\nUSED_REGIONS=[i,j,...]\nNo extra lines. No blank lines.\nDo not add spaces around the =.\nDo not quote values.\nIf COT=1 only, you may add exactly 1 extra line:\nNOTES=<short, <=120 chars>\nUSED_REGIONS must be exactly [0,1].\n\nANSWER_FORMAT:\nleft_right: left|right\ncount: integer\nmcq: integer index (0-based)\ndistance: decimal with 2 digits\n\nIMAGES=RGB,DEPTH",
+    "raw_output": "ANSWER:left_right:right\nUSED_REGIONS=[0,1]",
+    "payload": null
+  },
+  "verify": {
+    "prompt": "TASK_TYPE=left_right\nQ=Is the pallet <mask> placed to the right of the pallet <mask> when looking from this angle?\n\nREGIONS:\nR0: bbox=(1074,888,1292,1078), c=(1186.7,991.0), area=25745, z=0.259\nR1: bbox=(775,232,901,359), c=(842.5,286.6), area=9208, z=0.706\n\nHINTS=USED_REGIONS=[0,1]\nPRIOR:\nANSWER:left_right:right\nUSED_REGIONS=[0,1]\n\nOUTPUT:\nOnly fix formatting/range issues; do not add new reasoning.\nReturn exactly 2 lines:\nANSWER=<value>\nUSED_REGIONS=[i,j,...]\nNo extra lines. No blank lines.\nDo not add spaces around the =.\nDo not quote values.\nNOTES line is forbidden.\n\nANSWER_FORMAT:\nleft_right: left|right\ncount: integer\nmcq: integer index (0-based)\ndistance: decimal with 2 digits\n\nIMAGES=RGB,DEPTH",
+    "raw_output": "ANSWER=right\nUSED_REGIONS=[0,1]",
+    "payload": null
+  }
+}

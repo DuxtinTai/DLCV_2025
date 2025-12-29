@@ -1,0 +1,2 @@
+# python3 ./MineEric/main.py --train_mode --json_file ./DLCV_Final1/train_split/train_split_3.json --image_dir ./DLCV_Final1/train/ --max_new_tokens 128
+python3 ./main.py --train_mode --json_file $1 --image_dir $2 --max_new_tokens 128 --lora_model_path $3 --checkpoint_path ./checkpoints.pth

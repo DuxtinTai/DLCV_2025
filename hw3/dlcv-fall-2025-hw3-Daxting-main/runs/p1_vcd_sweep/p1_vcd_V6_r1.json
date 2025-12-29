@@ -1,0 +1,5002 @@
+[
+  {
+    "image_source": "COCO_val2014_000000515904",
+    "question": "Is there a baseball bat in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000485564",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000265719",
+    "question": "Is there a spoon in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000038645",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000313162",
+    "question": "Is there a dining table in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000299074",
+    "question": "Is there a cell phone in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000123570",
+    "question": "Is there a handbag in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000379404",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000318550",
+    "question": "Is there a hot dog in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000183965",
+    "question": "Is there a bowl in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000297078",
+    "question": "Is there a skis in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000442809",
+    "question": "Is there a bowl in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000188958",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000108189",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000329717",
+    "question": "Is there a handbag in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000560744",
+    "question": "Is there a backpack in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000167724",
+    "question": "Is there an oven in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000405762",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000429109",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000204100",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000445200",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000091954",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000381895",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000472143",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000092624",
+    "question": "Is there a zebra in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000327038",
+    "question": "Is there a spoon in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000516601",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000246928",
+    "question": "Is there a cup in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000580294",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000526368",
+    "question": "Is there a laptop in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000323752",
+    "question": "Is there a sports ball in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000017708",
+    "question": "Is there a bed in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000454607",
+    "question": "Is there a cell phone in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000287305",
+    "question": "Is there a truck in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000018150",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000154846",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000287035",
+    "question": "Is there a tv in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000381195",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000318209",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000405205",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000407386",
+    "question": "Is there a tv in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000204100",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000069196",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000355342",
+    "question": "Is there a dining table in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000199940",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000191964",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000506483",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000551881",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000560064",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000343401",
+    "question": "Is there a stop sign in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000167724",
+    "question": "Is there an oven in the imange?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000557016",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000456178",
+    "question": "Is there a bus in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000163575",
+    "question": "Is there a bird in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000111817",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000381195",
+    "question": "Is there a bowl in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000468997",
+    "question": "Is there a sports ball in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000237767",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000156282",
+    "question": "Is there an umbrella in the imange?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000564511",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000264155",
+    "question": "Is there a bottle in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000327038",
+    "question": "Is there a spoon in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000283168",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000310196",
+    "question": "Is there a dog in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000384970",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000575755",
+    "question": "Is there a broccoli in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000079213",
+    "question": "Is there a remote in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000377401",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000233426",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000318204",
+    "question": "Is there a horse in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000293564",
+    "question": "Is there an umbrella in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000460931",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000049473",
+    "question": "Is there a bus in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000123017",
+    "question": "Is there a dining table in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000405205",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000023731",
+    "question": "Is there a donut in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000360600",
+    "question": "Is there a fork in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000113701",
+    "question": "Is there a clock in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000353096",
+    "question": "Is there a tv in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000383185",
+    "question": "Is there a spoon in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000170517",
+    "question": "Is there a bird in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000093948",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000343401",
+    "question": "Is there a dog in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000366141",
+    "question": "Is there a couch in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000368541",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000574790",
+    "question": "Is there a truck in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000226097",
+    "question": "Is there a sports ball in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000199764",
+    "question": "Is there a cup in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000442809",
+    "question": "Is there a bottle in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000310196",
+    "question": "Is there a couch in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000239444",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000377401",
+    "question": "Is there a truck in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000189694",
+    "question": "Is there a bottle in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000218224",
+    "question": "Is there a truck in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000559547",
+    "question": "Is there a baseball glove in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000040361",
+    "question": "Is there a backpack in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000538236",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000201148",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000349936",
+    "question": "Is there an oven in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000560064",
+    "question": "Is there a baseball glove in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000312406",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000437347",
+    "question": "Is there a sports ball in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000408757",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000307166",
+    "question": "Is there an oven in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000437347",
+    "question": "Is there a sports ball in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000454607",
+    "question": "Is there a car in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000093948",
+    "question": "Is there a mouse in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000325347",
+    "question": "Is there a dining table in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000283412",
+    "question": "Is there a sports ball in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000374061",
+    "question": "Is there a bed in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000252135",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000199959",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000123570",
+    "question": "Is there a car in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000235203",
+    "question": "Is there a remote in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000192660",
+    "question": "Is there a handbag in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000309371",
+    "question": "Is there a backpack in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000233521",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000449432",
+    "question": "Is there a handbag in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000460931",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000429706",
+    "question": "Is there a backpack in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000462805",
+    "question": "Is there a remote in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000207205",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000526321",
+    "question": "Is there a laptop in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000091954",
+    "question": "Is there an apple in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000388237",
+    "question": "Is there a skateboard in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000424585",
+    "question": "Is there a car in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000390184",
+    "question": "Is there a chair in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000346707",
+    "question": "Is there a banana in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000170517",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000084447",
+    "question": "Is there a bicycle in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000065001",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000314992",
+    "question": "Is there a cell phone in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000044993",
+    "question": "Is there a bowl in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000189694",
+    "question": "Is there a car in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000514292",
+    "question": "Is there a bed in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000233426",
+    "question": "Is there a potted plant in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000007795",
+    "question": "Is there a remote in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000098493",
+    "question": "Is there a traffic light in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000186709",
+    "question": "Is there an orange in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000369541",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000178078",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000354976",
+    "question": "Is there a clock in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000199764",
+    "question": "Is there a backpack in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000394535",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000579415",
+    "question": "Is there a backpack in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000387098",
+    "question": "Is there a laptop in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000052689",
+    "question": "Is there a bench in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000021327",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000513136",
+    "question": "Is there a cup in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000140583",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000427113",
+    "question": "Is there a hot dog in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000093948",
+    "question": "Is there a laptop in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000378751",
+    "question": "Is there a remote in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000236023",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000013348",
+    "question": "Is there an airplane in the imange?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000430052",
+    "question": "Is there a bird in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000023731",
+    "question": "Is there a clock in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000199940",
+    "question": "Is there a backpack in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000304387",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000218224",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000474741",
+    "question": "Is there a clock in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000044993",
+    "question": "Is there a bowl in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000514292",
+    "question": "Is there a book in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000044520",
+    "question": "Is there a train in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000141278",
+    "question": "Is there a bear in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000124629",
+    "question": "Is there a tennis racket in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000263594",
+    "question": "Is there a truck in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000069189",
+    "question": "Is there a zebra in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000291936",
+    "question": "Is there a bicycle in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000424642",
+    "question": "Is there a bottle in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000032610",
+    "question": "Is there a carrot in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000520524",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000387098",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000191964",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000114710",
+    "question": "Is there a sheep in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000549390",
+    "question": "Is there a bicycle in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000406403",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000516601",
+    "question": "Is there a skis in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000302405",
+    "question": "Is there a car in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000528905",
+    "question": "Is there a truck in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000115636",
+    "question": "Is there a cow in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000172648",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000049473",
+    "question": "Is there a book in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000100215",
+    "question": "Is there a bed in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000514248",
+    "question": "Is there a horse in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000069863",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000318209",
+    "question": "Is there a chair in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000378751",
+    "question": "Is there a tv in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000354229",
+    "question": "Is there a handbag in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000551908",
+    "question": "Is there a bed in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000303652",
+    "question": "Is there a bottle in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000553992",
+    "question": "Is there a dining table in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000281028",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000045685",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000350898",
+    "question": "Is there a spoon in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000348524",
+    "question": "Is there a snowboard in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000505933",
+    "question": "Is there a truck in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000170365",
+    "question": "Is there a potted plant in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000355256",
+    "question": "Is there a wine glass in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000318550",
+    "question": "Is there a truck in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000421455",
+    "question": "Is there a stop sign in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000050627",
+    "question": "Is there a dog in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000304387",
+    "question": "Is there a kite in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000295377",
+    "question": "Is there a skis in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000343967",
+    "question": "Is there a couch in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000331366",
+    "question": "Is there a banana in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000525667",
+    "question": "Is there a bicycle in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000069189",
+    "question": "Is there a bird in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000318550",
+    "question": "Is there a cow in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000327532",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000329717",
+    "question": "Is there a suitcase in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000068418",
+    "question": "Is there a mouse in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000167724",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000125572",
+    "question": "Is there a clock in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000524979",
+    "question": "Is there a sports ball in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000377951",
+    "question": "Is there a bottle in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000355776",
+    "question": "Is there a sink in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000083275",
+    "question": "Is there a sports ball in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000384970",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000097994",
+    "question": "Is there a dining table in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000405762",
+    "question": "Is there a car in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000034773",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000278226",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000259755",
+    "question": "Is there a knife in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000069196",
+    "question": "Is there a skis in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000575755",
+    "question": "Is there a broccoli in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000052689",
+    "question": "Is there a skis in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000505335",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000343967",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000281766",
+    "question": "Is there a bicycle in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000037900",
+    "question": "Is there a banana in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000238691",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000200739",
+    "question": "Is there a horse in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000209290",
+    "question": "Is there a backpack in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000516601",
+    "question": "Is there a snowboard in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000163575",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000007320",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000397665",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000196462",
+    "question": "Is there a cup in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000304387",
+    "question": "Is there a kite in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000468169",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000458338",
+    "question": "Is there a bus in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000263594",
+    "question": "Is there a truck in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000011241",
+    "question": "Is there a spoon in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000311759",
+    "question": "Is there a backpack in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000500680",
+    "question": "Is there a backpack in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000434179",
+    "question": "Is there a car in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000227204",
+    "question": "Is there a banana in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000199940",
+    "question": "Is there a bowl in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000170365",
+    "question": "Is there a car in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000472375",
+    "question": "Is there a cup in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000163814",
+    "question": "Is there a motorcycle in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000376959",
+    "question": "Is there a handbag in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000318550",
+    "question": "Is there a traffic light in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000355342",
+    "question": "Is there an orange in the imange?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000018918",
+    "question": "Is there a bottle in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000147165",
+    "question": "Is there a toaster in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000567886",
+    "question": "Is there a bear in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000452297",
+    "question": "Is there a bowl in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000442809",
+    "question": "Is there a bottle in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000259755",
+    "question": "Is there a sports ball in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000421455",
+    "question": "Is there a truck in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000572260",
+    "question": "Is there a bear in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000011241",
+    "question": "Is there a bowl in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000191964",
+    "question": "Is there a keyboard in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000480122",
+    "question": "Is there a bowl in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000514248",
+    "question": "Is there a dog in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000007795",
+    "question": "Is there a clock in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000093948",
+    "question": "Is there a tv in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000387098",
+    "question": "Is there a remote in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000579415",
+    "question": "Is there a traffic light in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000044520",
+    "question": "Is there a traffic light in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000446651",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000230175",
+    "question": "Is there a bicycle in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000482829",
+    "question": "Is there a sports ball in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000307262",
+    "question": "Is there a fork in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000007795",
+    "question": "Is there a bed in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000211674",
+    "question": "Is there a vase in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000184338",
+    "question": "Is there a bed in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000236865",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000042190",
+    "question": "Is there a snowboard in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000262736",
+    "question": "Is there a truck in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000456178",
+    "question": "Is there a motorcycle in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000252135",
+    "question": "Is there a couch in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000378751",
+    "question": "Is there a couch in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000061507",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000559547",
+    "question": "Is there a car in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000384040",
+    "question": "Is there a knife in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000336872",
+    "question": "Is there a spoon in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000510138",
+    "question": "Is there a book in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000147289",
+    "question": "Is there a fire hydrant in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000384970",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000114941",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000015338",
+    "question": "Is there a sports ball in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000208028",
+    "question": "Is there a laptop in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000259755",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000506178",
+    "question": "Is there a tv in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000358255",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000175506",
+    "question": "Is there a hot dog in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000170077",
+    "question": "Is there a tennis racket in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000499105",
+    "question": "Is there a sports ball in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000170077",
+    "question": "Is there a wine glass in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000424585",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000383185",
+    "question": "Is there a backpack in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000388983",
+    "question": "Is there a sandwich in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000299074",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000574057",
+    "question": "Is there a bed in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000102439",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000501294",
+    "question": "Is there a fork in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000515904",
+    "question": "Is there a vase in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000405762",
+    "question": "Is there a sports ball in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000511341",
+    "question": "Is there a laptop in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000327532",
+    "question": "Is there a sports ball in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000414516",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000327038",
+    "question": "Is there a bowl in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000016451",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000456552",
+    "question": "Is there a skateboard in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000270609",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000309371",
+    "question": "Is there a bench in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000551908",
+    "question": "Is there a bed in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000434179",
+    "question": "Is there a chair in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000239130",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000555538",
+    "question": "Is there a sports ball in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000287035",
+    "question": "Is there a laptop in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000172342",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000304819",
+    "question": "Is there a laptop in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000367528",
+    "question": "Is there a bowl in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000396338",
+    "question": "Is there a backpack in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000452297",
+    "question": "Is there a bowl in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000575755",
+    "question": "Is there a sandwich in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000017379",
+    "question": "Is there a tv in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000564511",
+    "question": "Is there a wine glass in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000178078",
+    "question": "Is there a bicycle in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000252135",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000120792",
+    "question": "Is there a car in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000076416",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000574454",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000356424",
+    "question": "Is there a truck in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000197219",
+    "question": "Is there a dining table in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000564511",
+    "question": "Is there a car in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000468934",
+    "question": "Is there a banana in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000520524",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000147289",
+    "question": "Is there a car in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000307262",
+    "question": "Is there a cup in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000564336",
+    "question": "Is there a backpack in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000117527",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000224155",
+    "question": "Is there a dining table in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000114710",
+    "question": "Is there a backpack in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000147289",
+    "question": "Is there a stop sign in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000557016",
+    "question": "Is there a bicycle in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000493753",
+    "question": "Is there a remote in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000350898",
+    "question": "Is there a bottle in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000186709",
+    "question": "Is there an orange in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000246999",
+    "question": "Is there a couch in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000478736",
+    "question": "Is there a stop sign in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000545353",
+    "question": "Is there a sink in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000097994",
+    "question": "Is there a dining table in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000159969",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000414516",
+    "question": "Is there a keyboard in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000278771",
+    "question": "Is there a bottle in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000239130",
+    "question": "Is there a motorcycle in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000238029",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000117527",
+    "question": "Is there a bicycle in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000506483",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000477598",
+    "question": "Is there a dog in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000511341",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000003845",
+    "question": "Is there a fork in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000153300",
+    "question": "Is there an oven in the imange?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000081336",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000397705",
+    "question": "Is there a bed in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000218224",
+    "question": "Is there an airplane in the imange?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000111817",
+    "question": "Is there a cup in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000252135",
+    "question": "Is there a couch in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000515820",
+    "question": "Is there a tv in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000303652",
+    "question": "Is there a spoon in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000226097",
+    "question": "Is there a bottle in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000415727",
+    "question": "Is there a bench in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000525667",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000175437",
+    "question": "Is there a donut in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000579231",
+    "question": "Is there a baseball bat in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000407386",
+    "question": "Is there a dining table in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000283168",
+    "question": "Is there a bowl in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000550691",
+    "question": "Is there an orange in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000511622",
+    "question": "Is there a wine glass in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000573796",
+    "question": "Is there an apple in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000572260",
+    "question": "Is there an apple in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000197219",
+    "question": "Is there a handbag in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000447787",
+    "question": "Is there a bowl in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000084410",
+    "question": "Is there a vase in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000303534",
+    "question": "Is there a tv in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000163814",
+    "question": "Is there a skateboard in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000280734",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000415727",
+    "question": "Is there a backpack in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000446651",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000246999",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000200583",
+    "question": "Is there a bench in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000257327",
+    "question": "Is there a vase in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000231589",
+    "question": "Is there a couch in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000447787",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000361430",
+    "question": "Is there a broccoli in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000300368",
+    "question": "Is there a knife in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000534516",
+    "question": "Is there a tie in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000538236",
+    "question": "Is there a dining table in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000203479",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000429033",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000230175",
+    "question": "Is there a cup in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000083275",
+    "question": "Is there a sports ball in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000465346",
+    "question": "Is there a spoon in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000325347",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000526321",
+    "question": "Is there a dining table in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000501652",
+    "question": "Is there a car in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000088507",
+    "question": "Is there an orange in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000391735",
+    "question": "Is there a traffic light in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000574057",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000186709",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000538236",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000465418",
+    "question": "Is there a bird in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000280734",
+    "question": "Is there a chair in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000538054",
+    "question": "Is there a backpack in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000478736",
+    "question": "Is there a truck in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000348469",
+    "question": "Is there a bird in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000482275",
+    "question": "Is there a vase in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000316700",
+    "question": "Is there a bowl in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000218224",
+    "question": "Is there an airplane in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000288042",
+    "question": "Is there a truck in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000564336",
+    "question": "Is there a truck in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000163814",
+    "question": "Is there a motorcycle in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000500680",
+    "question": "Is there a sink in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000227204",
+    "question": "Is there a cake in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000465346",
+    "question": "Is there a spoon in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000238029",
+    "question": "Is there a wine glass in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000113701",
+    "question": "Is there a clock in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000383185",
+    "question": "Is there a bowl in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000456178",
+    "question": "Is there a truck in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000498759",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000124629",
+    "question": "Is there a sports ball in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000124629",
+    "question": "Is there a tennis racket in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000038645",
+    "question": "Is there a cup in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000197219",
+    "question": "Is there a scissors in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000337502",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000316700",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000316700",
+    "question": "Is there a broccoli in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000163575",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000397705",
+    "question": "Is there a cat in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000569839",
+    "question": "Is there a tie in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000480122",
+    "question": "Is there a spoon in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000377879",
+    "question": "Is there a truck in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000390157",
+    "question": "Is there a cup in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000551881",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000555538",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000354088",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000551881",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000564336",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000454607",
+    "question": "Is there a book in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000514248",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000013348",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000365317",
+    "question": "Is there a car in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000170365",
+    "question": "Is there a cow in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000075591",
+    "question": "Is there a book in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000238029",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000073182",
+    "question": "Is there a bicycle in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000550514",
+    "question": "Is there a snowboard in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000401398",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000236865",
+    "question": "Is there an orange in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000042190",
+    "question": "Is there a surfboard in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000560744",
+    "question": "Is there a handbag in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000429913",
+    "question": "Is there a sports ball in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000455157",
+    "question": "Is there a laptop in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000449432",
+    "question": "Is there a refrigerator in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000358255",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000408757",
+    "question": "Is there an umbrella in the imange?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000233426",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000361430",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000569839",
+    "question": "Is there a car in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000353180",
+    "question": "Is there a backpack in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000573796",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000529668",
+    "question": "Is there a cell phone in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000318209",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000265472",
+    "question": "Is there a banana in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000429109",
+    "question": "Is there a bicycle in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000237767",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000093948",
+    "question": "Is there a mouse in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000328301",
+    "question": "Is there a bird in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000214244",
+    "question": "Is there a skis in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000579231",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000377879",
+    "question": "Is there a book in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000454642",
+    "question": "Is there a truck in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000270609",
+    "question": "Is there a dining table in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000226097",
+    "question": "Is there a bottle in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000418471",
+    "question": "Is there a suitcase in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000396068",
+    "question": "Is there a remote in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000231589",
+    "question": "Is there a couch in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000372817",
+    "question": "Is there an oven in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000277289",
+    "question": "Is there a bowl in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000088507",
+    "question": "Is there a backpack in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000142056",
+    "question": "Is there a tennis racket in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000454642",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000006033",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000112664",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000447787",
+    "question": "Is there a cup in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000354976",
+    "question": "Is there a tie in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000407386",
+    "question": "Is there a dining table in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000569839",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000377401",
+    "question": "Is there a chair in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000336872",
+    "question": "Is there a bowl in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000418680",
+    "question": "Is there a skis in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000327771",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000280810",
+    "question": "Is there a broccoli in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000551908",
+    "question": "Is there a bed in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000244455",
+    "question": "Is there a bicycle in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000265472",
+    "question": "Is there an orange in the imange?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000226097",
+    "question": "Is there a bottle in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000167724",
+    "question": "Is there a spoon in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000208028",
+    "question": "Is there a laptop in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000045685",
+    "question": "Is there a tennis racket in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000354088",
+    "question": "Is there a handbag in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000391735",
+    "question": "Is there a toothbrush in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000307262",
+    "question": "Is there a bottle in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000084410",
+    "question": "Is there a cup in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000123570",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000500257",
+    "question": "Is there a tv in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000257327",
+    "question": "Is there a toilet in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000239444",
+    "question": "Is there a chair in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000102906",
+    "question": "Is there a traffic light in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000204360",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000485485",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000338291",
+    "question": "Is there a skis in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000218224",
+    "question": "Is there a truck in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000354976",
+    "question": "Is there a keyboard in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000378873",
+    "question": "Is there a truck in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000313162",
+    "question": "Is there a cup in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000093946",
+    "question": "Is there a fork in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000463640",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000243158",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000211674",
+    "question": "Is there a potted plant in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000044993",
+    "question": "Is there a bowl in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000196053",
+    "question": "Is there a baseball glove in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000227227",
+    "question": "Is there a bus in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000052689",
+    "question": "Is there a bench in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000383185",
+    "question": "Is there a bowl in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000049473",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000452297",
+    "question": "Is there a bowl in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000511622",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000188958",
+    "question": "Is there a backpack in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000142056",
+    "question": "Is there a sports ball in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000076416",
+    "question": "Is there a car in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000377951",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000031971",
+    "question": "Is there a book in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000377879",
+    "question": "Is there a bed in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000388983",
+    "question": "Is there a skateboard in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000520524",
+    "question": "Is there a bicycle in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000149592",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000175437",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000017708",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000190185",
+    "question": "Is there a sink in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000249715",
+    "question": "Is there a cup in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000238029",
+    "question": "Is there a wine glass in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000032610",
+    "question": "Is there a tv in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000196462",
+    "question": "Is there a fork in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000474741",
+    "question": "Is there a clock in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000267684",
+    "question": "Is there a backpack in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000246928",
+    "question": "Is there a car in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000084447",
+    "question": "Is there a toothbrush in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000377951",
+    "question": "Is there a pizza in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000468169",
+    "question": "Is there a bench in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000405205",
+    "question": "Is there a truck in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000489728",
+    "question": "Is there a laptop in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000092624",
+    "question": "Is there a cow in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000246928",
+    "question": "Is there a book in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000572075",
+    "question": "Is there a sink in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000392364",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000140983",
+    "question": "Is there a bear in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000175506",
+    "question": "Is there an orange in the imange?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000199122",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000037900",
+    "question": "Is there a knife in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000100238",
+    "question": "Is there a carrot in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000307262",
+    "question": "Is there a bowl in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000189694",
+    "question": "Is there a sink in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000467887",
+    "question": "Is there a mouse in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000283412",
+    "question": "Is there a book in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000084447",
+    "question": "Is there a bicycle in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000355256",
+    "question": "Is there a chair in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000579277",
+    "question": "Is there a motorcycle in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000505335",
+    "question": "Is there a bottle in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000148766",
+    "question": "Is there a cup in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000374061",
+    "question": "Is there a cat in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000534121",
+    "question": "Is there a boat in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000050627",
+    "question": "Is there a sports ball in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000441156",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000431615",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000396068",
+    "question": "Is there a car in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000384040",
+    "question": "Is there a dining table in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000088507",
+    "question": "Is there a backpack in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000564336",
+    "question": "Is there a laptop in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000392364",
+    "question": "Is there a traffic light in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000287035",
+    "question": "Is there a book in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000574057",
+    "question": "Is there a car in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000142056",
+    "question": "Is there a sports ball in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000288042",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000265472",
+    "question": "Is there a cup in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000071738",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000365317",
+    "question": "Is there a sports ball in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000572075",
+    "question": "Is there a toilet in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000493753",
+    "question": "Is there a remote in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000246928",
+    "question": "Is there a car in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000383185",
+    "question": "Is there a vase in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000308907",
+    "question": "Is there a suitcase in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000407386",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000287035",
+    "question": "Is there a tv in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000153300",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000463542",
+    "question": "Is there a snowboard in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000031971",
+    "question": "Is there an orange in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000236865",
+    "question": "Is there an orange in the imange?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000485564",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000093948",
+    "question": "Is there a laptop in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000378751",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000278226",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000245642",
+    "question": "Is there a motorcycle in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000465346",
+    "question": "Is there a fork in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000467887",
+    "question": "Is there a couch in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000100238",
+    "question": "Is there a skis in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000011241",
+    "question": "Is there a spoon in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000097994",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000214244",
+    "question": "Is there a skis in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000445200",
+    "question": "Is there a broccoli in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000044993",
+    "question": "Is there an orange in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000405740",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000001171",
+    "question": "Is there a car in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000429580",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000418471",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000318209",
+    "question": "Is there a fork in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000421455",
+    "question": "Is there a truck in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000408757",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000235203",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000114941",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000050627",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000196053",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000379162",
+    "question": "Is there a cup in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000265472",
+    "question": "Is there an orange in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000007795",
+    "question": "Is there a bed in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000332025",
+    "question": "Is there a clock in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000069189",
+    "question": "Is there a refrigerator in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000007795",
+    "question": "Is there a car in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000113701",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000300876",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000069196",
+    "question": "Is there a car in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000372817",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000572260",
+    "question": "Is there a wine glass in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000579277",
+    "question": "Is there a bicycle in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000304387",
+    "question": "Is there a surfboard in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000114941",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000388983",
+    "question": "Is there a sandwich in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000465275",
+    "question": "Is there a clock in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000468169",
+    "question": "Is there a donut in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000211674",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000381895",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000237767",
+    "question": "Is there a traffic light in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000574057",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000084410",
+    "question": "Is there a cup in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000514248",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000447787",
+    "question": "Is there a bottle in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000313034",
+    "question": "Is there a bottle in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000477598",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000500680",
+    "question": "Is there a handbag in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000167110",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000068418",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000239444",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000226097",
+    "question": "Is there a bowl in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000316700",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000044801",
+    "question": "Is there a truck in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000122962",
+    "question": "Is there a cup in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000205206",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000343401",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000031971",
+    "question": "Is there a book in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000366141",
+    "question": "Is there a book in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000246145",
+    "question": "Is there a dining table in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000052689",
+    "question": "Is there a skis in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000441156",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000333237",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000377879",
+    "question": "Is there a train in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000039516",
+    "question": "Is there a dining table in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000554328",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000468934",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000023084",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000401398",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000079446",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000281028",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000094944",
+    "question": "Is there a backpack in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000468997",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000297078",
+    "question": "Is there a chair in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000355776",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000391735",
+    "question": "Is there a traffic light in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000580294",
+    "question": "Is there a spoon in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000405205",
+    "question": "Is there a bus in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000498100",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000430052",
+    "question": "Is there a cup in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000333237",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000325347",
+    "question": "Is there a backpack in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000097994",
+    "question": "Is there a bowl in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000094501",
+    "question": "Is there a bottle in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000468997",
+    "question": "Is there a sports ball in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000327532",
+    "question": "Is there a sports ball in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000418471",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000283168",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000514248",
+    "question": "Is there a horse in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000528136",
+    "question": "Is there a cup in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000310196",
+    "question": "Is there a chair in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000236865",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000418471",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000377401",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000155131",
+    "question": "Is there a sports ball in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000327771",
+    "question": "Is there a vase in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000354229",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000465275",
+    "question": "Is there a clock in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000397665",
+    "question": "Is there a backpack in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000541783",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000191964",
+    "question": "Is there an orange in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000044993",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000303534",
+    "question": "Is there a car in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000501652",
+    "question": "Is there a dining table in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000378751",
+    "question": "Is there a couch in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000163575",
+    "question": "Is there a bench in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000007795",
+    "question": "Is there a clock in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000382617",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000249715",
+    "question": "Is there a cell phone in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000252135",
+    "question": "Is there a couch in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000007795",
+    "question": "Is there a clock in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000157084",
+    "question": "Is there a vase in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000463640",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000288576",
+    "question": "Is there a dog in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000227227",
+    "question": "Is there a laptop in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000140583",
+    "question": "Is there a truck in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000303099",
+    "question": "Is there a sink in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000365822",
+    "question": "Is there a bottle in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000198312",
+    "question": "Is there a couch in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000021645",
+    "question": "Is there a clock in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000303652",
+    "question": "Is there a knife in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000366141",
+    "question": "Is there a dining table in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000346707",
+    "question": "Is there a bowl in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000482476",
+    "question": "Is there a remote in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000140983",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000391735",
+    "question": "Is there a toothbrush in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000300368",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000445200",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000388983",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000354088",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000456552",
+    "question": "Is there a bench in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000354088",
+    "question": "Is there a car in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000505335",
+    "question": "Is there a car in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000574454",
+    "question": "Is there a surfboard in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000038645",
+    "question": "Is there a cup in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000003845",
+    "question": "Is there a spoon in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000015738",
+    "question": "Is there a tennis racket in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000528905",
+    "question": "Is there a dining table in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000309371",
+    "question": "Is there a dining table in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000277289",
+    "question": "Is there a bowl in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000524979",
+    "question": "Is there a sports ball in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000280810",
+    "question": "Is there a broccoli in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000436127",
+    "question": "Is there a clock in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000309371",
+    "question": "Is there a bench in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000147165",
+    "question": "Is there a spoon in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000081336",
+    "question": "Is there a truck in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000156282",
+    "question": "Is there an apple in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000102906",
+    "question": "Is there a zebra in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000300368",
+    "question": "Is there a knife in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000560744",
+    "question": "Is there a bowl in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000263594",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000382670",
+    "question": "Is there a bus in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000514292",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000391735",
+    "question": "Is there a traffic light in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000460931",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000309371",
+    "question": "Is there a dining table in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000279499",
+    "question": "Is there a bus in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000376959",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000370900",
+    "question": "Is there a tie in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000159969",
+    "question": "Is there a snowboard in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000273450",
+    "question": "Is there an orange in the imange?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000006033",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000329717",
+    "question": "Is there a handbag in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000331366",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000231589",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000365317",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000273450",
+    "question": "Is there an orange in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000302405",
+    "question": "Is there a skateboard in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000514248",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000011241",
+    "question": "Is there a sandwich in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000343967",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000098493",
+    "question": "Is there a handbag in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000015338",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000094944",
+    "question": "Is there a backpack in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000437347",
+    "question": "Is there a broccoli in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000332625",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000147289",
+    "question": "Is there a stop sign in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000032610",
+    "question": "Is there a bench in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000327532",
+    "question": "Is there a sports ball in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000178078",
+    "question": "Is there a bus in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000311327",
+    "question": "Is there a handbag in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000093948",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000455157",
+    "question": "Is there a laptop in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000408757",
+    "question": "Is there an umbrella in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000156704",
+    "question": "Is there a handbag in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000060213",
+    "question": "Is there a book in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000328301",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000303652",
+    "question": "Is there a knife in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000114941",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000557016",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000542145",
+    "question": "Is there a sink in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000545353",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000299074",
+    "question": "Is there a cell phone in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000310196",
+    "question": "Is there a skis in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000407386",
+    "question": "Is there a tv in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000265472",
+    "question": "Is there a bowl in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000021645",
+    "question": "Is there a clock in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000061507",
+    "question": "Is there a bicycle in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000355256",
+    "question": "Is there a knife in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000189694",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000038645",
+    "question": "Is there a cup in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000299986",
+    "question": "Is there a sandwich in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000279499",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000153865",
+    "question": "Is there a car in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000236370",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000021645",
+    "question": "Is there a tv in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000175506",
+    "question": "Is there an orange in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000042685",
+    "question": "Is there a dining table in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000154846",
+    "question": "Is there a pizza in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000295377",
+    "question": "Is there a skis in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000574790",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000542145",
+    "question": "Is there a bottle in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000084410",
+    "question": "Is there a bottle in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000038645",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000300876",
+    "question": "Is there a backpack in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000214244",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000564336",
+    "question": "Is there a handbag in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000091954",
+    "question": "Is there a truck in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000313162",
+    "question": "Is there a cup in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000112664",
+    "question": "Is there a suitcase in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000318204",
+    "question": "Is there a horse in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000189694",
+    "question": "Is there a bottle in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000538236",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000365822",
+    "question": "Is there a potted plant in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000244455",
+    "question": "Is there a truck in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000123017",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000313034",
+    "question": "Is there a clock in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000384970",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000327771",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000498100",
+    "question": "Is there a vase in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000156704",
+    "question": "Is there an umbrella in the imange?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000485485",
+    "question": "Is there an elephant in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000209755",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000431615",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000467176",
+    "question": "Is there a couch in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000515904",
+    "question": "Is there a potted plant in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000246999",
+    "question": "Is there a tv in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000369541",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000579415",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000478736",
+    "question": "Is there a car in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000309371",
+    "question": "Is there a backpack in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000170365",
+    "question": "Is there a potted plant in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000196053",
+    "question": "Is there a sports ball in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000230175",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000037900",
+    "question": "Is there a handbag in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000259755",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000295377",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000327771",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000390157",
+    "question": "Is there a bottle in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000447787",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000175506",
+    "question": "Is there an orange in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000237767",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000295377",
+    "question": "Is there a backpack in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000211674",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000283168",
+    "question": "Is there a bowl in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000092624",
+    "question": "Is there a spoon in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000498100",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000153300",
+    "question": "Is there a spoon in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000505933",
+    "question": "Is there a tv in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000378873",
+    "question": "Is there a bowl in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000354229",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000016775",
+    "question": "Is there a cell phone in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000172648",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000142056",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000125572",
+    "question": "Is there a clock in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000405740",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000307262",
+    "question": "Is there a fork in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000273450",
+    "question": "Is there a truck in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000430052",
+    "question": "Is there a bird in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000419453",
+    "question": "Is there a sports ball in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000069196",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000406403",
+    "question": "Is there an oven in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000574790",
+    "question": "Is there a bus in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000034773",
+    "question": "Is there a frisbee in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000190788",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000526368",
+    "question": "Is there a train in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000303652",
+    "question": "Is there a teddy bear in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000567886",
+    "question": "Is there a sports ball in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000153300",
+    "question": "Is there a spoon in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000149592",
+    "question": "Is there a toilet in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000257327",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000579231",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000040361",
+    "question": "Is there a skis in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000390157",
+    "question": "Is there a fire hydrant in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000214421",
+    "question": "Is there a potted plant in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000013348",
+    "question": "Is there a truck in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000312406",
+    "question": "Is there a bowl in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000006033",
+    "question": "Is there a suitcase in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000033270",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000516916",
+    "question": "Is there a tv in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000337502",
+    "question": "Is there a dining table in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000336872",
+    "question": "Is there a bowl in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000455157",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000553165",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000463640",
+    "question": "Is there a skis in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000238029",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000038645",
+    "question": "Is there a cow in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000125572",
+    "question": "Is there a truck in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000538236",
+    "question": "Is there a cup in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000574057",
+    "question": "Is there a train in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000197219",
+    "question": "Is there a handbag in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000222118",
+    "question": "Is there a suitcase in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000196462",
+    "question": "Is there a cup in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000017708",
+    "question": "Is there a bench in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000071738",
+    "question": "Is there a motorcycle in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000045685",
+    "question": "Is there a baseball glove in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000485485",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000125524",
+    "question": "Is there a stop sign in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000405205",
+    "question": "Is there a truck in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000419453",
+    "question": "Is there a handbag in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000429580",
+    "question": "Is there a parking meter in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000418680",
+    "question": "Is there a skis in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000111817",
+    "question": "Is there a car in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000044520",
+    "question": "Is there a traffic light in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000424792",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000313162",
+    "question": "Is there a remote in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000387098",
+    "question": "Is there a spoon in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000332625",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000500473",
+    "question": "Is there a car in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000076416",
+    "question": "Is there a bicycle in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000196462",
+    "question": "Is there a cup in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000015738",
+    "question": "Is there a bench in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000267684",
+    "question": "Is there a backpack in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000205729",
+    "question": "Is there a chair in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000235541",
+    "question": "Is there a giraffe in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000283412",
+    "question": "Is there a dog in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000198312",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000192660",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000572260",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000123570",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000025972",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000199764",
+    "question": "Is there a truck in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000316700",
+    "question": "Is there a dining table in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000277289",
+    "question": "Is there a chair in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000153300",
+    "question": "Is there a spoon in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000295377",
+    "question": "Is there a skis in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000358255",
+    "question": "Is there a bear in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000366141",
+    "question": "Is there a tv in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000167724",
+    "question": "Is there a bottle in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000429580",
+    "question": "Is there a car in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000186709",
+    "question": "Is there a traffic light in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000500680",
+    "question": "Is there a dining table in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000235541",
+    "question": "Is there a giraffe in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000280810",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000370900",
+    "question": "Is there a teddy bear in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000287305",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000189694",
+    "question": "Is there a toilet in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000410597",
+    "question": "Is there a tennis racket in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000237767",
+    "question": "Is there a person in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000204360",
+    "question": "Is there a traffic light in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000369541",
+    "question": "Is there a dog in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000124930",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000528905",
+    "question": "Is there a car in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000463542",
+    "question": "Is there a book in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000338291",
+    "question": "Is there a backpack in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000500257",
+    "question": "Is there a dog in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000355342",
+    "question": "Is there an orange in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000370900",
+    "question": "Is there a tie in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000172648",
+    "question": "Is there a car in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000083275",
+    "question": "Is there a sports ball in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000134075",
+    "question": "Is there a bottle in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000396338",
+    "question": "Is there a backpack in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000140983",
+    "question": "Is there a bed in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000462805",
+    "question": "Is there a baseball glove in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000197219",
+    "question": "Is there a cup in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000200739",
+    "question": "Is there a chair in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000257327",
+    "question": "Is there a bottle in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000429580",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000040361",
+    "question": "Is there a sports ball in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000367528",
+    "question": "Is there a person in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000526368",
+    "question": "Is there a chair in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000183965",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000246999",
+    "question": "Is there a clock in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000353180",
+    "question": "Is there a handbag in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000123570",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000240434",
+    "question": "Is there a clock in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000068418",
+    "question": "Is there a tv in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000499105",
+    "question": "Is there a sports ball in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000238029",
+    "question": "Is there a fork in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000183965",
+    "question": "Is there a hot dog in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000102906",
+    "question": "Is there a car in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000231589",
+    "question": "Is there a traffic light in the image?",
+    "predict": "no"
+  },
+  {
+    "image_source": "COCO_val2014_000000399702",
+    "question": "Is there a cup in the image?",
+    "predict": "yes"
+  },
+  {
+    "image_source": "COCO_val2014_000000307166",
+    "question": "Is there an oven in the image?",
+    "predict": "yes"
+  }
+]

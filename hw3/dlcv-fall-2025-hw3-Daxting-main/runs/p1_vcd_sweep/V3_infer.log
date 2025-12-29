@@ -1,0 +1,26 @@
+[INFO] Launching hw3_1 inference with device=cuda, include_raw=off, vcd=on
+[Info] VCD enabled (alpha=0.55, beta=0.04, noise_step=150)
+[Info] Loading LLaVA weights from: llava-v1.5-7b on cuda
+Loading LLaVA from base model...
+[Info] Loading annotations: hw3_data/p1_data/val.json
+[Info] Processed 50/1000 samples
+[Info] Processed 100/1000 samples
+[Info] Processed 150/1000 samples
+[Info] Processed 200/1000 samples
+[Info] Processed 250/1000 samples
+[Info] Processed 300/1000 samples
+[Info] Processed 350/1000 samples
+[Info] Processed 400/1000 samples
+[Info] Processed 450/1000 samples
+[Info] Processed 500/1000 samples
+[Info] Processed 550/1000 samples
+[Info] Processed 600/1000 samples
+[Info] Processed 650/1000 samples
+[Info] Processed 700/1000 samples
+[Info] Processed 750/1000 samples
+[Info] Processed 800/1000 samples
+[Info] Processed 850/1000 samples
+[Info] Processed 900/1000 samples
+[Info] Processed 950/1000 samples
+[Info] Processed 1000/1000 samples
+[Done] Saved predictions to: runs/p1_vcd_sweep/p1_vcd_V3.json (1000 items)

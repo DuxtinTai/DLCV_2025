@@ -1,0 +1,45 @@
+檢測建立的環境 COMMAND (>12G RAM)
+python scripts/txt2img.py --prompt "a photograph of an astronaut riding a horse"
+
+壓縮VRAM版
+CUDA_VISIBLE_DEVICES=1 python scripts/txt2img.py --H 256 --W 256 --prompt "a photograph of an astronaut riding a horse"
+
+---------------------------------------------
+bash hw2_1.sh > p1.log 2>&1 &
+
+
+
+常用指令:
+
+conda activate name                 # 開啟指定名稱的虛擬環境
+conda create -n name python=3.8     # 建立名為 myenv 的虛擬環境 (使用 Python 3.9 為例)
+conda env list                      # 查看所有環境
+conda deactivate                    # 停用環境
+conda remove --name name --all      # 刪除環境
+
+
+
+CUDA_VISIBLE_DEVICES=0     # 加在指令前墜，會去使用TITAN RTX
+CUDA_VISIBLE_DEVICES=1     # 加在指令前墜，會去使用TITAN XP 
+
+tmux new -s name           # 開一個自訂名稱的 session
+Ctrl + b，然後按 d          # 離開回到普通shell
+tmux ls                    # 列出目前所有 session
+tmux attach -t name        # attach 到指定的 session
+tmux kill-session -t name  # 刪除指定 session
+
+jobs -l                    # 查看當前 shell 下的所有背景工作
+kill %id                   # 刪除選定 shell 下的背景工作
+fg %number                 # 把指定的背景工作拉回前台
+fg                         # 立刻把最後一個背景工作拉回前台
+
+top                        #所有使用者的進程、CPU、記憶體狀態
+htop                       #更直觀的版本（彩色 UI，顯示 CPU core 與進程樹）
+nvidia-smi                 #顯示 GPU 使用情況
+watch -n 1 nvidia-smi      #顯示 GPU 使用情況 每秒更新一次
+df -h                      #查看磁碟空間使用狀況
+ps aux | grep python       #列出所有使用者的進程
+w                          #查看有哪些人正在登入系統，CPU load、登入時間
+
+
+sed -i 's/\r$//' hwx_x.sh  #去除/r問題

@@ -1,0 +1,9 @@
+[CONFIG] name=cfg_A lr=1e-2 iters=10000 densify=(2000,500,8000) Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Loading model from: /home/sttai/miniconda3/envs/instantsplat/lib/python3.10/site-packages/lpips/weights/v0.1/alex.pth
+psnr=18.9048 ssim=0.5900 lpips=0.3821 num_images=4
+[CONFIG] name=cfg_B lr=5e-3 iters=15000 densify=(5000,500,12000) Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Loading model from: /home/sttai/miniconda3/envs/instantsplat/lib/python3.10/site-packages/lpips/weights/v0.1/alex.pth
+psnr=21.1904 ssim=0.6077 lpips=0.2993 num_images=4
+[CONFIG] name=cfg_C lr=1e-2 iters=8000 densify=(1000,250,6000) Setting up [LPIPS] perceptual loss: trunk [alex], v[0.1], spatial [off]
+Loading model from: /home/sttai/miniconda3/envs/instantsplat/lib/python3.10/site-packages/lpips/weights/v0.1/alex.pth
+psnr=17.9204 ssim=0.5830 lpips=0.3494 num_images=4

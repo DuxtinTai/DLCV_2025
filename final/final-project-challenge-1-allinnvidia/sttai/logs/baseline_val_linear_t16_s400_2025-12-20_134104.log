@@ -1,0 +1,23 @@
+nohup: ignoring input
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:06<00:24,  6.20s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:10<00:15,  5.10s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:12<00:19,  6.39s/it]
+Traceback (most recent call last):
+  File "/home/sttai/DLCV_FINAL/run_baseline.py", line 14, in <module>
+    main()
+  File "/home/sttai/DLCV_FINAL/src/codex_pipeline/run_baseline.py", line 200, in main
+    runner = QwenBaseline(config)
+  File "/home/sttai/DLCV_FINAL/src/codex_pipeline/model_runner.py", line 59, in __init__
+    self.model = Qwen2_5_VLForConditionalGeneration.from_pretrained(
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/transformers/modeling_utils.py", line 277, in _wrapper
+    return func(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/transformers/modeling_utils.py", line 5048, in from_pretrained
+    ) = cls._load_pretrained_model(
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/transformers/modeling_utils.py", line 5468, in _load_pretrained_model
+    _error_msgs, disk_offload_index = load_shard_file(args)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/transformers/modeling_utils.py", line 843, in load_shard_file
+    disk_offload_index = _load_state_dict_into_meta_model(
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 115, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/final/lib/python3.10/site-packages/transformers/modeling_utils.py", line 750, in _load_state_dict_into_meta_model
+    param = param.to(casting_dtype)
+torch.cuda.OutOfMemoryError: CUDA out of memory. Tried to allocate 130.00 MiB. GPU 

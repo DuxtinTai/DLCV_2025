@@ -1,0 +1,12 @@
+{
+  "proposal": {
+    "proposal_answer": "7",
+    "proposal_used_regions": "[0,1,2,3,4,5,6]",
+    "proposal_evidence": "pallets=7"
+  },
+  "verify_proposal": {
+    "prompt": "TASK_TYPE=count\nQ=Considering the pallets <mask> <mask> <mask> <mask> <mask> <mask> <mask>, what is the total number of pallets in the rightmost buffer region among <mask> <mask> <mask>?\n\nREGIONS:\nR0: bbox=(676,399,900,685), c=(780.3,548.8), area=44128, z=0.275\nR1: bbox=(652,88,867,270), c=(760.6,182.3), area=21619, z=0.620\nR2: bbox=(809,71,976,272), c=(892.6,171.5), area=24116, z=0.584\nR3: bbox=(462,504,736,820), c=(605.2,654.7), area=52884, z=0.200\nR4: bbox=(1024,249,1242,498), c=(1134.5,369.8), area=37445, z=0.392\nR5: bbox=(1440,904,1803,1078), c=(1615.9,1010.6), area=43303, z=0.090\nR6: bbox=(302,241,533,489), c=(421.9,366.9), area=36774, z=0.400\nR7: bbox=(1192,682,1919,1079), c=(1632.4,935.2), area=172368, z=0.165\nR8: bbox=(404,322,1321,927), c=(833.9,608.8), area=218508, z=0.294\nR9: bbox=(325,155,1016,504), c=(652.9,323.0), area=89311, z=0.561\n\nHINTS=none\nPROPOSAL:\nPROPOSAL_ANSWER=7\nPROPOSAL_USED_REGIONS=[0,1,2,3,4,5,6]\nPROPOSAL_EVIDENCE=pallets=7\nCOT=1\n\nOUTPUT:\nReturn exactly 3 lines:\nANSWER=<value>\nUSED_REGIONS=[i,j,...]\nCHECK=accept|corrected\nNo extra lines. No blank lines.\nDo not add spaces around the =.\nDo not quote values.\nIf COT=1 only, you may add exactly 1 extra line:\nNOTES=<short, <=120 chars>\n\nANSWER_FORMAT:\nleft_right: left|right\ncount: integer\nmcq: integer index (0-based)\ndistance: decimal with 2 digits\n\nIMAGES=RGB,DEPTH",
+    "raw_output": "ANSWER=7\nUSED_REGIONS=[0,1,2,3,4,5,6]\nCHECK=accept",
+    "payload": null
+  }
+}

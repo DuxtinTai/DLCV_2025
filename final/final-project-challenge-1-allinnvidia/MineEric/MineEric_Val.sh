@@ -1,0 +1,2 @@
+#python3 ./MineEric/main.py --json_file ./DLCV_Final1/val.json --image_dir ./DLCV_Final1/val/ --output_file val_predictions.json --max_new_tokens 128 --lora_model_path ./MineEric/V2/final_model.pth
+python3 ./main.py --json_file $1 --image_dir $2 --output_file $3 --max_new_tokens 128 --lora_model_path ./V2/final_model.pth

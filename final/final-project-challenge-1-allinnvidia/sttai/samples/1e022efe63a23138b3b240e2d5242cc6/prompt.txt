@@ -1,0 +1,38 @@
+TASK_TYPE=count
+Q=Given the buffer regions <mask> <mask> <mask> and the pallets <mask> <mask> <mask> <mask> <mask> <mask>, how many pallets are there in the buffer region closest to the shelf <mask>?
+
+REGIONS:
+R0: bbox=(549,338,1213,865), c=(871.9,593.6), area=133916, z=0.647
+R1: bbox=(1020,580,1716,1079), c=(1403.2,871.7), area=172553, z=0.537
+R2: bbox=(402,203,946,558), c=(666.2,376.8), area=68303, z=0.737
+R3: bbox=(560,311,705,450), c=(627.6,385.8), area=13315, z=0.729
+R4: bbox=(408,330,602,532), c=(504.5,432.4), area=25503, z=0.667
+R5: bbox=(1354,726,1607,964), c=(1485.9,835.7), area=35489, z=0.525
+R6: bbox=(656,199,807,376), c=(728.0,299.9), area=16361, z=0.753
+R7: bbox=(1409,569,1642,765), c=(1525.1,676.7), area=27941, z=0.553
+R8: bbox=(885,349,1049,554), c=(967.0,448.5), area=23317, z=0.655
+R9: bbox=(403,0,804,266), c=(595.8,92.1), area=65288, z=0.808
+
+HINTS=USED_REGIONS=[0,2,4,6,8]
+PRIOR:
+ANSWER=4
+USED_REGIONS=[0,2,4,6,8]
+NOTES=Buffer regions R0, R2, R4
+
+OUTPUT:
+Only fix formatting/range issues; do not add new reasoning.
+Return exactly 2 lines:
+ANSWER=<value>
+USED_REGIONS=[i,j,...]
+No extra lines. No blank lines.
+Do not add spaces around the =.
+Do not quote values.
+NOTES line is forbidden.
+
+ANSWER_FORMAT:
+left_right: left|right
+count: integer
+mcq: integer index (0-based)
+distance: decimal with 2 digits
+
+IMAGES=RGB,DEPTH

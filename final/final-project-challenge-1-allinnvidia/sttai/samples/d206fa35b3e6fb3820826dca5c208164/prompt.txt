@@ -1,0 +1,29 @@
+TASK_TYPE=left_right
+Q=Is the pallet <mask> placed to the right of the pallet <mask> when looking from this angle?
+
+REGIONS:
+R0: bbox=(1074,888,1292,1078), c=(1186.7,991.0), area=25745, z=0.259
+R1: bbox=(775,232,901,359), c=(842.5,286.6), area=9208, z=0.706
+
+HINTS=USED_REGIONS=[0,1]
+PRIOR:
+ANSWER:left_right:right
+USED_REGIONS=[0,1]
+
+OUTPUT:
+Only fix formatting/range issues; do not add new reasoning.
+Return exactly 2 lines:
+ANSWER=<value>
+USED_REGIONS=[i,j,...]
+No extra lines. No blank lines.
+Do not add spaces around the =.
+Do not quote values.
+NOTES line is forbidden.
+
+ANSWER_FORMAT:
+left_right: left|right
+count: integer
+mcq: integer index (0-based)
+distance: decimal with 2 digits
+
+IMAGES=RGB,DEPTH

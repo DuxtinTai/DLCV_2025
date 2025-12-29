@@ -1,0 +1,104 @@
+Using device: cuda
+✅ Loaded pretrained weights from checkpoint_finetune.pth
+🔓 Fine-tuning full model
+linear_probe_all.py:69: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(args.ckpt, map_location="cpu")
+Epoch 1/100 | Train Loss: 4.1384 | Train Acc: 0.0375 | Val Loss: 4.0276 | Val Acc: 0.0665
+💾 New best model saved at epoch 1, Val Acc = 0.0665
+Epoch 2/100 | Train Loss: 3.8572 | Train Acc: 0.0810 | Val Loss: 3.8302 | Val Acc: 0.1010
+💾 New best model saved at epoch 2, Val Acc = 0.1010
+Epoch 3/100 | Train Loss: 3.6226 | Train Acc: 0.1225 | Val Loss: 3.7077 | Val Acc: 0.1059
+💾 New best model saved at epoch 3, Val Acc = 0.1059
+Epoch 4/100 | Train Loss: 3.4083 | Train Acc: 0.1612 | Val Loss: 3.5926 | Val Acc: 0.1281
+💾 New best model saved at epoch 4, Val Acc = 0.1281
+Epoch 5/100 | Train Loss: 3.2256 | Train Acc: 0.1994 | Val Loss: 3.4361 | Val Acc: 0.1773
+💾 New best model saved at epoch 5, Val Acc = 0.1773
+Epoch 6/100 | Train Loss: 3.0346 | Train Acc: 0.2366 | Val Loss: 3.5337 | Val Acc: 0.1404
+Epoch 7/100 | Train Loss: 2.8578 | Train Acc: 0.2630 | Val Loss: 3.4499 | Val Acc: 0.1946
+💾 New best model saved at epoch 7, Val Acc = 0.1946
+Epoch 8/100 | Train Loss: 2.6791 | Train Acc: 0.3085 | Val Loss: 3.2681 | Val Acc: 0.2167
+💾 New best model saved at epoch 8, Val Acc = 0.2167
+Epoch 9/100 | Train Loss: 2.5091 | Train Acc: 0.3404 | Val Loss: 3.3908 | Val Acc: 0.1872
+Epoch 10/100 | Train Loss: 2.3061 | Train Acc: 0.3852 | Val Loss: 3.4768 | Val Acc: 0.1946
+Epoch 11/100 | Train Loss: 2.0999 | Train Acc: 0.4346 | Val Loss: 3.2839 | Val Acc: 0.2463
+💾 New best model saved at epoch 11, Val Acc = 0.2463
+Epoch 12/100 | Train Loss: 1.8989 | Train Acc: 0.4887 | Val Loss: 3.3058 | Val Acc: 0.2365
+Epoch 13/100 | Train Loss: 1.6692 | Train Acc: 0.5502 | Val Loss: 3.1747 | Val Acc: 0.2389
+Epoch 14/100 | Train Loss: 1.4603 | Train Acc: 0.6133 | Val Loss: 3.6161 | Val Acc: 0.2020
+Epoch 15/100 | Train Loss: 1.2362 | Train Acc: 0.6768 | Val Loss: 3.3248 | Val Acc: 0.2069
+Epoch 16/100 | Train Loss: 0.9880 | Train Acc: 0.7479 | Val Loss: 3.5238 | Val Acc: 0.2611
+💾 New best model saved at epoch 16, Val Acc = 0.2611
+Epoch 17/100 | Train Loss: 0.8282 | Train Acc: 0.7894 | Val Loss: 3.7820 | Val Acc: 0.2044
+Epoch 18/100 | Train Loss: 0.6278 | Train Acc: 0.8583 | Val Loss: 3.7920 | Val Acc: 0.2118
+Epoch 19/100 | Train Loss: 0.4766 | Train Acc: 0.9028 | Val Loss: 3.7328 | Val Acc: 0.1995
+Epoch 20/100 | Train Loss: 0.3894 | Train Acc: 0.9256 | Val Loss: 3.4117 | Val Acc: 0.2734
+💾 New best model saved at epoch 20, Val Acc = 0.2734
+Epoch 21/100 | Train Loss: 0.2586 | Train Acc: 0.9547 | Val Loss: 3.6453 | Val Acc: 0.2389
+Epoch 22/100 | Train Loss: 0.1934 | Train Acc: 0.9722 | Val Loss: 3.4629 | Val Acc: 0.2611
+Epoch 23/100 | Train Loss: 0.1459 | Train Acc: 0.9795 | Val Loss: 3.5481 | Val Acc: 0.2463
+Epoch 24/100 | Train Loss: 0.1123 | Train Acc: 0.9873 | Val Loss: 3.6605 | Val Acc: 0.2685
+Epoch 25/100 | Train Loss: 0.0789 | Train Acc: 0.9911 | Val Loss: 3.6045 | Val Acc: 0.2660
+Epoch 26/100 | Train Loss: 0.0732 | Train Acc: 0.9906 | Val Loss: 3.7291 | Val Acc: 0.2512
+Epoch 27/100 | Train Loss: 0.0647 | Train Acc: 0.9924 | Val Loss: 3.7896 | Val Acc: 0.2586
+Epoch 28/100 | Train Loss: 0.0557 | Train Acc: 0.9922 | Val Loss: 3.6863 | Val Acc: 0.2685
+Epoch 29/100 | Train Loss: 0.0524 | Train Acc: 0.9927 | Val Loss: 3.7281 | Val Acc: 0.2562
+Epoch 30/100 | Train Loss: 0.0680 | Train Acc: 0.9886 | Val Loss: 3.8528 | Val Acc: 0.2586
+Epoch 31/100 | Train Loss: 0.0906 | Train Acc: 0.9825 | Val Loss: 4.1283 | Val Acc: 0.2266
+Epoch 32/100 | Train Loss: 0.0904 | Train Acc: 0.9825 | Val Loss: 4.3187 | Val Acc: 0.2315
+Epoch 33/100 | Train Loss: 0.0730 | Train Acc: 0.9899 | Val Loss: 4.0500 | Val Acc: 0.2315
+Epoch 34/100 | Train Loss: 0.0711 | Train Acc: 0.9868 | Val Loss: 4.2246 | Val Acc: 0.2291
+Epoch 35/100 | Train Loss: 0.0766 | Train Acc: 0.9863 | Val Loss: 4.1622 | Val Acc: 0.2512
+Epoch 36/100 | Train Loss: 0.0776 | Train Acc: 0.9848 | Val Loss: 4.7563 | Val Acc: 0.1921
+Epoch 37/100 | Train Loss: 0.0786 | Train Acc: 0.9846 | Val Loss: 3.8743 | Val Acc: 0.2365
+Epoch 38/100 | Train Loss: 0.1458 | Train Acc: 0.9636 | Val Loss: 5.1659 | Val Acc: 0.1872
+Epoch 39/100 | Train Loss: 0.2629 | Train Acc: 0.9307 | Val Loss: 5.0886 | Val Acc: 0.1946
+Epoch 40/100 | Train Loss: 0.3335 | Train Acc: 0.9086 | Val Loss: 4.2961 | Val Acc: 0.2537
+Epoch 41/100 | Train Loss: 0.2523 | Train Acc: 0.9360 | Val Loss: 4.6588 | Val Acc: 0.2266
+Epoch 42/100 | Train Loss: 0.1193 | Train Acc: 0.9754 | Val Loss: 4.0614 | Val Acc: 0.2340
+Epoch 43/100 | Train Loss: 0.0787 | Train Acc: 0.9823 | Val Loss: 4.4538 | Val Acc: 0.2217
+Epoch 44/100 | Train Loss: 0.0686 | Train Acc: 0.9858 | Val Loss: 4.0928 | Val Acc: 0.2365
+Epoch 45/100 | Train Loss: 0.0464 | Train Acc: 0.9899 | Val Loss: 4.0929 | Val Acc: 0.2660
+Epoch 46/100 | Train Loss: 0.0316 | Train Acc: 0.9922 | Val Loss: 3.7511 | Val Acc: 0.2635
+Epoch 47/100 | Train Loss: 0.0294 | Train Acc: 0.9924 | Val Loss: 4.0258 | Val Acc: 0.2586
+Epoch 48/100 | Train Loss: 0.0285 | Train Acc: 0.9934 | Val Loss: 3.9360 | Val Acc: 0.2857
+💾 New best model saved at epoch 48, Val Acc = 0.2857
+Epoch 49/100 | Train Loss: 0.0163 | Train Acc: 0.9954 | Val Loss: 3.7943 | Val Acc: 0.2857
+Epoch 50/100 | Train Loss: 0.0208 | Train Acc: 0.9939 | Val Loss: 4.0282 | Val Acc: 0.2931
+💾 New best model saved at epoch 50, Val Acc = 0.2931
+Epoch 51/100 | Train Loss: 0.0203 | Train Acc: 0.9947 | Val Loss: 3.9960 | Val Acc: 0.2635
+Epoch 52/100 | Train Loss: 0.0172 | Train Acc: 0.9954 | Val Loss: 4.0612 | Val Acc: 0.2660
+Epoch 53/100 | Train Loss: 0.0157 | Train Acc: 0.9957 | Val Loss: 3.9254 | Val Acc: 0.3054
+💾 New best model saved at epoch 53, Val Acc = 0.3054
+Epoch 54/100 | Train Loss: 0.0158 | Train Acc: 0.9957 | Val Loss: 3.8971 | Val Acc: 0.2980
+Epoch 55/100 | Train Loss: 0.0151 | Train Acc: 0.9949 | Val Loss: 3.9259 | Val Acc: 0.2734
+Epoch 56/100 | Train Loss: 0.0149 | Train Acc: 0.9947 | Val Loss: 3.8784 | Val Acc: 0.2808
+Epoch 57/100 | Train Loss: 0.0139 | Train Acc: 0.9954 | Val Loss: 3.8872 | Val Acc: 0.2783
+Epoch 58/100 | Train Loss: 0.0141 | Train Acc: 0.9947 | Val Loss: 3.9418 | Val Acc: 0.2586
+free(): invalid pointer
+Traceback (most recent call last):
+  File "/home/sttai/miniconda3/envs/py38/lib/python3.8/site-packages/torch/utils/data/dataloader.py", line 1131, in _try_get_data
+    data = self._data_queue.get(timeout=timeout)
+  File "/home/sttai/miniconda3/envs/py38/lib/python3.8/queue.py", line 179, in get
+    self.not_empty.wait(remaining)
+  File "/home/sttai/miniconda3/envs/py38/lib/python3.8/threading.py", line 306, in wait
+    gotit = waiter.acquire(True, timeout)
+  File "/home/sttai/miniconda3/envs/py38/lib/python3.8/site-packages/torch/utils/data/_utils/signal_handling.py", line 67, in handler
+    _error_if_any_worker_fails()
+RuntimeError: DataLoader worker (pid 2636923) is killed by signal: Aborted. 
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "linear_probe_all.py", line 174, in <module>
+    main(args)
+  File "linear_probe_all.py", line 128, in main
+    for images, labels in val_loader:
+  File "/home/sttai/miniconda3/envs/py38/lib/python3.8/site-packages/torch/utils/data/dataloader.py", line 630, in __next__
+    data = self._next_data()
+  File "/home/sttai/miniconda3/envs/py38/lib/python3.8/site-packages/torch/utils/data/dataloader.py", line 1327, in _next_data
+    idx, data = self._get_data()
+  File "/home/sttai/miniconda3/envs/py38/lib/python3.8/site-packages/torch/utils/data/dataloader.py", line 1283, in _get_data
+    success, data = self._try_get_data()
+  File "/home/sttai/miniconda3/envs/py38/lib/python3.8/site-packages/torch/utils/data/dataloader.py", line 1144, in _try_get_data
+    raise RuntimeError(f'DataLoader worker (pid(s) {pids_str}) exited unexpectedly') from e
+RuntimeError: DataLoader worker (pid(s) 2636923) exited unexpectedly

@@ -1,0 +1,62 @@
+Using device: cuda
+[INFO] Loaded pretrained weights from /home/sttai/data_2025/p1_data/official_dino_model.pth
+[INFO] Missing keys: 265, Unexpected: 0
+[INFO] Linear probe (backbone frozen)
+linear_probe_all_aug.py:78: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(args.ckpt, map_location="cpu")
+Epoch 1/100 | Train Loss: 4.3470 | Train Acc: 0.0185 | Val Loss: 4.1930 | Val Acc: 0.0296
+[INFO] New best model saved at epoch 1, Val Acc = 0.0296
+Epoch 2/100 | Train Loss: 4.3225 | Train Acc: 0.0240 | Val Loss: 4.1463 | Val Acc: 0.0271
+Epoch 3/100 | Train Loss: 4.3177 | Train Acc: 0.0213 | Val Loss: 4.1845 | Val Acc: 0.0222
+Epoch 4/100 | Train Loss: 4.3006 | Train Acc: 0.0283 | Val Loss: 4.1315 | Val Acc: 0.0369
+[INFO] New best model saved at epoch 4, Val Acc = 0.0369
+Epoch 5/100 | Train Loss: 4.3036 | Train Acc: 0.0195 | Val Loss: 4.1277 | Val Acc: 0.0320
+Epoch 6/100 | Train Loss: 4.2960 | Train Acc: 0.0195 | Val Loss: 4.1364 | Val Acc: 0.0197
+Epoch 7/100 | Train Loss: 4.2907 | Train Acc: 0.0200 | Val Loss: 4.1323 | Val Acc: 0.0172
+Epoch 8/100 | Train Loss: 4.3158 | Train Acc: 0.0266 | Val Loss: 4.1946 | Val Acc: 0.0369
+Epoch 9/100 | Train Loss: 4.2829 | Train Acc: 0.0248 | Val Loss: 4.1408 | Val Acc: 0.0296
+Epoch 10/100 | Train Loss: 4.2820 | Train Acc: 0.0266 | Val Loss: 4.1065 | Val Acc: 0.0394
+[INFO] New best model saved at epoch 10, Val Acc = 0.0394
+Epoch 11/100 | Train Loss: 4.2814 | Train Acc: 0.0251 | Val Loss: 4.1068 | Val Acc: 0.0320
+Epoch 12/100 | Train Loss: 4.2776 | Train Acc: 0.0316 | Val Loss: 4.0875 | Val Acc: 0.0419
+[INFO] New best model saved at epoch 12, Val Acc = 0.0419
+Epoch 13/100 | Train Loss: 4.2653 | Train Acc: 0.0299 | Val Loss: 4.1360 | Val Acc: 0.0517
+[INFO] New best model saved at epoch 13, Val Acc = 0.0517
+Epoch 14/100 | Train Loss: 4.2780 | Train Acc: 0.0276 | Val Loss: 4.0774 | Val Acc: 0.0567
+[INFO] New best model saved at epoch 14, Val Acc = 0.0567
+Epoch 15/100 | Train Loss: 4.2677 | Train Acc: 0.0263 | Val Loss: 4.1785 | Val Acc: 0.0246
+Epoch 16/100 | Train Loss: 4.2603 | Train Acc: 0.0278 | Val Loss: 4.0877 | Val Acc: 0.0542
+Epoch 17/100 | Train Loss: 4.2510 | Train Acc: 0.0289 | Val Loss: 4.1214 | Val Acc: 0.0369
+Epoch 18/100 | Train Loss: 4.2619 | Train Acc: 0.0377 | Val Loss: 4.1188 | Val Acc: 0.0468
+Epoch 19/100 | Train Loss: 4.2548 | Train Acc: 0.0296 | Val Loss: 4.1281 | Val Acc: 0.0517
+Epoch 20/100 | Train Loss: 4.2403 | Train Acc: 0.0344 | Val Loss: 4.0919 | Val Acc: 0.0517
+Epoch 21/100 | Train Loss: 4.2336 | Train Acc: 0.0326 | Val Loss: 4.0657 | Val Acc: 0.0443
+Epoch 22/100 | Train Loss: 4.2442 | Train Acc: 0.0362 | Val Loss: 4.0491 | Val Acc: 0.0443
+Epoch 23/100 | Train Loss: 4.2362 | Train Acc: 0.0352 | Val Loss: 4.0764 | Val Acc: 0.0517
+Epoch 24/100 | Train Loss: 4.2209 | Train Acc: 0.0321 | Val Loss: 4.1131 | Val Acc: 0.0517
+Epoch 25/100 | Train Loss: 4.2213 | Train Acc: 0.0385 | Val Loss: 4.0687 | Val Acc: 0.0640
+[INFO] New best model saved at epoch 25, Val Acc = 0.0640
+Epoch 26/100 | Train Loss: 4.2326 | Train Acc: 0.0314 | Val Loss: 4.0454 | Val Acc: 0.0468
+Epoch 27/100 | Train Loss: 4.2210 | Train Acc: 0.0395 | Val Loss: 4.0447 | Val Acc: 0.0616
+Epoch 28/100 | Train Loss: 4.2228 | Train Acc: 0.0370 | Val Loss: 4.0778 | Val Acc: 0.0567
+Epoch 29/100 | Train Loss: 4.2202 | Train Acc: 0.0400 | Val Loss: 4.0013 | Val Acc: 0.0788
+[INFO] New best model saved at epoch 29, Val Acc = 0.0788
+Epoch 30/100 | Train Loss: 4.2242 | Train Acc: 0.0402 | Val Loss: 4.0226 | Val Acc: 0.0739
+Epoch 31/100 | Train Loss: 4.2335 | Train Acc: 0.0357 | Val Loss: 4.0487 | Val Acc: 0.0394
+Epoch 32/100 | Train Loss: 4.2424 | Train Acc: 0.0357 | Val Loss: 4.0363 | Val Acc: 0.0468
+Epoch 33/100 | Train Loss: 4.2127 | Train Acc: 0.0407 | Val Loss: 4.0172 | Val Acc: 0.0665
+Epoch 34/100 | Train Loss: 4.2005 | Train Acc: 0.0354 | Val Loss: 4.0370 | Val Acc: 0.0542
+Epoch 35/100 | Train Loss: 4.2213 | Train Acc: 0.0420 | Val Loss: 4.0218 | Val Acc: 0.0690
+Epoch 36/100 | Train Loss: 4.2047 | Train Acc: 0.0342 | Val Loss: 4.0123 | Val Acc: 0.0468
+Epoch 37/100 | Train Loss: 4.1953 | Train Acc: 0.0380 | Val Loss: 4.0277 | Val Acc: 0.0690
+Epoch 38/100 | Train Loss: 4.2124 | Train Acc: 0.0397 | Val Loss: 4.0601 | Val Acc: 0.0714
+Epoch 39/100 | Train Loss: 4.1950 | Train Acc: 0.0451 | Val Loss: 4.0661 | Val Acc: 0.0468
+Epoch 40/100 | Train Loss: 4.2038 | Train Acc: 0.0428 | Val Loss: 4.0149 | Val Acc: 0.0616
+Epoch 41/100 | Train Loss: 4.2052 | Train Acc: 0.0375 | Val Loss: 4.0551 | Val Acc: 0.0714
+Epoch 42/100 | Train Loss: 4.1806 | Train Acc: 0.0443 | Val Loss: 4.0099 | Val Acc: 0.0616
+Epoch 43/100 | Train Loss: 4.1949 | Train Acc: 0.0496 | Val Loss: 4.0407 | Val Acc: 0.0837
+[INFO] New best model saved at epoch 43, Val Acc = 0.0837
+Epoch 44/100 | Train Loss: 4.1908 | Train Acc: 0.0405 | Val Loss: 4.0015 | Val Acc: 0.0567
+Epoch 45/100 | Train Loss: 4.1816 | Train Acc: 0.0400 | Val Loss: 3.9765 | Val Acc: 0.0665
+Epoch 46/100 | Train Loss: 4.2190 | Train Acc: 0.0413 | Val Loss: 4.0214 | Val Acc: 0.0517
+Epoch 47/100 | Train Loss: 4.1741 | Train Acc: 0.0425 | Val Loss: 4.0238 | Val Acc: 0.0640

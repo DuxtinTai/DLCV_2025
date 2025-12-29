@@ -1,0 +1,70 @@
+[Info] SD checkpoint disabled.
+LatentDiffusion: Running in eps-prediction mode
+DiffusionWrapper has 859.52 M params.
+making attention of type 'vanilla' with 512 in_channels
+Working with z of shape (1, 4, 32, 32) = 4096 dimensions.
+making attention of type 'vanilla' with 512 in_channels
+[Info] Loaded SD base.
+[Info] ControlNet mode: ZeroConv
+[Epoch 1] train loss: 0.086714 | lr: 3.000000e-04
+[Save] ./p3_ckpt/p3_cosine_zc_ckpt.pth (best so far: 0.086714)
+[Epoch 2] train loss: 0.086263 | lr: 2.992605e-04
+[Save] ./p3_ckpt/p3_cosine_zc_ckpt.pth (best so far: 0.086263)
+[Epoch 3] train loss: 0.085914 | lr: 2.970499e-04
+[Save] ./p3_ckpt/p3_cosine_zc_ckpt.pth (best so far: 0.085914)
+[Epoch 4] train loss: 0.086524 | lr: 2.933926e-04
+[Epoch 5] train loss: 0.084862 | lr: 2.883286e-04
+[Save] ./p3_ckpt/p3_cosine_zc_ckpt.pth (best so far: 0.084862)
+[Epoch 6] train loss: 0.084841 | lr: 2.819134e-04
+[Save] ./p3_ckpt/p3_cosine_zc_ckpt.pth (best so far: 0.084841)
+[Epoch 7] train loss: 0.084578 | lr: 2.742173e-04
+[Save] ./p3_ckpt/p3_cosine_zc_ckpt.pth (best so far: 0.084578)
+[Epoch 8] train loss: 0.084230 | lr: 2.653246e-04
+[Save] ./p3_ckpt/p3_cosine_zc_ckpt.pth (best so far: 0.084230)
+[Epoch 9] train loss: 0.083260 | lr: 2.553326e-04
+[Save] ./p3_ckpt/p3_cosine_zc_ckpt.pth (best so far: 0.083260)
+[Epoch 10] train loss: 0.082847 | lr: 2.443510e-04
+[Save] ./p3_ckpt/p3_cosine_zc_ckpt.pth (best so far: 0.082847)
+[Epoch 11] train loss: 0.082143 | lr: 2.325000e-04
+[Save] ./p3_ckpt/p3_cosine_zc_ckpt.pth (best so far: 0.082143)
+[Epoch 12] train loss: 0.081887 | lr: 2.199094e-04
+[Save] ./p3_ckpt/p3_cosine_zc_ckpt.pth (best so far: 0.081887)
+[Epoch 13] train loss: 0.080925 | lr: 2.067173e-04
+[Save] ./p3_ckpt/p3_cosine_zc_ckpt.pth (best so far: 0.080925)
+[Epoch 14] train loss: 0.081421 | lr: 1.930681e-04
+[Epoch 15] train loss: 0.079982 | lr: 1.791113e-04
+[Save] ./p3_ckpt/p3_cosine_zc_ckpt.pth (best so far: 0.079982)
+[Epoch 16] train loss: 0.080625 | lr: 1.650000e-04
+Traceback (most recent call last):
+  File "src/p3_finetune_v2.py", line 208, in <module>
+    main()
+  File "src/p3_finetune_v2.py", line 195, in main
+    tr = train_one_epoch(model, controlnet, dl, optimizer, device, alphas_cum)
+  File "src/p3_finetune_v2.py", line 103, in train_one_epoch
+    for cond_img, gt_img, prompts in loader:
+  File "/home/sttai/miniconda3/envs/ldm/lib/python3.8/site-packages/torch/utils/data/dataloader.py", line 530, in __next__
+    data = self._next_data()
+  File "/home/sttai/miniconda3/envs/ldm/lib/python3.8/site-packages/torch/utils/data/dataloader.py", line 1224, in _next_data
+    return self._process_data(data)
+  File "/home/sttai/miniconda3/envs/ldm/lib/python3.8/site-packages/torch/utils/data/dataloader.py", line 1250, in _process_data
+    data.reraise()
+  File "/home/sttai/miniconda3/envs/ldm/lib/python3.8/site-packages/torch/_utils.py", line 457, in reraise
+    raise exception
+OSError: Caught OSError in DataLoader worker process 0.
+Original Traceback (most recent call last):
+  File "/home/sttai/miniconda3/envs/ldm/lib/python3.8/site-packages/torch/utils/data/_utils/worker.py", line 287, in _worker_loop
+    data = fetcher.fetch(index)
+  File "/home/sttai/miniconda3/envs/ldm/lib/python3.8/site-packages/torch/utils/data/_utils/fetch.py", line 49, in fetch
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+  File "/home/sttai/miniconda3/envs/ldm/lib/python3.8/site-packages/torch/utils/data/_utils/fetch.py", line 49, in <listcomp>
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+  File "src/p3_finetune_v2.py", line 89, in __getitem__
+    return self._load_img(src), self._load_img(tgt), prompt
+  File "src/p3_finetune_v2.py", line 79, in _load_img
+    img = Image.open(p).convert("RGB").resize((self.size,self.size), Image.BICUBIC)
+  File "/home/sttai/miniconda3/envs/ldm/lib/python3.8/site-packages/PIL/Image.py", line 995, in convert
+    self.load()
+  File "/home/sttai/miniconda3/envs/ldm/lib/python3.8/site-packages/PIL/ImageFile.py", line 312, in load
+    raise _get_oserror(err_code, encoder=False)
+OSError: broken data stream when reading image file
+
