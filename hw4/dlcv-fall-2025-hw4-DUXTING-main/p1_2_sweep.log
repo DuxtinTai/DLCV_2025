@@ -1,0 +1,547 @@
+==== Parameter sweep started 2025-11-17 22:37:37 ====
+---- run1_g01_auto ----
+[INFO] 2025-11-17 22:37:38 Starting run1_g01_auto
+[RESULT] run1_g01_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-17 22:45:48 Finished run1_g01_auto
+---- run2_g02_auto ----
+[INFO] 2025-11-17 22:45:48 Starting run2_g02_auto
+[RESULT] run2_g02_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-17 22:53:59 Finished run2_g02_auto
+---- run3_g03_auto ----
+[INFO] 2025-11-17 22:53:59 Starting run3_g03_auto
+[RESULT] run3_g03_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-17 23:02:10 Finished run3_g03_auto
+---- run4_g04_auto ----
+[INFO] 2025-11-17 23:02:10 Starting run4_g04_auto
+[RESULT] run4_g04_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-17 23:10:20 Finished run4_g04_auto
+---- run5_g05_auto ----
+[INFO] 2025-11-17 23:10:20 Starting run5_g05_auto
+[RESULT] run5_g05_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-17 23:18:30 Finished run5_g05_auto
+---- run6_g06_auto ----
+[INFO] 2025-11-17 23:18:30 Starting run6_g06_auto
+[RESULT] run6_g06_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-17 23:26:41 Finished run6_g06_auto
+---- run7_g07_auto ----
+[INFO] 2025-11-17 23:26:41 Starting run7_g07_auto
+[RESULT] run7_g07_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-17 23:34:51 Finished run7_g07_auto
+---- run8_g08_auto ----
+[INFO] 2025-11-17 23:34:51 Starting run8_g08_auto
+[RESULT] run8_g08_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-17 23:43:00 Finished run8_g08_auto
+---- run9_g09_auto ----
+[INFO] 2025-11-17 23:43:00 Starting run9_g09_auto
+[RESULT] run9_g09_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-17 23:51:12 Finished run9_g09_auto
+---- run10_g10_auto ----
+[INFO] 2025-11-17 23:51:12 Starting run10_g10_auto
+[RESULT] run10_g10_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-17 23:59:20 Finished run10_g10_auto
+---- run11_g11_auto ----
+[INFO] 2025-11-17 23:59:21 Starting run11_g11_auto
+[RESULT] run11_g11_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 00:07:31 Finished run11_g11_auto
+---- run12_g12_auto ----
+[INFO] 2025-11-18 00:07:31 Starting run12_g12_auto
+[RESULT] run12_g12_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 00:15:42 Finished run12_g12_auto
+---- run13_g13_auto ----
+[INFO] 2025-11-18 00:15:42 Starting run13_g13_auto
+[RESULT] run13_g13_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 00:23:53 Finished run13_g13_auto
+---- run14_g14_auto ----
+[INFO] 2025-11-18 00:23:53 Starting run14_g14_auto
+[RESULT] run14_g14_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 00:32:04 Finished run14_g14_auto
+---- run15_g15_auto ----
+[INFO] 2025-11-18 00:32:04 Starting run15_g15_auto
+[RESULT] run15_g15_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 00:40:14 Finished run15_g15_auto
+---- run16_g16_auto ----
+[INFO] 2025-11-18 00:40:14 Starting run16_g16_auto
+[RESULT] run16_g16_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 00:48:23 Finished run16_g16_auto
+---- run17_g17_auto ----
+[INFO] 2025-11-18 00:48:23 Starting run17_g17_auto
+[RESULT] run17_g17_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 00:56:33 Finished run17_g17_auto
+---- run18_g18_auto ----
+[INFO] 2025-11-18 00:56:33 Starting run18_g18_auto
+[RESULT] run18_g18_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 01:04:43 Finished run18_g18_auto
+---- run19_g19_auto ----
+[INFO] 2025-11-18 01:04:43 Starting run19_g19_auto
+[RESULT] run19_g19_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 01:12:53 Finished run19_g19_auto
+---- run20_g20_auto ----
+[INFO] 2025-11-18 01:12:53 Starting run20_g20_auto
+[RESULT] run20_g20_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 01:21:02 Finished run20_g20_auto
+---- run21_g21_auto ----
+[INFO] 2025-11-18 01:21:02 Starting run21_g21_auto
+[RESULT] run21_g21_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 01:29:12 Finished run21_g21_auto
+---- run22_g22_auto ----
+[INFO] 2025-11-18 01:29:12 Starting run22_g22_auto
+[RESULT] run22_g22_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 01:37:23 Finished run22_g22_auto
+---- run23_g23_auto ----
+[INFO] 2025-11-18 01:37:23 Starting run23_g23_auto
+[RESULT] run23_g23_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 01:45:34 Finished run23_g23_auto
+---- run24_g24_auto ----
+[INFO] 2025-11-18 01:45:34 Starting run24_g24_auto
+[RESULT] run24_g24_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 01:53:47 Finished run24_g24_auto
+---- run25_g25_auto ----
+[INFO] 2025-11-18 01:53:47 Starting run25_g25_auto
+[RESULT] run25_g25_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 02:01:59 Finished run25_g25_auto
+---- run26_g26_auto ----
+[INFO] 2025-11-18 02:01:59 Starting run26_g26_auto
+[RESULT] run26_g26_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 02:10:10 Finished run26_g26_auto
+---- run27_g27_auto ----
+[INFO] 2025-11-18 02:10:10 Starting run27_g27_auto
+[RESULT] run27_g27_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 02:18:20 Finished run27_g27_auto
+---- run28_g28_auto ----
+[INFO] 2025-11-18 02:18:20 Starting run28_g28_auto
+[RESULT] run28_g28_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 02:26:33 Finished run28_g28_auto
+---- run29_g29_auto ----
+[INFO] 2025-11-18 02:26:33 Starting run29_g29_auto
+[RESULT] run29_g29_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 02:34:45 Finished run29_g29_auto
+---- run30_g30_auto ----
+[INFO] 2025-11-18 02:34:45 Starting run30_g30_auto
+[RESULT] run30_g30_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 02:42:57 Finished run30_g30_auto
+---- run31_g31_auto ----
+[INFO] 2025-11-18 02:42:57 Starting run31_g31_auto
+[RESULT] run31_g31_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 02:51:08 Finished run31_g31_auto
+---- run32_g32_auto ----
+[INFO] 2025-11-18 02:51:08 Starting run32_g32_auto
+[RESULT] run32_g32_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 02:59:22 Finished run32_g32_auto
+---- run33_g33_auto ----
+[INFO] 2025-11-18 02:59:22 Starting run33_g33_auto
+[RESULT] run33_g33_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 03:07:34 Finished run33_g33_auto
+---- run34_g34_auto ----
+[INFO] 2025-11-18 03:07:34 Starting run34_g34_auto
+[RESULT] run34_g34_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 03:15:47 Finished run34_g34_auto
+---- run35_g35_auto ----
+[INFO] 2025-11-18 03:15:47 Starting run35_g35_auto
+[RESULT] run35_g35_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 03:24:01 Finished run35_g35_auto
+---- run36_g36_auto ----
+[INFO] 2025-11-18 03:24:01 Starting run36_g36_auto
+[RESULT] run36_g36_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 03:32:12 Finished run36_g36_auto
+---- run37_g37_auto ----
+[INFO] 2025-11-18 03:32:12 Starting run37_g37_auto
+[RESULT] run37_g37_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 03:40:23 Finished run37_g37_auto
+---- run38_g38_auto ----
+[INFO] 2025-11-18 03:40:23 Starting run38_g38_auto
+[RESULT] run38_g38_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   109.166°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 03:48:37 Finished run38_g38_auto
+---- run39_g39_auto ----
+[INFO] 2025-11-18 03:48:37 Starting run39_g39_auto
+[WARN] run39_g39_auto failed. Check /home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/results/sweep_run39_g39_auto.log
+---- run40_g40_auto ----
+[INFO] 2025-11-18 03:56:48 Starting run40_g40_auto
+[RESULT] run40_g40_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   109.552°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 04:05:00 Finished run40_g40_auto
+---- run41_g41_auto ----
+[INFO] 2025-11-18 04:05:00 Starting run41_g41_auto
+[RESULT] run41_g41_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   109.545°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 04:13:14 Finished run41_g41_auto
+---- run42_g42_auto ----
+[INFO] 2025-11-18 04:13:14 Starting run42_g42_auto
+[RESULT] run42_g42_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   109.429°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 04:21:26 Finished run42_g42_auto
+---- run43_g43_auto ----
+[INFO] 2025-11-18 04:21:26 Starting run43_g43_auto
+[WARN] run43_g43_auto failed. Check /home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/results/sweep_run43_g43_auto.log
+---- run44_g44_auto ----
+[INFO] 2025-11-18 04:21:30 Starting run44_g44_auto
+[RESULT] run44_g44_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 04:29:40 Finished run44_g44_auto
+---- run45_g45_auto ----
+[INFO] 2025-11-18 04:29:40 Starting run45_g45_auto
+[RESULT] run45_g45_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   109.329°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 04:37:52 Finished run45_g45_auto
+---- run46_g46_auto ----
+[INFO] 2025-11-18 04:37:52 Starting run46_g46_auto
+[RESULT] run46_g46_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   109.638°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 04:46:03 Finished run46_g46_auto
+---- run47_g47_auto ----
+[INFO] 2025-11-18 04:46:03 Starting run47_g47_auto
+[RESULT] run47_g47_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   109.136°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 04:54:13 Finished run47_g47_auto
+---- run48_g48_auto ----
+[INFO] 2025-11-18 04:54:13 Starting run48_g48_auto
+[WARN] run48_g48_auto failed. Check /home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/results/sweep_run48_g48_auto.log
+---- run49_g49_auto ----
+[INFO] 2025-11-18 04:54:15 Starting run49_g49_auto
+[RESULT] run49_g49_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 05:02:25 Finished run49_g49_auto
+---- run50_g50_auto ----
+[INFO] 2025-11-18 05:02:25 Starting run50_g50_auto
+[RESULT] run50_g50_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   108.419°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 05:10:35 Finished run50_g50_auto
+---- run51_g51_auto ----
+[INFO] 2025-11-18 05:10:35 Starting run51_g51_auto
+[RESULT] run51_g51_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   109.197°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 05:18:46 Finished run51_g51_auto
+---- run52_g52_auto ----
+[INFO] 2025-11-18 05:18:46 Starting run52_g52_auto
+[RESULT] run52_g52_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   109.600°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 05:26:58 Finished run52_g52_auto
+---- run53_g53_auto ----
+[INFO] 2025-11-18 05:26:58 Starting run53_g53_auto
+[WARN] run53_g53_auto failed. Check /home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/results/sweep_run53_g53_auto.log
+---- run54_g54_auto ----
+[INFO] 2025-11-18 05:26:59 Starting run54_g54_auto
+[WARN] run54_g54_auto failed. Check /home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/results/sweep_run54_g54_auto.log
+---- run55_g55_auto ----
+[INFO] 2025-11-18 05:35:07 Starting run55_g55_auto
+[RESULT] run55_g55_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   109.235°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 05:43:17 Finished run55_g55_auto
+---- run56_g56_auto ----
+[INFO] 2025-11-18 05:43:17 Starting run56_g56_auto
+[RESULT] run56_g56_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   109.559°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 05:51:26 Finished run56_g56_auto
+---- run57_g57_auto ----
+[INFO] 2025-11-18 05:51:26 Starting run57_g57_auto
+[WARN] run57_g57_auto failed. Check /home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/results/sweep_run57_g57_auto.log
+---- run58_g58_auto ----
+[INFO] 2025-11-18 05:57:15 Starting run58_g58_auto
+[WARN] run58_g58_auto failed. Check /home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/results/sweep_run58_g58_auto.log
+---- run59_g59_auto ----
+[INFO] 2025-11-18 05:57:17 Starting run59_g59_auto
+[RESULT] run59_g59_auto
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   110.167°
+    Acc < 5°:   0.00%
+    Acc < 15°:   5.00%
+    Acc < 30°:   7.50%
+
+[INFO] 2025-11-18 06:05:26 Finished run59_g59_auto
+---- run60_g60_auto ----
+[INFO] 2025-11-18 06:05:26 Starting run60_g60_auto
+[WARN] run60_g60_auto failed. Check /home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/results/sweep_run60_g60_auto.log
+---- run61_g61_auto ----
+[INFO] 2025-11-18 06:09:16 Starting run61_g61_auto

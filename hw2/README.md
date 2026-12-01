@@ -17,4 +17,4 @@ Generate images from text prompts while maintaining structure or guidance signal
 
 ## Key Files and Folders
 - `command.txt` - run notes and commands
-- `dlcv-fall-2025-hw2-Daxting-main` - core code and experiments
+- `dlcv-fall-2025-hw2-DUXTING-main` - core code and experiments

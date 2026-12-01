@@ -1,0 +1,433 @@
+[HW4] Running DUSt3R with interpolated sequences...
+ - Index:        /home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/data/hw_4_1_data/public_yaw_80.0_to_90.0.txt
+ - Original dir: /home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/data/hw_4_1_data/public/images
+ - Interp dir:   /home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/data/hw_4_1_data/public/interpolated_images
+ - Checkpoint:   /home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/dust3r/checkpoints/DUSt3R_ViTLarge_BaseDecoder_512_dpt.pth
+ - Output file:  /home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/results/public_interpolated/dust3r_interp_predictions.npy
+/home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/dust3r/dust3r/model.py:30: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(model_path, map_location='cpu')
+Warning, cannot find cuda-compiled version of RoPE2D, using a slow pytorch version instead
+Initializing Dust3R model from /home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/dust3r/checkpoints/DUSt3R_ViTLarge_BaseDecoder_512_dpt.pth...
+... loading model from /home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/dust3r/checkpoints/DUSt3R_ViTLarge_BaseDecoder_512_dpt.pth
+instantiating : AsymmetricCroCo3DStereo(enc_depth=24, dec_depth=12, enc_embed_dim=1024, dec_embed_dim=768, enc_num_heads=16, dec_num_heads=12, pos_embed='RoPE100', patch_embed_cls='PatchEmbedDust3R', img_size=(512, 512), head_type='dpt', output_mode='pts3d', depth_mode=('exp', -inf, inf), conf_mode=('exp', 1, inf), landscape_only=False)
+<All keys matched successfully>
+Loading Ground Truth from: /home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/data/hw_4_1_data/public/gt.npy
+Loaded 40 GT entries.
+Loading samples from: /home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/data/hw_4_1_data/public_yaw_80.0_to_90.0.txt
+[DEBUG] Sample 3749: scored 1 interpolated frames
+[DEBUG] Sample 3755: scored 1 interpolated frames
+[DEBUG] Sample 3756: scored 1 interpolated frames
+[DEBUG] Sample 3757: scored 1 interpolated frames
+[DEBUG] Sample 3762: scored 1 interpolated frames
+[DEBUG] Sample 3763: scored 1 interpolated frames
+[DEBUG] Sample 3765: scored 1 interpolated frames
+[DEBUG] Sample 3766: scored 1 interpolated frames
+[DEBUG] Sample 3768: scored 1 interpolated frames
+[DEBUG] Sample 3769: scored 1 interpolated frames
+[DEBUG] Sample 3770: scored 1 interpolated frames
+[DEBUG] Sample 3771: scored 1 interpolated frames
+[DEBUG] Sample 3774: scored 5 interpolated frames
+[DEBUG] Sample 3776: scored 1 interpolated frames
+[DEBUG] Sample 3777: scored 1 interpolated frames
+[DEBUG] Sample 3779: scored 1 interpolated frames
+[DEBUG] Sample 3780: scored 1 interpolated frames
+[DEBUG] Sample 3781: scored 1 interpolated frames
+[DEBUG] Sample 3783: scored 1 interpolated frames
+[DEBUG] Sample 3786: scored 1 interpolated frames
+[DEBUG] Sample 3787: scored 1 interpolated frames
+[DEBUG] Sample 3788: scored 1 interpolated frames
+[DEBUG] Sample 3792: scored 1 interpolated frames
+[DEBUG] Sample 3794: scored 1 interpolated frames
+[DEBUG] Sample 3797: scored 1 interpolated frames
+[DEBUG] Sample 3798: scored 1 interpolated frames
+[DEBUG] Sample 3800: scored 1 interpolated frames
+[DEBUG] Sample 3801: scored 1 interpolated frames
+[DEBUG] Sample 3804: scored 1 interpolated frames
+[DEBUG] Sample 3806: scored 1 interpolated frames
+[DEBUG] Sample 3807: scored 1 interpolated frames
+[DEBUG] Sample 3808: scored 4 interpolated frames
+[DEBUG] Sample 3809: scored 1 interpolated frames
+[DEBUG] Sample 3810: scored 1 interpolated frames
+[DEBUG] Sample 3811: scored 1 interpolated frames
+[DEBUG] Sample 3812: scored 1 interpolated frames
+[DEBUG] Sample 3813: scored 1 interpolated frames
+[DEBUG] Sample 3814: scored 3 interpolated frames
+[DEBUG] Sample 3815: scored 1 interpolated frames
+[DEBUG] Sample 3816: scored 1 interpolated frames
+Loaded 40 valid samples to process.
+Processing Samples:   0%|          | 0/40 [00:00<?, ?it/s]/home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/utils.py:49: UserWarning: GT data missing 'tx', 'ty', or 'tz'. Cannot calculate W2C translation.
+  warnings.warn("GT data missing 'tx', 'ty', or 'tz'. Cannot calculate W2C translation.", UserWarning)
+Processing Samples:   2%|▎         | 1/40 [00:09<06:00,  9.24s/it]Processing Samples:   5%|▌         | 2/40 [00:17<05:37,  8.88s/it]Processing Samples:   8%|▊         | 3/40 [00:26<05:25,  8.79s/it]Processing Samples:  10%|█         | 4/40 [00:35<05:14,  8.75s/it]Processing Samples:  12%|█▎        | 5/40 [00:43<05:03,  8.68s/it]Processing Samples:  15%|█▌        | 6/40 [00:52<04:53,  8.63s/it]Processing Samples:  18%|█▊        | 7/40 [01:01<04:45,  8.67s/it]Processing Samples:  20%|██        | 8/40 [01:09<04:38,  8.70s/it]Processing Samples:  22%|██▎       | 9/40 [01:18<04:30,  8.72s/it]Processing Samples:  25%|██▌       | 10/40 [01:27<04:21,  8.71s/it]Processing Samples:  28%|██▊       | 11/40 [01:36<04:13,  8.75s/it]Processing Samples:  30%|███       | 12/40 [01:44<04:05,  8.75s/it]Processing Samples:  32%|███▎      | 13/40 [01:59<04:43, 10.52s/it][INFO] Processing sample index 0: 3749
+DEBUG: Rotation Error (°): tensor([80.5575], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([139.8163], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([139.8163], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3749
+[INFO] Processing sample index 1: 3755
+DEBUG: Rotation Error (°): tensor([166.2713], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([66.7313], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([66.7313], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3755
+[INFO] Processing sample index 2: 3756
+DEBUG: Rotation Error (°): tensor([177.1664], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([135.2895], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([135.2895], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3756
+[INFO] Processing sample index 3: 3757
+DEBUG: Rotation Error (°): tensor([84.9422], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([131.6144], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([131.6144], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3757
+[INFO] Processing sample index 4: 3762
+DEBUG: Rotation Error (°): tensor([81.4088], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([152.5077], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([152.5077], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3762
+[INFO] Processing sample index 5: 3763
+DEBUG: Rotation Error (°): tensor([81.3819], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([176.0371], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([176.0371], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3763
+[INFO] Processing sample index 6: 3765
+DEBUG: Rotation Error (°): tensor([6.1974], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([20.2865], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([20.2865], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3765
+[INFO] Processing sample index 7: 3766
+DEBUG: Rotation Error (°): tensor([16.9420], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([37.6145], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([37.6145], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3766
+[INFO] Processing sample index 8: 3768
+DEBUG: Rotation Error (°): tensor([177.1988], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([156.9334], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([156.9334], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3768
+[INFO] Processing sample index 9: 3769
+DEBUG: Rotation Error (°): tensor([168.5868], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([177.6308], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([177.6308], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3769
+[INFO] Processing sample index 10: 3770
+DEBUG: Rotation Error (°): tensor([148.5200], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([103.6083], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([103.6083], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3770
+[INFO] Processing sample index 11: 3771
+DEBUG: Rotation Error (°): tensor([4.6279], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([18.3855], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([18.3855], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3771
+[INFO] Processing sample index 12: 3774
+DEBUG: Rotation Error (°): tensor([82.5092], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([145.8259], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([145.8259], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3774
+[INFO] Processing sample index 13: 3776
+DEBUG: Rotation Error (°): tensor([82.7976], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([44.2759], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([44.2759], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)Processing Samples:  35%|███▌      | 14/40 [02:15<05:19, 12.30s/it]Processing Samples:  38%|███▊      | 15/40 [02:24<04:40, 11.23s/it]Processing Samples:  40%|████      | 16/40 [02:33<04:10, 10.42s/it]Processing Samples:  42%|████▎     | 17/40 [02:41<03:47,  9.89s/it]Processing Samples:  45%|████▌     | 18/40 [02:58<04:21, 11.88s/it]Processing Samples:  48%|████▊     | 19/40 [03:06<03:48, 10.89s/it]Processing Samples:  50%|█████     | 20/40 [03:15<03:23, 10.20s/it]Processing Samples:  52%|█████▎    | 21/40 [03:32<03:49, 12.09s/it]Processing Samples:  55%|█████▌    | 22/40 [03:40<03:18, 11.04s/it]Processing Samples:  57%|█████▊    | 23/40 [03:49<02:55, 10.31s/it]Processing Samples:  60%|██████    | 24/40 [04:05<03:14, 12.16s/it]Processing Samples:  62%|██████▎   | 25/40 [04:14<02:46, 11.13s/it]
+DEBUG: Rotation Error (°): tensor([44.2759], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([44.2759], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3776
+[INFO] Processing sample index 14: 3777
+DEBUG: Rotation Error (°): tensor([5.5732], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([68.2852], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([68.2852], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3777
+[INFO] Processing sample index 15: 3779
+DEBUG: Rotation Error (°): tensor([178.4976], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([79.0305], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([79.0305], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3779
+[INFO] Processing sample index 16: 3780
+DEBUG: Rotation Error (°): tensor([3.3791], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([35.6066], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([35.6066], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3780
+[INFO] Processing sample index 17: 3781
+DEBUG: Rotation Error (°): tensor([82.8864], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([146.8556], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([146.8556], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([146.8556], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([146.8556], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3781
+[INFO] Processing sample index 18: 3783
+DEBUG: Rotation Error (°): tensor([82.8098], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([62.0943], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([62.0943], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3783
+[INFO] Processing sample index 19: 3786
+DEBUG: Rotation Error (°): tensor([2.4171], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([37.6670], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([37.6670], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3786
+[INFO] Processing sample index 20: 3787
+DEBUG: Rotation Error (°): tensor([83.4358], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([155.4487], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([155.4487], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([155.4487], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([155.4487], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3787
+[INFO] Processing sample index 21: 3788
+DEBUG: Rotation Error (°): tensor([83.6313], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([171.8167], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([171.8167], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3788
+[INFO] Processing sample index 22: 3792
+DEBUG: Rotation Error (°): tensor([83.9019], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([95.0432], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([95.0432], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3792
+[INFO] Processing sample index 23: 3794
+DEBUG: Rotation Error (°): tensor([34.5722], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([166.9025], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([166.9025], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([166.9025], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([166.9025], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3794
+[INFO] Processing sample index 24: 3797
+DEBUG: Rotation Error (°): tensor([5.6295], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([21.0323], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([21.0323], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3797
+[INFO] Processing sample index 25: 3798
+DEBUG: Rotation Error (°): tensor([10.0242], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([79.1768], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)Processing Samples:  65%|██████▌   | 26/40 [04:23<02:26, 10.45s/it]Processing Samples:  68%|██████▊   | 27/40 [04:31<02:08,  9.92s/it]Processing Samples:  70%|███████   | 28/40 [04:40<01:54,  9.54s/it]Processing Samples:  72%|███████▎  | 29/40 [04:49<01:41,  9.26s/it]Processing Samples:  75%|███████▌  | 30/40 [04:57<01:31,  9.10s/it]Processing Samples:  78%|███████▊  | 31/40 [05:06<01:20,  8.98s/it]Processing Samples:  80%|████████  | 32/40 [05:19<01:22, 10.26s/it]Processing Samples:  82%|████████▎ | 33/40 [05:28<01:08,  9.83s/it]Processing Samples:  85%|████████▌ | 34/40 [05:37<00:57,  9.51s/it]Processing Samples:  88%|████████▊ | 35/40 [05:46<00:46,  9.26s/it]Processing Samples:  90%|█████████ | 36/40 [06:02<00:45, 11.44s/it]Processing Samples:  92%|█████████▎| 37/40 [06:11<00:31, 10.63s/it]Processing Samples:  95%|█████████▌| 38/40 [06:23<00:21, 10.97s/it]
+DEBUG: Rotation Error (°): tensor([79.1768], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment not required for sample 3798
+[INFO] Processing sample index 26: 3800
+DEBUG: Rotation Error (°): tensor([83.4264], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([66.1284], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([66.1284], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3800
+[INFO] Processing sample index 27: 3801
+DEBUG: Rotation Error (°): tensor([177.4018], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([145.3034], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([145.3034], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3801
+[INFO] Processing sample index 28: 3804
+DEBUG: Rotation Error (°): tensor([83.7485], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([118.6314], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([118.6314], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3804
+[INFO] Processing sample index 29: 3806
+DEBUG: Rotation Error (°): tensor([124.5588], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([175.8168], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([175.8168], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3806
+[INFO] Processing sample index 30: 3807
+DEBUG: Rotation Error (°): tensor([41.5333], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([113.8596], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([113.8596], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3807
+[INFO] Processing sample index 31: 3808
+DEBUG: Rotation Error (°): tensor([93.5100], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([176.8176], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([176.8176], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3808
+[INFO] Processing sample index 32: 3809
+DEBUG: Rotation Error (°): tensor([150.0498], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([147.0360], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([147.0360], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3809
+[INFO] Processing sample index 33: 3810
+DEBUG: Rotation Error (°): tensor([179.5835], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([152.5301], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([152.5301], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3810
+[INFO] Processing sample index 34: 3811
+DEBUG: Rotation Error (°): tensor([84.7375], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([63.8061], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([63.8061], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3811
+[INFO] Processing sample index 35: 3812
+DEBUG: Rotation Error (°): tensor([84.5503], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([164.2823], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([164.2823], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([164.2823], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([164.2823], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3812
+[INFO] Processing sample index 36: 3813
+DEBUG: Rotation Error (°): tensor([84.7049], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([161.7611], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([161.7611], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3813
+[INFO] Processing sample index 37: 3814
+DEBUG: Rotation Error (°): tensor([6.4247], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([118.0535], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([118.0535], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3814
+[INFO] Processing sample index 38: 3815
+DEBUG: Rotation Error (°): tensor([84.8648], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([106.0476], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([106.0476], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], device='cuda:0', dtype=torch.float64)
+[INFO] Global alignment success for sample 3815Processing Samples:  98%|█████████▊| 39/40 [06:31<00:10, 10.30s/it]Processing Samples: 100%|██████████| 40/40 [07:10<00:00, 18.83s/it]Processing Samples: 100%|██████████| 40/40 [07:10<00:00, 10.77s/it]
+
+[INFO] Processing sample index 39: 3816
+[INFO] Preloading DUSt3R model on CPU for forced samples...
+Initializing Dust3R model from /home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/dust3r/checkpoints/DUSt3R_ViTLarge_BaseDecoder_512_dpt.pth...
+... loading model from /home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/dust3r/checkpoints/DUSt3R_ViTLarge_BaseDecoder_512_dpt.pth
+instantiating : AsymmetricCroCo3DStereo(enc_depth=24, dec_depth=12, enc_embed_dim=1024, dec_embed_dim=768, enc_num_heads=16, dec_num_heads=12, pos_embed='RoPE100', patch_embed_cls='PatchEmbedDust3R', img_size=(512, 512), head_type='dpt', output_mode='pts3d', depth_mode=('exp', -inf, inf), conf_mode=('exp', 1, inf), landscape_only=False)
+<All keys matched successfully>
+DEBUG: Rotation Error (°): tensor([84.2983], dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([108.4892], dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([108.4892], dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([108.4892], dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], dtype=torch.float64)
+DEBUG: Rotation Error (°): tensor([108.4892], dtype=torch.float64)
+DEBUG: Translation Error (°): tensor([nan], dtype=torch.float64)
+[INFO] Global alignment success for sample 3816
+
+Saving 40 predicted poses to /home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/results/public_interpolated/dust3r_interp_predictions.npy...
+Poses saved successfully.
+
+================================================================================
+[1mEvaluation Summary (Mode: R)[0m
+------------------------------------------------------------
+Total samples processed: 40
+
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   109.373°
+    Acc < 5°:   0.00%
+    Acc < 15°:   2.50%
+    Acc < 30°:   10.00%
+
+[1mAUC (R) @ Threshold:[0m
+  [91mAUC @ 30°:[0m    0.0425
+  [91mAUC @ 15°:[0m    0.0083
+  [91mAUC @ 5°:[0m    0.0000
+  [91mAUC @ 3°:[0m    0.0000
+================================================================================
+
+Evaluation finished. Model: /home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/dust3r/checkpoints/DUSt3R_ViTLarge_BaseDecoder_512_dpt.pth
+[HW4] Interpolated inference completed.

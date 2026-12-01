@@ -1,0 +1,75 @@
+[HW4] Running DUSt3R on original pairs...
+ - Index file:      /home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/data/hw_4_1_data/private_yaw_80.0_to_90.0.txt
+ - Image root:      /home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/data/hw_4_1_data/private/images
+ - Model checkpoint:/home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/dust3r/checkpoints/DUSt3R_ViTLarge_BaseDecoder_512_dpt.pth
+ - Output dir:      /home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/results/private_pairs
+ - Pose file:       /home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/results/private_pairs/dust3r_pair_predictions.npy
+ - Mode:            PRIVATE (skip evaluation, use private data defaults)
+Warning, cannot find cuda-compiled version of RoPE2D, using a slow pytorch version instead
+Initializing Dust3R model from /home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/dust3r/checkpoints/DUSt3R_ViTLarge_BaseDecoder_512_dpt.pth...
+... loading model from /home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/dust3r/checkpoints/DUSt3R_ViTLarge_BaseDecoder_512_dpt.pth
+instantiating : AsymmetricCroCo3DStereo(enc_depth=24, dec_depth=12, enc_embed_dim=1024, dec_embed_dim=768, enc_num_heads=16, dec_num_heads=12, pos_embed='RoPE100', patch_embed_cls='PatchEmbedDust3R', img_size=(512, 512), head_type='dpt', output_mode='pts3d', depth_mode=('exp', -inf, inf), conf_mode=('exp', 1, inf), landscape_only=False)
+<All keys matched successfully>
+Running in --test_only mode. Ground truth will not be loaded.
+Loading samples from: /home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/data/hw_4_1_data/private_yaw_80.0_to_90.0.txt
+Loaded 10 valid samples to process.
+[INFO] Processing sample index 0: 3817
+DEBUG: Rotation Error (°): tensor([nan], device='cuda:0')
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3817
+[INFO] Processing sample index 1: 3819
+DEBUG: Rotation Error (°): tensor([nan], device='cuda:0')
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3819
+[INFO] Processing sample index 2: 3820
+DEBUG: Rotation Error (°): tensor([nan], device='cuda:0')
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3820
+[INFO] Processing sample index 3: 3825
+DEBUG: Rotation Error (°): tensor([nan], device='cuda:0')
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3825
+[INFO] Processing sample index 4: 3826
+DEBUG: Rotation Error (°): tensor([nan], device='cuda:0')
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3826
+[INFO] Processing sample index 5: 3827
+DEBUG: Rotation Error (°): tensor([nan], device='cuda:0')
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3827
+[INFO] Processing sample index 6: 3828
+DEBUG: Rotation Error (°): tensor([nan], device='cuda:0')
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3828
+[INFO] Processing sample index 7: 3829
+DEBUG: Rotation Error (°): tensor([nan], device='cuda:0')
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3829
+[INFO] Processing sample index 8: 3831
+DEBUG: Rotation Error (°): tensor([nan], device='cuda:0')
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3831
+[INFO] Processing sample index 9: 3836
+DEBUG: Rotation Error (°): tensor([nan], device='cuda:0')
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3836
+
+Saving 10 predicted poses to /home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/results/private_pairs/dust3r_pair_predictions.npy...
+Poses saved successfully.
+
+================================================================================
+[1mEvaluation Summary (Mode: R)[0m
+------------------------------------------------------------
+Total samples processed: 10
+
+No valid Rotation Errors calculated.
+
+[1mAUC (R) @ Threshold:[0m
+  [91mAUC @ 30°:[0m    0.0000
+  [91mAUC @ 15°:[0m    0.0000
+  [91mAUC @ 5°:[0m    0.0000
+  [91mAUC @ 3°:[0m    0.0000
+================================================================================
+
+Evaluation finished. Model: /home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/dust3r/checkpoints/DUSt3R_ViTLarge_BaseDecoder_512_dpt.pth
+[HW4] DUSt3R inference finished.

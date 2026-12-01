@@ -1,0 +1,13 @@
+[Self Demo] Using model: /home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/dust3r/checkpoints/DUSt3R_ViTLarge_BaseDecoder_512_dpt.pth
+[Self Demo] Images: self_pic/frame1.jpg, frame2.jpg, frame3.jpg
+/home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/dust3r/dust3r/model.py:30: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(model_path, map_location='cpu')
+Warning, cannot find cuda-compiled version of RoPE2D, using a slow pytorch version instead
+Initializing Dust3R model from /home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/dust3r/checkpoints/DUSt3R_ViTLarge_BaseDecoder_512_dpt.pth...
+... loading model from /home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/dust3r/checkpoints/DUSt3R_ViTLarge_BaseDecoder_512_dpt.pth
+instantiating : AsymmetricCroCo3DStereo(enc_depth=24, dec_depth=12, enc_embed_dim=1024, dec_embed_dim=768, enc_num_heads=16, dec_num_heads=12, pos_embed='RoPE100', patch_embed_cls='PatchEmbedDust3R', img_size=(512, 512), head_type='dpt', output_mode='pts3d', depth_mode=('exp', -inf, inf), conf_mode=('exp', 1, inf), landscape_only=False)
+<All keys matched successfully>
+[Self Demo] Loaded 3 self images from: /home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/self_pic
+[Self Demo] Device used: cuda
+[Self Demo] Exported point cloud to: /home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/results/self_demo/self_demo_pointcloud.ply
+[Self Demo] Saved pose summary to: /home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/results/self_demo/self_demo_poses.json

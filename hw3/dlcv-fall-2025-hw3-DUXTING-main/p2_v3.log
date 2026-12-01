@@ -1,0 +1,48 @@
+/home/sttai/hw3/dlcv-fall-2025-hw3-DUXTING-main/src/p2_infer.py:155: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(lora_ckpt, map_location="cpu")
+/home/sttai/hw3/dlcv-fall-2025-hw3-DUXTING-main/src/p2_infer.py:55: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  state = torch.load(buffer, map_location="cpu")
+[WARN] Missing keys when loading ViT weights: fc_norm.weight, fc_norm.bias
+[WARN] Unexpected keys in ViT weights: norm.weight, norm.bias, head.weight, head.bias
+[INFO] Loaded ViT weights from cache/vit_base_patch16_224/pytorch_model.bin
+Generating captions:   0%|          | 0/250 [00:00<?, ?it/s]Generating captions:   0%|          | 1/250 [00:08<35:22,  8.53s/it]Generating captions:   1%|          | 2/250 [00:17<36:45,  8.89s/it]Generating captions:   1%|          | 3/250 [00:25<35:05,  8.52s/it]Generating captions:   2%|▏         | 4/250 [00:34<34:59,  8.54s/it]Generating captions:   2%|▏         | 5/250 [00:42<35:04,  8.59s/it]Generating captions:   2%|▏         | 6/250 [00:51<35:07,  8.64s/it]Generating captions:   3%|▎         | 7/250 [01:00<35:42,  8.82s/it]Generating captions:   3%|▎         | 8/250 [01:10<36:12,  8.98s/it]Generating captions:   4%|▎         | 9/250 [01:18<35:11,  8.76s/it]Generating captions:   4%|▍         | 10/250 [01:26<34:33,  8.64s/it]Generating captions:   4%|▍         | 11/250 [01:35<34:51,  8.75s/it]Generating captions:   5%|▍         | 12/250 [01:44<34:43,  8.76s/it]Generating captions:   5%|▌         | 13/250 [01:53<35:03,  8.87s/it]Generating captions:   6%|▌         | 14/250 [02:01<34:05,  8.67s/it]Generating captions:   6%|▌         | 15/250 [02:10<34:04,  8.70s/it]Generating captions:   6%|▋         | 16/250 [02:19<33:54,  8.70s/it]Generating captions:   7%|▋         | 17/250 [02:27<33:28,  8.62s/it]Generating captions:   7%|▋         | 18/250 [02:36<33:13,  8.59s/it]Generating captions:   8%|▊         | 19/250 [02:45<33:05,  8.60s/it]Generating captions:   8%|▊         | 20/250 [02:53<33:12,  8.66s/it]Generating captions:   8%|▊         | 21/250 [03:02<32:45,  8.58s/it]Generating captions:   9%|▉         | 22/250 [03:10<32:26,  8.54s/it]Generating captions:   9%|▉         | 23/250 [03:19<32:33,  8.61s/it]Generating captions:  10%|▉         | 24/250 [03:27<32:10,  8.54s/it]Generating captions:  10%|█         | 25/250 [03:36<31:54,  8.51s/it]Generating captions:  10%|█         | 26/250 [03:44<31:40,  8.48s/it]Generating captions:  11%|█         | 27/250 [03:52<31:00,  8.34s/it]Generating captions:  11%|█         | 28/250 [04:00<30:38,  8.28s/it]Generating captions:  12%|█▏        | 29/250 [04:09<31:23,  8.52s/it]Generating captions:  12%|█▏        | 30/250 [04:19<32:42,  8.92s/it]Generating captions:  12%|█▏        | 31/250 [04:29<33:32,  9.19s/it]Generating captions:  13%|█▎        | 32/250 [04:39<33:43,  9.28s/it]Generating captions:  13%|█▎        | 33/250 [04:48<34:13,  9.46s/it]Generating captions:  14%|█▎        | 34/250 [04:58<34:09,  9.49s/it]Generating captions:  14%|█▍        | 35/250 [05:08<34:07,  9.52s/it]Generating captions:  14%|█▍        | 36/250 [05:16<33:08,  9.29s/it]Generating captions:  15%|█▍        | 37/250 [05:25<31:56,  9.00s/it]Generating captions:  15%|█▌        | 38/250 [05:34<32:25,  9.17s/it]Generating captions:  16%|█▌        | 39/250 [05:42<31:04,  8.84s/it]Generating captions:  16%|█▌        | 40/250 [05:51<30:43,  8.78s/it]Generating captions:  16%|█▋        | 41/250 [06:00<30:28,  8.75s/it]Generating captions:  17%|█▋        | 42/250 [06:08<29:56,  8.64s/it]Generating captions:  17%|█▋        | 43/250 [06:17<29:46,  8.63s/it]Generating captions:  18%|█▊        | 44/250 [06:26<30:04,  8.76s/it]Generating captions:  18%|█▊        | 44/250 [06:26<30:09,  8.78s/it]
+Traceback (most recent call last):
+  File "/home/sttai/hw3/dlcv-fall-2025-hw3-DUXTING-main/src/p2_infer.py", line 680, in <module>
+    main()
+  File "/home/sttai/hw3/dlcv-fall-2025-hw3-DUXTING-main/src/p2_infer.py", line 583, in main
+    caption_output = generate_caption(
+  File "/home/sttai/hw3/dlcv-fall-2025-hw3-DUXTING-main/src/p2_infer.py", line 440, in generate_caption
+    candidates = beam_search_decode(
+  File "/home/sttai/hw3/dlcv-fall-2025-hw3-DUXTING-main/src/p2_infer.py", line 367, in beam_search_decode
+    logits = model(inputs_embeds=token_embeds)
+  File "/home/sttai/miniconda3/envs/hw3_p2/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/hw3_p2/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/sttai/hw3/dlcv-fall-2025-hw3-DUXTING-main/decoder.py", line 299, in forward
+    hidden_states = decoder_layer(
+  File "/home/sttai/miniconda3/envs/hw3_p2/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/hw3_p2/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/sttai/hw3/dlcv-fall-2025-hw3-DUXTING-main/decoder.py", line 199, in forward
+    hidden_states, _ = self.self_attn(
+  File "/home/sttai/miniconda3/envs/hw3_p2/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/hw3_p2/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/sttai/hw3/dlcv-fall-2025-hw3-DUXTING-main/decoder.py", line 152, in forward
+    query_states = self.q_norm(self.q_proj(hidden_states).view(hidden_shape)).transpose(1, 2)
+  File "/home/sttai/miniconda3/envs/hw3_p2/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/hw3_p2/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/sttai/hw3/dlcv-fall-2025-hw3-DUXTING-main/src/p2_lora.py", line 48, in forward
+    residual = self.base(x)
+  File "/home/sttai/miniconda3/envs/hw3_p2/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/hw3_p2/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/sttai/miniconda3/envs/hw3_p2/lib/python3.10/site-packages/torch/nn/modules/linear.py", line 125, in forward
+    return F.linear(input, self.weight, self.bias)
+KeyboardInterrupt
