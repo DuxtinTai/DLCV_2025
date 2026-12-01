@@ -1,0 +1,209 @@
+[HW4] Running DUSt3R on original pairs...
+ - Index file:      /home/sttai/hw4/dlcv-fall-2025-hw4-Duxtin-main/data/hw_4_1_data/public_yaw_80.0_to_90.0.txt
+ - Image root:      /home/sttai/hw4/dlcv-fall-2025-hw4-Duxtin-main/data/hw_4_1_data/public/images
+ - Model checkpoint:/home/sttai/hw4/dlcv-fall-2025-hw4-Duxtin-main/dust3r/checkpoints/DUSt3R_ViTLarge_BaseDecoder_512_dpt.pth
+ - Output dir:      /home/sttai/hw4/dlcv-fall-2025-hw4-Duxtin-main/results/public_pairs
+ - Pose file:       /home/sttai/hw4/dlcv-fall-2025-hw4-Duxtin-main/results/public_pairs/dust3r_pair_predictions.npy
+/home/sttai/hw4/dlcv-fall-2025-hw4-Duxtin-main/dust3r/dust3r/model.py:30: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(model_path, map_location='cpu')
+Warning, cannot find cuda-compiled version of RoPE2D, using a slow pytorch version instead
+Initializing Dust3R model from /home/sttai/hw4/dlcv-fall-2025-hw4-Duxtin-main/dust3r/checkpoints/DUSt3R_ViTLarge_BaseDecoder_512_dpt.pth...
+... loading model from /home/sttai/hw4/dlcv-fall-2025-hw4-Duxtin-main/dust3r/checkpoints/DUSt3R_ViTLarge_BaseDecoder_512_dpt.pth
+instantiating : AsymmetricCroCo3DStereo(enc_depth=24, dec_depth=12, enc_embed_dim=1024, dec_embed_dim=768, enc_num_heads=16, dec_num_heads=12, pos_embed='RoPE100', patch_embed_cls='PatchEmbedDust3R', img_size=(512, 512), head_type='dpt', output_mode='pts3d', depth_mode=('exp', -inf, inf), conf_mode=('exp', 1, inf), landscape_only=False)
+<All keys matched successfully>
+Loading Ground Truth from: /home/sttai/hw4/dlcv-fall-2025-hw4-Duxtin-main/data/hw_4_1_data/public/gt.npy
+Loaded 40 GT entries.
+Loading samples from: /home/sttai/hw4/dlcv-fall-2025-hw4-Duxtin-main/data/hw_4_1_data/public_yaw_80.0_to_90.0.txt
+Loaded 40 valid samples to process.
+Processing Samples:   0%|          | 0/40 [00:00<?, ?it/s]/home/sttai/hw4/dlcv-fall-2025-hw4-Duxtin-main/utils.py:49: UserWarning: GT data missing 'tx', 'ty', or 'tz'. Cannot calculate W2C translation.
+  warnings.warn("GT data missing 'tx', 'ty', or 'tz'. Cannot calculate W2C translation.", UserWarning)
+Processing Samples:   2%|▎         | 1/40 [00:01<00:49,  1.28s/it]Processing Samples:   5%|▌         | 2/40 [00:02<00:40,  1.07s/it]Processing Samples:   8%|▊         | 3/40 [00:03<00:37,  1.00s/it]Processing Samples:  10%|█         | 4/40 [00:04<00:34,  1.04it/s]Processing Samples:  12%|█▎        | 5/40 [00:04<00:30,  1.14it/s]Processing Samples:  15%|█▌        | 6/40 [00:05<00:28,  1.21it/s]Processing Samples:  18%|█▊        | 7/40 [00:06<00:28,  1.17it/s]Processing Samples:  20%|██        | 8/40 [00:07<00:28,  1.14it/s]Processing Samples:  22%|██▎       | 9/40 [00:08<00:28,  1.09it/s]Processing Samples:  25%|██▌       | 10/40 [00:09<00:27,  1.11it/s]Processing Samples:  28%|██▊       | 11/40 [00:10<00:26,  1.09it/s]Processing Samples:  30%|███       | 12/40 [00:10<00:24,  1.12it/s]Processing Samples:  32%|███▎      | 13/40 [00:11<00:22,  1.19it/s]Processing Samples:  35%|███▌      | 14/40 [00:12<00:20,  1.24it/s]Processing Samples:  38%|███▊      | 15/40 [00:13<00:20,  1.20it/s]Processing Samples:  40%|████      | 16/40 [00:14<00:19,  1.25it/s]Processing Samples:  42%|████▎     | 17/40 [00:14<00:18,  1.25it/s]Processing Samples:  45%|████▌     | 18/40 [00:15<00:18,  1.19it/s]Processing Samples:  48%|████▊     | 19/40 [00:16<00:16,  1.24it/s]Processing Samples:  50%|█████     | 20/40 [00:17<00:15,  1.26it/s]Processing Samples:  52%|█████▎    | 21/40 [00:17<00:14,  1.29it/s]Processing Samples:  55%|█████▌    | 22/40 [00:18<00:13,  1.32it/s]Processing Samples:  57%|█████▊    | 23/40 [00:19<00:12,  1.33it/s]Processing Samples:  60%|██████    | 24/40 [00:20<00:11,  1.34it/s]Processing Samples:  62%|██████▎   | 25/40 [00:20<00:11,  1.32it/s]Processing Samples:  65%|██████▌   | 26/40 [00:21<00:11,  1.22it/s]Processing Samples:  68%|██████▊   | 27/40 [00:22<00:10,  1.25it/s]Processing Samples:  70%|███████   | 28/40 [00:23<00:09,  1.24it/s]Processing Samples:  72%|███████▎  | 29/40 [00:24<00:08,  1.28it/s]Processing Samples:  75%|███████▌  | 30/40 [00:25<00:08,  1.24it/s]Processing Samples:  78%|███████▊  | 31/40 [00:25<00:07,  1.20it/s]Processing Samples:  80%|████████  | 32/40 [00:26<00:06,  1.17it/s]Processing Samples:  82%|████████▎ | 33/40 [00:27<00:06,  1.15it/s]Processing Samples:  85%|████████▌ | 34/40 [00:28<00:05,  1.15it/s][INFO] Processing sample index 0: 3749
+DEBUG: Rotation Error (°): tensor([80.5575], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3749
+[INFO] Processing sample index 1: 3755
+DEBUG: Rotation Error (°): tensor([166.2713], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3755
+[INFO] Processing sample index 2: 3756
+DEBUG: Rotation Error (°): tensor([177.1664], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3756
+[INFO] Processing sample index 3: 3757
+DEBUG: Rotation Error (°): tensor([84.9636], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3757
+[INFO] Processing sample index 4: 3762
+DEBUG: Rotation Error (°): tensor([81.4088], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3762
+[INFO] Processing sample index 5: 3763
+DEBUG: Rotation Error (°): tensor([81.3819], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3763
+[INFO] Processing sample index 6: 3765
+DEBUG: Rotation Error (°): tensor([6.9280], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3765
+[INFO] Processing sample index 7: 3766
+DEBUG: Rotation Error (°): tensor([16.9446], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3766
+[INFO] Processing sample index 8: 3768
+DEBUG: Rotation Error (°): tensor([177.1987], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3768
+[INFO] Processing sample index 9: 3769
+DEBUG: Rotation Error (°): tensor([168.6855], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3769
+[INFO] Processing sample index 10: 3770
+DEBUG: Rotation Error (°): tensor([148.5201], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3770
+[INFO] Processing sample index 11: 3771
+DEBUG: Rotation Error (°): tensor([4.6280], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3771
+[INFO] Processing sample index 12: 3774
+DEBUG: Rotation Error (°): tensor([82.5092], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3774
+[INFO] Processing sample index 13: 3776
+DEBUG: Rotation Error (°): tensor([82.7976], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3776
+[INFO] Processing sample index 14: 3777
+DEBUG: Rotation Error (°): tensor([4.9239], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3777
+[INFO] Processing sample index 15: 3779
+DEBUG: Rotation Error (°): tensor([178.3821], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3779
+[INFO] Processing sample index 16: 3780
+DEBUG: Rotation Error (°): tensor([3.3790], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3780
+[INFO] Processing sample index 17: 3781
+DEBUG: Rotation Error (°): tensor([82.8864], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3781
+[INFO] Processing sample index 18: 3783
+DEBUG: Rotation Error (°): tensor([82.8098], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3783
+[INFO] Processing sample index 19: 3786
+DEBUG: Rotation Error (°): tensor([2.4171], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3786
+[INFO] Processing sample index 20: 3787
+DEBUG: Rotation Error (°): tensor([83.4358], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3787
+[INFO] Processing sample index 21: 3788
+DEBUG: Rotation Error (°): tensor([83.6313], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3788
+[INFO] Processing sample index 22: 3792
+DEBUG: Rotation Error (°): tensor([83.9019], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3792
+[INFO] Processing sample index 23: 3794
+DEBUG: Rotation Error (°): tensor([27.9027], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3794
+[INFO] Processing sample index 24: 3797
+DEBUG: Rotation Error (°): tensor([5.6296], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3797
+[INFO] Processing sample index 25: 3798
+DEBUG: Rotation Error (°): tensor([10.0241], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3798
+[INFO] Processing sample index 26: 3800
+DEBUG: Rotation Error (°): tensor([83.4264], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3800
+[INFO] Processing sample index 27: 3801
+DEBUG: Rotation Error (°): tensor([177.4134], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3801
+[INFO] Processing sample index 28: 3804
+DEBUG: Rotation Error (°): tensor([83.7485], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3804
+[INFO] Processing sample index 29: 3806
+DEBUG: Rotation Error (°): tensor([124.5587], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3806
+[INFO] Processing sample index 30: 3807
+DEBUG: Rotation Error (°): tensor([88.0299], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3807
+[INFO] Processing sample index 31: 3808
+DEBUG: Rotation Error (°): tensor([91.6014], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3808
+[INFO] Processing sample index 32: 3809
+DEBUG: Rotation Error (°): tensor([150.0498], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3809
+[INFO] Processing sample index 33: 3810
+DEBUG: Rotation Error (°): tensor([176.1474], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3810
+[INFO] Processing sample index 34: 3811
+DEBUG: Rotation Error (°): tensor([84.7375], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).Processing Samples:  88%|████████▊ | 35/40 [00:29<00:04,  1.19it/s]Processing Samples:  90%|█████████ | 36/40 [00:30<00:03,  1.25it/s]Processing Samples:  92%|█████████▎| 37/40 [00:30<00:02,  1.25it/s]Processing Samples:  95%|█████████▌| 38/40 [00:31<00:01,  1.25it/s]Processing Samples:  98%|█████████▊| 39/40 [00:32<00:00,  1.27it/s]Processing Samples: 100%|██████████| 40/40 [00:41<00:00,  3.25s/it]Processing Samples: 100%|██████████| 40/40 [00:41<00:00,  1.04s/it]
+
+[INFO] Global alignment not required for sample 3811
+[INFO] Processing sample index 35: 3812
+DEBUG: Rotation Error (°): tensor([84.5503], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3812
+[INFO] Processing sample index 36: 3813
+DEBUG: Rotation Error (°): tensor([84.7049], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3813
+[INFO] Processing sample index 37: 3814
+DEBUG: Rotation Error (°): tensor([6.4248], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3814
+[INFO] Processing sample index 38: 3815
+DEBUG: Rotation Error (°): tensor([84.8648], device='cuda:0', dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3815
+[INFO] Processing sample index 39: 3816
+[INFO] Preloading DUSt3R model on CPU for forced samples...
+Initializing Dust3R model from /home/sttai/hw4/dlcv-fall-2025-hw4-Duxtin-main/dust3r/checkpoints/DUSt3R_ViTLarge_BaseDecoder_512_dpt.pth...
+... loading model from /home/sttai/hw4/dlcv-fall-2025-hw4-Duxtin-main/dust3r/checkpoints/DUSt3R_ViTLarge_BaseDecoder_512_dpt.pth
+instantiating : AsymmetricCroCo3DStereo(enc_depth=24, dec_depth=12, enc_embed_dim=1024, dec_embed_dim=768, enc_num_heads=16, dec_num_heads=12, pos_embed='RoPE100', patch_embed_cls='PatchEmbedDust3R', img_size=(512, 512), head_type='dpt', output_mode='pts3d', depth_mode=('exp', -inf, inf), conf_mode=('exp', 1, inf), landscape_only=False)
+<All keys matched successfully>
+DEBUG: Rotation Error (°): tensor([84.2983], dtype=torch.float64)
+DEBUG: Translation Error skipped (missing GT translation).
+[INFO] Global alignment not required for sample 3816
+
+Saving 40 predicted poses to /home/sttai/hw4/dlcv-fall-2025-hw4-Duxtin-main/results/public_pairs/dust3r_pair_predictions.npy...
+Poses saved successfully.
+
+================================================================================
+[1mEvaluation Summary (Mode: R)[0m
+------------------------------------------------------------
+Total samples processed: 40
+
+Rotation Errors - 40 valid samples:
+  Mean (MRE):   85.346°
+    Acc < 5°:   10.00%
+    Acc < 15°:   20.00%
+    Acc < 30°:   25.00%
+
+[1mAUC (R) @ Threshold:[0m
+  [91mAUC @ 30°:[0m    0.1808
+  [91mAUC @ 15°:[0m    0.1333
+  [91mAUC @ 5°:[0m    0.0350
+  [91mAUC @ 3°:[0m    0.0083
+================================================================================
+
+Evaluation finished. Model: /home/sttai/hw4/dlcv-fall-2025-hw4-Duxtin-main/dust3r/checkpoints/DUSt3R_ViTLarge_BaseDecoder_512_dpt.pth
+[HW4] DUSt3R inference finished.

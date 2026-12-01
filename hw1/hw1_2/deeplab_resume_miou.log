@@ -1,4 +1,4 @@
-/home/sttai/dlcv-fall-2025-hw1-DUXTING-main/mean_iou_evaluate.py:17: DeprecationWarning: Starting with ImageIO v3 the behavior of this function will switch to that of iio.v3.imread. To keep the current behavior (and make this warning dissapear) use `import imageio.v2 as imageio` or call `imageio.v2.imread` directly.
+/home/sttai/dlcv-fall-2025-hw1-Duxtin-main/mean_iou_evaluate.py:17: DeprecationWarning: Starting with ImageIO v3 the behavior of this function will switch to that of iio.v3.imread. To keep the current behavior (and make this warning dissapear) use `import imageio.v2 as imageio` or call `imageio.v2.imread` directly.
   mask = imageio.imread(os.path.join(filepath, file))
 class #0 : 0.75103
 class #1 : 0.88293

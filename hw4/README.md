@@ -15,5 +15,5 @@ Recover 3D structure and camera motion from images, then render novel views of a
 - Iterated on preprocessing and settings to stabilize metrics and renders.
 
 ## Key Folders
-- `dlcv-fall-2025-hw4-DUXTING-main` - core code and experiments
+- `dlcv-fall-2025-hw4-Duxtin-main` - core code and experiments
 - `submission` - final outputs and reports

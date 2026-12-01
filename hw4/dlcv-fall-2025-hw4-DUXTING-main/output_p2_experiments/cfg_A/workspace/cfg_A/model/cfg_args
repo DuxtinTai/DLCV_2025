@@ -1,1 +1,0 @@
-Namespace(sh_degree=3, source_path='/home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/data/hw_4_2_data', model_path='/home/sttai/hw4/dlcv-fall-2025-hw4-DUXTING-main/output_p2_experiments/cfg_A/workspace/cfg_A/model', images='images', resolution=1, white_background=False, data_device='cuda', eval=False, n_views=3, init_scale_from_view_depth=False)

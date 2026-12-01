@@ -1,283 +1,0 @@
-===== Run 1 =====
-[INFO] Launching hw3_1 inference with device=cuda, include_raw=on, vcd=on (alpha=0.58, beta=0.05, noise_step=160)
-[DEBUG] Full command: python3 src/p1_llava_infer.py --ann_json ./hw3_data/p1_data/val.json --images_root ./hw3_data/p1_data/images/val --llava_weight llava-v1.5-7b --out_json p1_repeat_runs/pred_run1.json --device cuda --seed 42 --temperature 0.9 --top_p 0.9 --include_raw --use_vcd --cd_alpha 0.58 --cd_beta 0.05 --cd_noise_step 160
-/home/sttai/miniconda3/envs/hw3_p1/lib/python3.10/site-packages/huggingface_hub/file_download.py:942: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
-  warnings.warn(
-[Info] VCD enabled (alpha=0.58, beta=0.05, noise_step=160)
-[Info] Loading LLaVA weights from: llava-v1.5-7b on cuda
-Loading LLaVA from base model...
-Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:06<00:06,  6.53s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:08<00:00,  3.99s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:08<00:00,  4.37s/it]
-[Info] Loading annotations: hw3_data/p1_data/val.json
-[Info] Processed 50/1000 samples
-[Info] Processed 100/1000 samples
-[Info] Processed 150/1000 samples
-[Info] Processed 200/1000 samples
-[Info] Processed 250/1000 samples
-[Info] Processed 300/1000 samples
-[Info] Processed 350/1000 samples
-[Info] Processed 400/1000 samples
-[Info] Processed 450/1000 samples
-[Info] Processed 500/1000 samples
-[Info] Processed 550/1000 samples
-[Info] Processed 600/1000 samples
-[Info] Processed 650/1000 samples
-[Info] Processed 700/1000 samples
-[Info] Processed 750/1000 samples
-[Info] Processed 800/1000 samples
-[Info] Processed 850/1000 samples
-[Info] Processed 900/1000 samples
-[Info] Processed 950/1000 samples
-[Info] Processed 1000/1000 samples
-[Done] Saved predictions to: p1_repeat_runs/pred_run1.json (1000 items)
-Total golden: 1000
-Total predictions: 1000
-Correct predictions: 600
-Accuracy: 60.00%
-Wrong examples (400):
-[Run 1] Inference time: 851s
-===== Run 2 =====
-[INFO] Launching hw3_1 inference with device=cuda, include_raw=on, vcd=on (alpha=0.58, beta=0.05, noise_step=160)
-[DEBUG] Full command: python3 src/p1_llava_infer.py --ann_json ./hw3_data/p1_data/val.json --images_root ./hw3_data/p1_data/images/val --llava_weight llava-v1.5-7b --out_json p1_repeat_runs/pred_run2.json --device cuda --seed 42 --temperature 0.9 --top_p 0.9 --include_raw --use_vcd --cd_alpha 0.58 --cd_beta 0.05 --cd_noise_step 160
-/home/sttai/miniconda3/envs/hw3_p1/lib/python3.10/site-packages/huggingface_hub/file_download.py:942: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
-  warnings.warn(
-[Info] VCD enabled (alpha=0.58, beta=0.05, noise_step=160)
-[Info] Loading LLaVA weights from: llava-v1.5-7b on cuda
-Loading LLaVA from base model...
-Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:06<00:06,  6.56s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:08<00:00,  4.09s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:08<00:00,  4.46s/it]
-[Info] Loading annotations: hw3_data/p1_data/val.json
-[Info] Processed 50/1000 samples
-[Info] Processed 100/1000 samples
-[Info] Processed 150/1000 samples
-[Info] Processed 200/1000 samples
-[Info] Processed 250/1000 samples
-[Info] Processed 300/1000 samples
-[Info] Processed 350/1000 samples
-[Info] Processed 400/1000 samples
-[Info] Processed 450/1000 samples
-[Info] Processed 500/1000 samples
-[Info] Processed 550/1000 samples
-[Info] Processed 600/1000 samples
-[Info] Processed 650/1000 samples
-[Info] Processed 700/1000 samples
-[Info] Processed 750/1000 samples
-[Info] Processed 800/1000 samples
-[Info] Processed 850/1000 samples
-[Info] Processed 900/1000 samples
-[Info] Processed 950/1000 samples
-[Info] Processed 1000/1000 samples
-[Done] Saved predictions to: p1_repeat_runs/pred_run2.json (1000 items)
-Total golden: 1000
-Total predictions: 1000
-Correct predictions: 653
-Accuracy: 65.30%
-Wrong examples (347):
-[Run 2] Inference time: 281s
-===== Run 3 =====
-[INFO] Launching hw3_1 inference with device=cuda, include_raw=on, vcd=on (alpha=0.58, beta=0.05, noise_step=160)
-[DEBUG] Full command: python3 src/p1_llava_infer.py --ann_json ./hw3_data/p1_data/val.json --images_root ./hw3_data/p1_data/images/val --llava_weight llava-v1.5-7b --out_json p1_repeat_runs/pred_run3.json --device cuda --seed 42 --temperature 0.9 --top_p 0.9 --include_raw --use_vcd --cd_alpha 0.58 --cd_beta 0.05 --cd_noise_step 160
-/home/sttai/miniconda3/envs/hw3_p1/lib/python3.10/site-packages/huggingface_hub/file_download.py:942: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
-  warnings.warn(
-[Info] VCD enabled (alpha=0.58, beta=0.05, noise_step=160)
-[Info] Loading LLaVA weights from: llava-v1.5-7b on cuda
-Loading LLaVA from base model...
-Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:06<00:06,  6.56s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:08<00:00,  4.00s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:08<00:00,  4.39s/it]
-[Info] Loading annotations: hw3_data/p1_data/val.json
-[Info] Processed 50/1000 samples
-[Info] Processed 100/1000 samples
-[Info] Processed 150/1000 samples
-[Info] Processed 200/1000 samples
-[Info] Processed 250/1000 samples
-[Info] Processed 300/1000 samples
-[Info] Processed 350/1000 samples
-[Info] Processed 400/1000 samples
-[Info] Processed 450/1000 samples
-[Info] Processed 500/1000 samples
-[Info] Processed 550/1000 samples
-[Info] Processed 600/1000 samples
-[Info] Processed 650/1000 samples
-[Info] Processed 700/1000 samples
-[Info] Processed 750/1000 samples
-[Info] Processed 800/1000 samples
-[Info] Processed 850/1000 samples
-[Info] Processed 900/1000 samples
-[Info] Processed 950/1000 samples
-[Info] Processed 1000/1000 samples
-[Done] Saved predictions to: p1_repeat_runs/pred_run3.json (1000 items)
-Total golden: 1000
-Total predictions: 1000
-Correct predictions: 598
-Accuracy: 59.80%
-Wrong examples (402):
-[Run 3] Inference time: 438s
-===== Run 4 =====
-[INFO] Launching hw3_1 inference with device=cuda, include_raw=on, vcd=on (alpha=0.58, beta=0.05, noise_step=160)
-[DEBUG] Full command: python3 src/p1_llava_infer.py --ann_json ./hw3_data/p1_data/val.json --images_root ./hw3_data/p1_data/images/val --llava_weight llava-v1.5-7b --out_json p1_repeat_runs/pred_run4.json --device cuda --seed 42 --temperature 0.9 --top_p 0.9 --include_raw --use_vcd --cd_alpha 0.58 --cd_beta 0.05 --cd_noise_step 160
-/home/sttai/miniconda3/envs/hw3_p1/lib/python3.10/site-packages/huggingface_hub/file_download.py:942: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
-  warnings.warn(
-[Info] VCD enabled (alpha=0.58, beta=0.05, noise_step=160)
-[Info] Loading LLaVA weights from: llava-v1.5-7b on cuda
-Loading LLaVA from base model...
-Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:06<00:06,  6.56s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:08<00:00,  4.11s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:08<00:00,  4.47s/it]
-[Info] Loading annotations: hw3_data/p1_data/val.json
-[Info] Processed 50/1000 samples
-[Info] Processed 100/1000 samples
-[Info] Processed 150/1000 samples
-[Info] Processed 200/1000 samples
-[Info] Processed 250/1000 samples
-[Info] Processed 300/1000 samples
-[Info] Processed 350/1000 samples
-[Info] Processed 400/1000 samples
-[Info] Processed 450/1000 samples
-[Info] Processed 500/1000 samples
-[Info] Processed 550/1000 samples
-[Info] Processed 600/1000 samples
-[Info] Processed 650/1000 samples
-[Info] Processed 700/1000 samples
-[Info] Processed 750/1000 samples
-[Info] Processed 800/1000 samples
-[Info] Processed 850/1000 samples
-[Info] Processed 900/1000 samples
-[Info] Processed 950/1000 samples
-[Info] Processed 1000/1000 samples
-[Done] Saved predictions to: p1_repeat_runs/pred_run4.json (1000 items)
-Total golden: 1000
-Total predictions: 1000
-Correct predictions: 585
-Accuracy: 58.50%
-Wrong examples (415):
-[Run 4] Inference time: 427s
-===== Run 5 =====
-[INFO] Launching hw3_1 inference with device=cuda, include_raw=on, vcd=on (alpha=0.58, beta=0.05, noise_step=160)
-[DEBUG] Full command: python3 src/p1_llava_infer.py --ann_json ./hw3_data/p1_data/val.json --images_root ./hw3_data/p1_data/images/val --llava_weight llava-v1.5-7b --out_json p1_repeat_runs/pred_run5.json --device cuda --seed 42 --temperature 0.9 --top_p 0.9 --include_raw --use_vcd --cd_alpha 0.58 --cd_beta 0.05 --cd_noise_step 160
-/home/sttai/miniconda3/envs/hw3_p1/lib/python3.10/site-packages/huggingface_hub/file_download.py:942: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
-  warnings.warn(
-[Info] VCD enabled (alpha=0.58, beta=0.05, noise_step=160)
-[Info] Loading LLaVA weights from: llava-v1.5-7b on cuda
-Loading LLaVA from base model...
-Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:06<00:06,  6.67s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:09<00:00,  4.14s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:09<00:00,  4.52s/it]
-[Info] Loading annotations: hw3_data/p1_data/val.json
-[Info] Processed 50/1000 samples
-[Info] Processed 100/1000 samples
-[Info] Processed 150/1000 samples
-[Info] Processed 200/1000 samples
-[Info] Processed 250/1000 samples
-[Info] Processed 300/1000 samples
-[Info] Processed 350/1000 samples
-[Info] Processed 400/1000 samples
-[Info] Processed 450/1000 samples
-[Info] Processed 500/1000 samples
-[Info] Processed 550/1000 samples
-[Info] Processed 600/1000 samples
-[Info] Processed 650/1000 samples
-[Info] Processed 700/1000 samples
-[Info] Processed 750/1000 samples
-[Info] Processed 800/1000 samples
-[Info] Processed 850/1000 samples
-[Info] Processed 900/1000 samples
-[Info] Processed 950/1000 samples
-[Info] Processed 1000/1000 samples
-[Done] Saved predictions to: p1_repeat_runs/pred_run5.json (1000 items)
-Total golden: 1000
-Total predictions: 1000
-Correct predictions: 652
-Accuracy: 65.20%
-Wrong examples (348):
-[Run 5] Inference time: 374s
-===== Run 6 =====
-[INFO] Launching hw3_1 inference with device=cuda, include_raw=on, vcd=on (alpha=0.58, beta=0.05, noise_step=160)
-[DEBUG] Full command: python3 src/p1_llava_infer.py --ann_json ./hw3_data/p1_data/val.json --images_root ./hw3_data/p1_data/images/val --llava_weight llava-v1.5-7b --out_json p1_repeat_runs/pred_run6.json --device cuda --seed 42 --temperature 0.9 --top_p 0.9 --include_raw --use_vcd --cd_alpha 0.58 --cd_beta 0.05 --cd_noise_step 160
-/home/sttai/miniconda3/envs/hw3_p1/lib/python3.10/site-packages/huggingface_hub/file_download.py:942: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
-  warnings.warn(
-[Info] VCD enabled (alpha=0.58, beta=0.05, noise_step=160)
-[Info] Loading LLaVA weights from: llava-v1.5-7b on cuda
-Loading LLaVA from base model...
-Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:06<00:06,  6.74s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:09<00:00,  4.18s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:09<00:00,  4.57s/it]
-[Info] Loading annotations: hw3_data/p1_data/val.json
-[Info] Processed 50/1000 samples
-[Info] Processed 100/1000 samples
-[Info] Processed 150/1000 samples
-[Info] Processed 200/1000 samples
-[Info] Processed 250/1000 samples
-[Info] Processed 300/1000 samples
-[Info] Processed 350/1000 samples
-[Info] Processed 400/1000 samples
-[Info] Processed 450/1000 samples
-[Info] Processed 500/1000 samples
-[Info] Processed 550/1000 samples
-[Info] Processed 600/1000 samples
-[Info] Processed 650/1000 samples
-[Info] Processed 700/1000 samples
-[Info] Processed 750/1000 samples
-[Info] Processed 800/1000 samples
-[Info] Processed 850/1000 samples
-[Info] Processed 900/1000 samples
-[Info] Processed 950/1000 samples
-[Info] Processed 1000/1000 samples
-[Done] Saved predictions to: p1_repeat_runs/pred_run6.json (1000 items)
-Total golden: 1000
-Total predictions: 1000
-Correct predictions: 572
-Accuracy: 57.20%
-Wrong examples (428):
-[Run 6] Inference time: 403s
-===== Run 7 =====
-[INFO] Launching hw3_1 inference with device=cuda, include_raw=on, vcd=on (alpha=0.58, beta=0.05, noise_step=160)
-[DEBUG] Full command: python3 src/p1_llava_infer.py --ann_json ./hw3_data/p1_data/val.json --images_root ./hw3_data/p1_data/images/val --llava_weight llava-v1.5-7b --out_json p1_repeat_runs/pred_run7.json --device cuda --seed 42 --temperature 0.9 --top_p 0.9 --include_raw --use_vcd --cd_alpha 0.58 --cd_beta 0.05 --cd_noise_step 160
-/home/sttai/miniconda3/envs/hw3_p1/lib/python3.10/site-packages/huggingface_hub/file_download.py:942: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
-  warnings.warn(
-[Info] VCD enabled (alpha=0.58, beta=0.05, noise_step=160)
-[Info] Loading LLaVA weights from: llava-v1.5-7b on cuda
-Loading LLaVA from base model...
-Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:06<00:06,  6.52s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:08<00:00,  3.98s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:08<00:00,  4.37s/it]
-[Info] Loading annotations: hw3_data/p1_data/val.json
-[Info] Processed 50/1000 samples
-[Info] Processed 100/1000 samples
-[Info] Processed 150/1000 samples
-[Info] Processed 200/1000 samples
-[Info] Processed 250/1000 samples
-[Info] Processed 300/1000 samples
-[Info] Processed 350/1000 samples
-[Info] Processed 400/1000 samples
-[Info] Processed 450/1000 samples
-[Info] Processed 500/1000 samples
-[Info] Processed 550/1000 samples
-[Info] Processed 600/1000 samples
-[Info] Processed 650/1000 samples
-[Info] Processed 700/1000 samples
-[Info] Processed 750/1000 samples
-[Info] Processed 800/1000 samples
-[Info] Processed 850/1000 samples
-[Info] Processed 900/1000 samples
-[Info] Processed 950/1000 samples
-[Info] Processed 1000/1000 samples
-[Done] Saved predictions to: p1_repeat_runs/pred_run7.json (1000 items)
-Total golden: 1000
-Total predictions: 1000
-Correct predictions: 592
-Accuracy: 59.20%
-Wrong examples (408):
-[Run 7] Inference time: 488s
-===== Run 8 =====
-[INFO] Launching hw3_1 inference with device=cuda, include_raw=on, vcd=on (alpha=0.58, beta=0.05, noise_step=160)
-[DEBUG] Full command: python3 src/p1_llava_infer.py --ann_json ./hw3_data/p1_data/val.json --images_root ./hw3_data/p1_data/images/val --llava_weight llava-v1.5-7b --out_json p1_repeat_runs/pred_run8.json --device cuda --seed 42 --temperature 0.9 --top_p 0.9 --include_raw --use_vcd --cd_alpha 0.58 --cd_beta 0.05 --cd_noise_step 160
-/home/sttai/miniconda3/envs/hw3_p1/lib/python3.10/site-packages/huggingface_hub/file_download.py:942: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
-  warnings.warn(
-[Info] VCD enabled (alpha=0.58, beta=0.05, noise_step=160)
-[Info] Loading LLaVA weights from: llava-v1.5-7b on cuda
-Loading LLaVA from base model...
-Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:06<00:06,  6.49s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:08<00:00,  4.06s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:08<00:00,  4.43s/it]
-[Info] Loading annotations: hw3_data/p1_data/val.json
-Traceback (most recent call last):
-  File "/home/sttai/hw3/dlcv-fall-2025-hw3-DUXTING-main/src/p1_llava_infer.py", line 459, in <module>
-    run_inference(
-  File "/home/sttai/hw3/dlcv-fall-2025-hw3-DUXTING-main/src/p1_llava_infer.py", line 352, in run_inference
-    output_ids = llava_generate(
-  File "/home/sttai/hw3/dlcv-fall-2025-hw3-DUXTING-main/src/p1_llava_infer.py", line 188, in llava_generate
-    return model.generate(**primary_kwargs, **gen_kwargs)
-  File "/home/sttai/miniconda3/envs/hw3_p1/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 115, in decorate_context
-    return func(*args, **kwargs)
-  File "/home/sttai/miniconda3/envs/hw3_p1/lib/python3.10/site-packages/transformers/generation/utils.py", line 1588, in generate
-    return self.sample(
-  File "/home/sttai/hw3/dlcv-fall-2025-hw3-DUXTING-main/vcd_utils/vcd_sample.py", line 177, in sample
-    if valid_rows.all():
-KeyboardInterrupt

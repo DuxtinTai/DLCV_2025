@@ -1,0 +1,65 @@
+[Info] SD checkpoint is fully disabled (util.checkpoint, util.CheckpointFunction.apply, attention.checkpoint).
+LatentDiffusion: Running in eps-prediction mode
+DiffusionWrapper has 859.52 M params.
+making attention of type 'vanilla' with 512 in_channels
+Working with z of shape (1, 4, 32, 32) = 4096 dimensions.
+making attention of type 'vanilla' with 512 in_channels
+[Info] Loaded SD base.
+[Epoch 1] train loss: 0.047335
+[Save] ./p3_ckpt/p3_ckpt.pth (best so far: 0.047335)
+[Epoch 2] train loss: 0.044325
+[Save] ./p3_ckpt/p3_ckpt.pth (best so far: 0.044325)
+[Epoch 3] train loss: 0.043953
+[Save] ./p3_ckpt/p3_ckpt.pth (best so far: 0.043953)
+[Done] saved to ./p3_ckpt/p3_ckpt.pth
+src/p3_inference.py:90: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  alpha_t = torch.tensor(1 - (t.float()+1)/1000.0, device=x.device).clamp(1e-4,0.999)
+LatentDiffusion: Running in eps-prediction mode
+DiffusionWrapper has 859.52 M params.
+making attention of type 'vanilla' with 512 in_channels
+Working with z of shape (1, 4, 32, 32) = 4096 dimensions.
+making attention of type 'vanilla' with 512 in_channels
+[Info] Loaded SD base.
+[Info] Loaded ControlNet ./p3_ckpt/p3_ckpt.pth
+Traceback (most recent call last):
+  File "src/p3_inference.py", line 159, in <module>
+    main()
+  File "src/p3_inference.py", line 154, in main
+    img=run_one_sample(model,controlnet,cond,prompt,args.steps,args.scale,args.control_scale,device=device)
+  File "src/p3_inference.py", line 106, in run_one_sample
+    x = p_sample_step(model,x,t_tensor,c,b8_proj,control_scale,scale)
+  File "src/p3_inference.py", line 88, in p_sample_step
+    eps_u = model.apply_model(x_ctrl, t, {"c_crossattn": [uc]})
+  File "/home/sttai/hw2/dlcv-fall-2025-hw2-Duxtin-main/stable-diffusion/ldm/models/diffusion/ddpm.py", line 985, in apply_model
+    x_recon = self.model(x_noisy, t, **cond)
+  File "/home/sttai/miniconda3/envs/ldm/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1110, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/home/sttai/hw2/dlcv-fall-2025-hw2-Duxtin-main/stable-diffusion/ldm/models/diffusion/ddpm.py", line 1408, in forward
+    out = self.diffusion_model(x, t, context=cc)
+  File "/home/sttai/miniconda3/envs/ldm/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1110, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/home/sttai/hw2/dlcv-fall-2025-hw2-Duxtin-main/stable-diffusion/ldm/modules/diffusionmodules/openaimodel.py", line 737, in forward
+    h = module(h, emb, context)
+  File "/home/sttai/miniconda3/envs/ldm/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1110, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/home/sttai/hw2/dlcv-fall-2025-hw2-Duxtin-main/stable-diffusion/ldm/modules/diffusionmodules/openaimodel.py", line 85, in forward
+    x = layer(x, context)
+  File "/home/sttai/miniconda3/envs/ldm/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1110, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/home/sttai/hw2/dlcv-fall-2025-hw2-Duxtin-main/stable-diffusion/ldm/modules/attention.py", line 258, in forward
+    x = block(x, context=context)
+  File "/home/sttai/miniconda3/envs/ldm/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1110, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/home/sttai/hw2/dlcv-fall-2025-hw2-Duxtin-main/stable-diffusion/ldm/modules/attention.py", line 209, in forward
+    return checkpoint(self._forward, (x, context), self.parameters(), self.checkpoint)
+  File "/home/sttai/hw2/dlcv-fall-2025-hw2-Duxtin-main/stable-diffusion/ldm/modules/diffusionmodules/util.py", line 114, in checkpoint
+    return CheckpointFunction.apply(func, len(inputs), *args)
+  File "/home/sttai/hw2/dlcv-fall-2025-hw2-Duxtin-main/stable-diffusion/ldm/modules/diffusionmodules/util.py", line 127, in forward
+    output_tensors = ctx.run_function(*ctx.input_tensors)
+  File "/home/sttai/hw2/dlcv-fall-2025-hw2-Duxtin-main/stable-diffusion/ldm/modules/attention.py", line 212, in _forward
+    x = self.attn1(self.norm1(x)) + x
+  File "/home/sttai/miniconda3/envs/ldm/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1110, in _call_impl
+    return forward_call(*input, **kwargs)
+  File "/home/sttai/hw2/dlcv-fall-2025-hw2-Duxtin-main/stable-diffusion/ldm/modules/attention.py", line 180, in forward
+    sim = einsum('b i d, b j d -> b i j', q, k) * self.scale
+RuntimeError: CUDA out of memory. Tried to allocate 512.00 MiB (GPU 0; 23.64 GiB total capacity; 10.83 GiB already allocated; 37.00 MiB free; 11.33 GiB reserved in total by PyTorch) If reserved memory is >> allocated memory try setting max_split_size_mb to avoid fragmentation.  See documentation for Memory Management and PYTORCH_CUDA_ALLOC_CONF
